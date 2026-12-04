@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Event",
+  "description": "Something that happened. Separates what the system made likely (structural causes) from the concrete spark (triggers).",
+  "type": "object",
+  "allOf": [{ "$ref": "./_common.schema.json" }],
+  "required": ["type", "date", "actors", "structural_causes", "contingency"],
+  "properties": {
+    "type": { "const": "event" },
+    "date": { "$ref": "./_common.schema.json#/$defs/date" },
+    "end_date": { "$ref": "./_common.schema.json#/$defs/date" },
+    "place": { "type": "string" },
+    "actors": { "$ref": "./_common.schema.json#/$defs/wikilinks" },
+    "structural_causes": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "System pressures that made the outcome likely." },
+    "triggers": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "Concrete sparks, replaceable by others." },
+    "contingency": {
+      "$ref": "./_common.schema.json#/$defs/level",
+      "description": "How much the outcome depended on the specific actors. low = with other actors something very similar would have happened."
+    },
+    "counterfactual": { "type": "string", "description": "What would have happened without the trigger." },
+    "consequences": { "$ref": "./_common.schema.json#/$defs/text_or_links" }
+  }
+}

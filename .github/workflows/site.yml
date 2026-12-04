@@ -1,0 +1,62 @@
+name: Quartz site
+
+# Builds the notes into a static site with Quartz. Deploying to GitHub Pages is manual
+# (Actions > Quartz site > Run workflow) because a Pages site is public.
+on:
+  pull_request:
+    paths: [notes/**, site/**, .github/workflows/site.yml]
+  workflow_dispatch:
+
+env:
+  QUARTZ_REF: d25a6eabf96751ffca56f8a8139272def7a65041 # Quartz v4.5.2
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: jackyzha0/quartz
+          ref: ${{ env.QUARTZ_REF }}
+          path: quartz
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        run: |
+          (cd repo && npm ci)
+          (cd quartz && npm ci)
+      - name: Prepare content
+        run: |
+          cp repo/site/quartz.config.ts repo/site/quartz.layout.ts quartz/
+          rm -rf quartz/content
+          node repo/site/prepare-content.mjs repo/notes quartz/content
+      - name: Build
+        run: cd quartz && npx quartz build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: quartz/public
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

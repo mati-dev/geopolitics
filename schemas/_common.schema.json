@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Common definitions and fields shared by every note type",
+  "$defs": {
+    "wikilink": {
+      "type": "string",
+      "pattern": "^\\[\\[[^\\[\\]|#]+(#[^\\[\\]|]+)?(\\|[^\\[\\]]+)?\\]\\]$",
+      "description": "Link to another note: \"[[Note name]]\" (quoted in YAML)."
+    },
+    "wikilinks": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/wikilink" },
+      "uniqueItems": true
+    },
+    "text_or_links": {
+      "type": "array",
+      "description": "List of free-text phrases and/or [[links]].",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^-?\\d{1,4}(-\\d{2}(-\\d{2})?)?$",
+      "description": "YYYY, YYYY-MM or YYYY-MM-DD."
+    },
+    "level": {
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    }
+  },
+  "properties": {
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string", "pattern": "^[A-Za-z0-9_/-]+$" } },
+    "created": { "$ref": "#/$defs/date" },
+    "updated": { "$ref": "#/$defs/date" },
+    "status": {
+      "type": "string",
+      "enum": ["seed", "draft", "mature"],
+      "description": "How developed the note is."
+    },
+    "related": { "$ref": "#/$defs/wikilinks" },
+    "sources": { "$ref": "#/$defs/wikilinks" }
+  }
+}

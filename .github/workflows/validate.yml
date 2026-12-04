@@ -1,0 +1,21 @@
+name: Validate notes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Frontmatter against JSON Schemas
+        run: npm run validate:schemas
+      - name: Broken wiki links
+        run: npm run validate:links

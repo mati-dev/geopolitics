@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Source",
+  "description": "Book, article, dataset or video. The author is a hamster too: record their ball.",
+  "type": "object",
+  "allOf": [{ "$ref": "./_common.schema.json" }],
+  "required": ["type", "format", "author"],
+  "properties": {
+    "type": { "const": "source" },
+    "format": { "type": "string", "enum": ["book", "article", "paper", "news", "video", "podcast", "dataset", "other"] },
+    "author": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "year": { "type": "integer" },
+    "url": { "type": "string", "format": "uri" },
+    "author_ball": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "Author's context and incentives that may bias the source." },
+    "reliability": { "$ref": "./_common.schema.json#/$defs/level" }
+  }
+}

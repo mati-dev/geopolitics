@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Actor",
+  "description": "Any agent (state, organization, person, group). The hamster inside its ball: its behavior is explained by context + acquired biases, not by free will.",
+  "type": "object",
+  "allOf": [{ "$ref": "./_common.schema.json" }],
+  "required": ["type", "kind", "context", "biases"],
+  "properties": {
+    "type": { "const": "actor" },
+    "kind": { "type": "string", "enum": ["state", "organization", "individual", "group", "movement", "company"] },
+    "period": { "type": "string", "description": "Period in which the actor is analyzed, e.g. \"1890-1914\"." },
+    "embedded_in": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Structures that shape the ball." },
+    "context": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "Geography, economy, demography, position in the system." },
+    "constraints": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "What the actor cannot do even if it wanted to." },
+    "incentives": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "What the system rewards or punishes." },
+    "biases": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "Acquired biases that filter how the actor perceives reality." },
+    "formative_experiences": { "$ref": "./_common.schema.json#/$defs/text_or_links", "description": "Experiences those biases came from." },
+    "expected_behavior": { "type": "string", "description": "What the ball predicts the actor will do." },
+    "events": { "$ref": "./_common.schema.json#/$defs/wikilinks" }
+  }
+}
