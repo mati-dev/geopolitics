@@ -12,4 +12,4 @@ The lens is [[Structural determinism]]: every actor is a hamster inside its ball
 
 ## Articles
 
-- [[Why we can't talk about politics]] (draft)
+- [[Why we can't talk about politics]] / [[Por qué no podemos hablar de política]] (draft)

@@ -12,7 +12,7 @@ Structural determinism, "the hamster in its ball": each actor's behavior is dete
 
 ## Writing notes
 
-- Everything in English.
+- Everything in English, except articles: each article has an English and a Spanish version, linked to each other.
 - The file name is the title (no `# H1`) and the link target. Use the plain, common name.
 - Opinions are the owner's: do not write them on their behalf or change them on your own.
 - Prefer linking to an existing note; search for it first.

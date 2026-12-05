@@ -1,6 +1,9 @@
 ---
 draft: true
+lang: en
 ---
+
+> Versión en español: [[Por qué no podemos hablar de política]]
 
 Yesterday I tried to explain to some friends why talking about politics is so hard. The example on the table was immigration, in Spain. Within minutes we were talking about too many things at once. People got angry, things were said and taken the wrong way, and nobody really understood the other person's position.
 
