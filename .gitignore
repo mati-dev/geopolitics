@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+
+# Obsidian: keep shared settings, ignore per-device state
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# graphify output (regenerate with /graphify notes)
+graphify-out/

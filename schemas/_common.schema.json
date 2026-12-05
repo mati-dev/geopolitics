@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Shared definitions, reusable from any type schema",
+  "$defs": {
+    "wikilink": {
+      "type": "string",
+      "pattern": "^\\[\\[[^\\[\\]|#]+(#[^\\[\\]|]+)?(\\|[^\\[\\]]+)?\\]\\]$",
+      "description": "Link to another note: \"[[Note name]]\" (quoted in YAML)."
+    },
+    "wikilinks": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/wikilink" },
+      "uniqueItems": true
+    }
+  }
+}

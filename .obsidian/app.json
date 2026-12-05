@@ -1,0 +1,15 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "notes",
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showInlineTitle": true,
+  "propertiesInDocument": "visible",
+  "userIgnoreFilters": [
+    "node_modules/",
+    "site/",
+    "scripts/",
+    "schemas/",
+    "graphify-out/"
+  ]
+}
