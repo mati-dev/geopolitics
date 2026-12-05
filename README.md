@@ -12,7 +12,7 @@ Everything here is read through [structural determinism](notes/concepts/Structur
 - **Links** are Obsidian `[[wiki links]]`. They are the edges of the graph.
 - **Types** are optional and added only when a discussion needs one. A typed note has `type: <name>` in its frontmatter, lives in `notes/<folder>/`, and is validated against `schemas/<name>.schema.json`. Its template is `templates/<name>.md`. Untyped notes go straight in `notes/`.
 
-Right now there is one type, `concept`, as a minimal example.
+Current types: `concept` and `source`.
 
 ### Adding a type
 

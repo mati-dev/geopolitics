@@ -14,6 +14,12 @@ Consensus may or may not come later. What matters is understanding why the other
 
 Through the lens of [[Structural determinism]], understanding someone means reconstructing their ball: the context and experiences that make their conclusion the natural one for them.
 
+## Evidence: more common ground than it seems
+
+- [[False polarization]]: people believe the other side is much more extreme than it is. In the US the error is close to double ([[The Perception Gap]]); in Spain, voters of the two big parties place each other at the extremes far more than those voters place themselves ([[False polarization (The Conversation)]]).
+- The error grows with news consumption and with posting about politics on social media. That points to the system, not to individual people.
+- On immigration in Spain, which is one of the two most divisive issues ([[Atlas of polarization in Spain 2025]]), there is broad agreement on control plus legal channels, on fighting trafficking, and against deporting migrants who work ([[Europe Talks Migration Spain 2025]]).
+
 ## Candidate mechanisms (under discussion)
 
 - **Bundled topics.** "Immigration" is many questions at once, some empirical and some about values. Each person answers a different one.
