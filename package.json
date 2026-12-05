@@ -1,7 +1,7 @@
 {
   "name": "geopolitics",
   "version": "1.0.0",
-  "description": "Knowledge base of political opinions through the lens of structural determinism",
+  "description": "Political opinions as a graph of linked Markdown notes, through the lens of structural determinism",
   "scripts": {
     "validate": "npm run validate:schemas && npm run validate:links",
     "validate:schemas": "remark notes --frail --quiet --no-stdout",

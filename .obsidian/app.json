@@ -5,5 +5,11 @@
   "useMarkdownLinks": false,
   "showInlineTitle": true,
   "propertiesInDocument": "visible",
-  "userIgnoreFilters": ["node_modules/", "site/", "scripts/", "schemas/", "graphify-out/"]
+  "userIgnoreFilters": [
+    "node_modules/",
+    "site/",
+    "scripts/",
+    "schemas/",
+    "graphify-out/"
+  ]
 }

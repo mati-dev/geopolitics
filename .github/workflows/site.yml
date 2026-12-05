@@ -26,7 +26,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: repo
-          fetch-depth: 0
       - uses: actions/checkout@v4
         with:
           repository: jackyzha0/quartz
@@ -36,14 +35,12 @@ jobs:
         with:
           node-version: 22
       - name: Install
-        run: |
-          (cd repo && npm ci)
-          (cd quartz && npm ci)
+        run: cd quartz && npm ci
       - name: Prepare content
         run: |
           cp repo/site/quartz.config.ts repo/site/quartz.layout.ts quartz/
           rm -rf quartz/content
-          node repo/site/prepare-content.mjs repo/notes quartz/content
+          cp -r repo/notes quartz/content
       - name: Build
         run: cd quartz && npx quartz build
       - uses: actions/upload-pages-artifact@v3

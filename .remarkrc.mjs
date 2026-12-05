@@ -1,18 +1,14 @@
 import remarkFrontmatter from 'remark-frontmatter';
 import remarkLintFrontmatterSchema from 'remark-lint-frontmatter-schema';
 
-// Each folder under notes/ is validated against the schema of its note type.
-const folders = {
-  actor: 'actors',
-  event: 'events',
-  structure: 'structures',
-  thesis: 'theses',
+// Note types: each type has a folder under notes/ and a schema in schemas/.
+// To add a type, add a line here, a schema and a template.
+const types = {
   concept: 'concepts',
-  source: 'sources',
 };
 
 const schemas = Object.fromEntries(
-  Object.entries(folders).map(([type, folder]) => [
+  Object.entries(types).map(([type, folder]) => [
     `./schemas/${type}.schema.json`,
     [`./notes/${folder}/**/*.md`],
   ]),

@@ -1,14 +1,13 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Concept",
-  "description": "An analytical tool (theory, term, model).",
+  "description": "An idea or analytical tool. Minimal example of a note type: copy it to add a new type when a discussion needs one.",
   "type": "object",
-  "allOf": [{ "$ref": "./_common.schema.json" }],
   "required": ["type", "definition"],
   "properties": {
     "type": { "const": "concept" },
-    "definition": { "type": "string", "minLength": 10 },
-    "discipline": { "type": "string" },
-    "authors": { "type": "array", "items": { "type": "string" } }
+    "definition": { "type": "string", "minLength": 10, "description": "One or two sentences." },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "related": { "$ref": "./_common.schema.json#/$defs/wikilinks" }
   }
 }

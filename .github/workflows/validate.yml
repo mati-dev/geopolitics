@@ -15,7 +15,4 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Frontmatter against JSON Schemas
-        run: npm run validate:schemas
-      - name: Broken wiki links
-        run: npm run validate:links
+      - run: npm run validate

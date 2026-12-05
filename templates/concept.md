@@ -1,10 +1,6 @@
 ---
 type: concept
 definition:
-discipline:
-authors: []
+aliases: []
 related: []
-sources: []
-status: seed
-created: {{date:YYYY-MM-DD}}
 ---
