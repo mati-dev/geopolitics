@@ -4,7 +4,7 @@ title: Geopolitics
 
 Political opinions, written down as a graph of linked notes.
 
-The lens is [[Structural determinism]]: every actor is a hamster inside its ball, and the ball is its context plus the biases it picked up from experience.
+The lens is [[Structural determinism]]: each actor's behavior is determined by its context and by the biases it acquired through experience; the system, not individual choice, produces the outcome.
 
 ## Notes
 
