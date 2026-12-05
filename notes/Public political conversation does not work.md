@@ -12,7 +12,7 @@ When a group tries to analyze a political topic (example: immigration in Spain),
 
 Consensus may or may not come later. What matters is understanding why the other person reaches their conclusion. People do jump ahead to the conclusion, but the conclusion is not the point: even when two people will not end up in the same place, there are usually more points of contact than it seems, so more agreement is possible than it looks.
 
-Through the lens of [[Structural determinism]], understanding someone means reconstructing their ball: the context and experiences that make their conclusion the natural one for them.
+Through the lens of [[Structural determinism]], understanding someone means reconstructing the context and experiences that make their conclusion the natural one for them.
 
 ## Evidence: more common ground than it seems
 
@@ -22,7 +22,7 @@ Through the lens of [[Structural determinism]], understanding someone means reco
 
 ## Candidate mechanisms (under discussion)
 
-- **Bundled topics.** "Immigration" is many questions at once, some empirical and some about values. Each person answers a different one.
+- **Topics made of many questions.** "Immigration" is many questions at once, some empirical and some about values. Each person answers a different one.
 - **Identity.** An opinion signals which tribe you belong to, so conceding a small point feels like losing.
 - **Cost asymmetry.** A quick line takes seconds; taking it apart carefully takes minutes.
 

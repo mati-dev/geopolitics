@@ -2,9 +2,9 @@
 
 My political opinions, written down as a graph of linked Markdown notes.
 
-## The lens: the hamster in its ball
+## The lens
 
-Everything here is read through [structural determinism](notes/concepts/Structural%20determinism.md). Every actor is a hamster inside its ball, and the ball is its context plus the biases it acquired through experience. Nobody really controls how they think or act. One way or another, the system produces the outcome.
+Everything here is read through [structural determinism](notes/concepts/Structural%20determinism.md). Each actor's behavior is determined by its context and by the biases it acquired through experience. Nobody really controls how they think or act. One way or another, the system produces the outcome.
 
 ## How it works
 
