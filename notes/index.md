@@ -9,7 +9,7 @@ The lens is [[Structural determinism]]: each actor's behavior is determined by i
 ## Notes
 
 - [[Public political conversation does not work]]
-- [[Why anger at different opinions is unjustified]]
+- [[Why we fail to understand the other side]]
 
 ## Articles
 
