@@ -1,16 +1,37 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Source",
-  "description": "A study, article, book or dataset that backs a note. The author is a hamster too: author_ball records what might bias them.",
+  "description": "A study, article, book or dataset that backs a note.",
   "type": "object",
-  "required": ["type", "url"],
+  "required": [
+    "type",
+    "url"
+  ],
   "properties": {
-    "type": { "const": "source" },
-    "url": { "type": "string", "format": "uri" },
-    "author": { "type": "array", "items": { "type": "string" } },
-    "publisher": { "type": "string" },
-    "year": { "type": "integer" },
-    "author_ball": { "type": "array", "items": { "type": "string" }, "description": "Context and incentives of the author that may bias the source." },
-    "aliases": { "type": "array", "items": { "type": "string" } }
+    "type": {
+      "const": "source"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "author": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
   }
 }

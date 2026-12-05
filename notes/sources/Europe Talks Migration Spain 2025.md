@@ -3,8 +3,6 @@ type: source
 url: https://www.moreincommon.com/media/rqxiddo5/informe-europe-talks-migration-espan-a-2025-more-in-common.pdf
 publisher: More in Common
 year: 2025
-author_ball:
-  - NGO whose mission is reducing polarization
 ---
 
 ## Key findings

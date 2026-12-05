@@ -4,7 +4,6 @@ url:
 author: []
 publisher:
 year:
-author_ball: []
 ---
 
 ## Key findings

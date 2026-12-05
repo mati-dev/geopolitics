@@ -4,8 +4,6 @@ url: https://www.moreincommon.com/media/fiiclx3k/atlas-de-la-polarizacio-n-2025-
 publisher: More in Common
 year: 2025
 aliases: [Atlas de la polarización en España 2025]
-author_ball:
-  - NGO whose mission is reducing polarization
 ---
 
 ## Key findings
