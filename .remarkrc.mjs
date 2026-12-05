@@ -5,6 +5,7 @@ import remarkLintFrontmatterSchema from 'remark-lint-frontmatter-schema';
 // To add a type, add a line here, a schema and a template.
 const types = {
   concept: 'concepts',
+  source: 'sources',
 };
 
 const schemas = Object.fromEntries(
