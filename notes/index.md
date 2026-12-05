@@ -9,3 +9,7 @@ The lens is [[Structural determinism]]: every actor is a hamster inside its ball
 ## Notes
 
 - [[Public political conversation does not work]]
+
+## Articles
+
+- [[Why we can't talk about politics]] (draft)
