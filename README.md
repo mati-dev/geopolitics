@@ -40,7 +40,7 @@ In Obsidian, insert a template with `Templates: Insert template`.
   /graphify query "..."
   ```
 
-- **Quartz**: `.github/workflows/site.yml` builds the notes into a static site with an interactive graph ([Quartz](https://quartz.jzhao.xyz), pinned to v4.5.2). It only builds on pull requests. To publish, enable GitHub Pages with source "GitHub Actions" and run the workflow by hand. **A Pages site is public**, even if the repository is private.
+- **Quartz**: `.github/workflows/site.yml` builds the notes into a static site with an interactive graph ([Quartz](https://quartz.jzhao.xyz), pinned to v4.5.2), published at https://mati-dev.github.io/geopolitics. Pull requests only build it; every merge to `main` that changes `notes/` deploys it. Notes with `draft: true` are left out. One-time setup: Settings > Pages > Source "GitHub Actions".
 
 ## Validating
 

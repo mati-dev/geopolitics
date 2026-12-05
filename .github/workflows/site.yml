@@ -1,9 +1,13 @@
 name: Quartz site
 
-# Builds the notes into a static site with Quartz. Deploying to GitHub Pages is manual
-# (Actions > Quartz site > Run workflow) because a Pages site is public.
+# Builds the notes into a static site with Quartz. On pull requests it only builds, to catch
+# errors. On every merge to main that changes notes/ or the site config, it deploys to GitHub Pages.
+# It can also be run by hand (Actions > Quartz site > Run workflow).
 on:
   pull_request:
+    paths: [notes/**, site/**, .github/workflows/site.yml]
+  push:
+    branches: [main]
     paths: [notes/**, site/**, .github/workflows/site.yml]
   workflow_dispatch:
 
@@ -48,7 +52,7 @@ jobs:
           path: quartz/public
 
   deploy:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:
