@@ -8,6 +8,12 @@ aliases: [Why political conversations fail]
 
 When a group tries to analyze a political topic (example: immigration in Spain), too many sub-topics get mixed, or the topic is simply too big. Nobody has the patience, the will or the time to go slowly, agreeing on things one by one until reaching a consensus. The result: people get angry, things get said and misread, and nobody understands the other side's position.
 
+## The goal is understanding, not consensus
+
+Consensus may or may not come later. What matters is understanding why the other person reaches their conclusion. People do jump ahead to the conclusion, but the conclusion is not the point: even when two people will not end up in the same place, there are usually more points of contact than it seems, so more agreement is possible than it looks.
+
+Through the lens of [[Structural determinism]], understanding someone means reconstructing their ball: the context and experiences that make their conclusion the natural one for them.
+
 ## Candidate mechanisms (under discussion)
 
 - **Bundled topics.** "Immigration" is many questions at once, some empirical and some about values. Each person answers a different one.
@@ -16,6 +22,4 @@ When a group tries to analyze a political topic (example: immigration in Spain),
 
 ## Open questions
 
-- Even with time and patience, does step-by-step agreement fail because people see where the chain leads and refuse an early premise?
-- Is the goal consensus, or just locating exactly where the disagreement is?
 - "As the system is built today": which parts of the system, and could it be built otherwise?
