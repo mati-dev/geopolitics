@@ -5,7 +5,7 @@ aliases: [Why we can't talk about politics (es)]
 
 > English version: [[Why we can't talk about politics]]
 
-Ayer intenté hablar de inmigración en España con unos amigos. A los pocos minutos estábamos hablando de demasiadas cosas a la vez, la gente se cabreó y nadie entendió la posición del otro. No creo que sea culpa de nadie.
+Ayer intenté hablar de inmigración en España con unos amigos. A los pocos minutos estábamos hablando de demasiadas cosas a la vez, nadie entendía la posición del otro y la conversación se estancó. No creo que sea culpa de nadie.
 
 ## Por qué falla la conversación
 

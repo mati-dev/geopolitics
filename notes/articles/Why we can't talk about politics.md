@@ -4,7 +4,7 @@ lang: en
 
 > Versión en español: [[Por qué no podemos hablar de política]]
 
-Yesterday I tried to discuss immigration in Spain with some friends. Within minutes we were talking about too many things at once, people got angry, and nobody understood the other person's position. I don't think that is anyone's fault.
+Yesterday I tried to discuss immigration in Spain with some friends. Within minutes we were talking about too many things at once, nobody understood the other person's position, and the conversation stalled. I don't think that is anyone's fault.
 
 ## Why the conversation fails
 
