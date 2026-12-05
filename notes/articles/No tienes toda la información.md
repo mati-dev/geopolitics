@@ -1,5 +1,4 @@
 ---
-draft: true
 lang: es
 aliases: [You don't have all the information (es)]
 ---
