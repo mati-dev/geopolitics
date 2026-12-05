@@ -9,7 +9,9 @@ The lens is [[Structural determinism]]: each actor's behavior is determined by i
 ## Notes
 
 - [[Public political conversation does not work]]
+- [[Why we fail to understand the other side]]
 
 ## Articles
 
 - [[Why we can't talk about politics]] / [[Por qué no podemos hablar de política]]
+- [[You don't have all the information]] / [[No tienes toda la información]]
