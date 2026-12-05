@@ -22,6 +22,10 @@ Current types: `concept` and `source`.
 
 In Obsidian, insert a template with `Templates: Insert template`.
 
+## Style
+
+Direct and dense: the goal is to transfer an idea, not to write prose. Assume context, use precise language, no metaphors. Full guide in `CLAUDE.md`.
+
 ## Graph, three ways
 
 - **Obsidian**: open this folder as a vault in [Obsidian](https://obsidian.md) and use the graph view.
