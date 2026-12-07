@@ -1,5 +1,6 @@
 ---
 type: source
+kind: report
 url: https://www.moreincommon.com/media/fiiclx3k/atlas-de-la-polarizacio-n-2025-more-in-common-espan-a.pdf
 publisher: More in Common
 year: 2025

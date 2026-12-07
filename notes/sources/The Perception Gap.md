@@ -1,5 +1,6 @@
 ---
 type: source
+kind: report
 url: https://www.moreincommon.com/media/0fmblxb3/the-perception-gap.pdf
 author: [Daniel Yudkin, Stephen Hawkins, Tim Dixon]
 publisher: More in Common

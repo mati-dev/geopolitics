@@ -1,6 +1,8 @@
 ---
 type: source
+kind:
 url:
+doi:
 author: []
 publisher:
 year:

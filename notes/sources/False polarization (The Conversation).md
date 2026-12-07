@@ -1,5 +1,6 @@
 ---
 type: source
+kind: journalism
 url: https://theconversation.com/y-si-no-estamos-tan-divididos-la-falsa-polarizacion-215616
 publisher: The Conversation
 year: 2023
