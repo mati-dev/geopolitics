@@ -25,7 +25,7 @@ Structural determinism: each actor's behavior is determined by its context plus 
 
 ## Style
 
-Applies to everything written in the repo, articles included.
+Applies to everything written in the repo. Articles also follow `ESTILO.md`, which builds on these rules.
 
 - The goal is to transfer an idea, not to write prose. Be direct and go to the point.
 - Clarity over polish: it must be understood, not pretty or even especially readable.
@@ -35,7 +35,8 @@ Applies to everything written in the repo, articles included.
 
 ## Writing notes
 
-- Everything in English, except articles: each article has an English and a Spanish version, linked to each other.
+- Everything in English, except articles and the style guide (`ESTILO.md`, `estilo/`): each article has a Spanish and an English version, linked to each other.
+- An article starts from a draft (thesis, arguments, data, angle; see `ESTILO.md`). The Spanish version is written from the draft first; the English one is an adaptation of it.
 - The file name is the title (no `# H1`) and the link target. Use the plain, common name.
 - Opinions are the maintainers': do not write them on anyone's behalf or change them on your own.
 - Prefer linking to an existing note; search for it first.
