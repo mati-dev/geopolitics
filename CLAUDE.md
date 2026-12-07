@@ -6,6 +6,8 @@ Knowledge base of the owner's political opinions, as Markdown notes in `notes/` 
 
 The owner brings a topic and we discuss two things: the political question itself, and how to capture it in the repo. Structure is built as it is needed. Note types (schema + template + folder, see `README.md`) are added only when a discussion calls for one, and agreed with the owner first. Untyped notes are fine.
 
+Discussions follow `PRINCIPLES.md`, shared by the owner and collaborators. Read it at the start of every session.
+
 ## Lens
 
 Structural determinism: each actor's behavior is determined by its context plus biases acquired through experience; the system produces outcomes. Explain behavior through context and acquired biases, not through individual will, virtue or malice. When the lens fails to explain something, say so instead of forcing it.
