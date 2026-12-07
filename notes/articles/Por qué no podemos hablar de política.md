@@ -23,7 +23,7 @@ Esto tiene nombre: falsa polarización, la creencia de que el otro bando es más
 
 - **EE. UU.:** demócratas y republicanos creen que alrededor del 55% del otro bando tiene opiniones extremas; la cifra real ronda el 30%.
 - **España:** casi el 30% de los votantes del PSOE sitúa al PP en el 9-10 de una escala ideológica del 1 al 10, y el 25% de los del PP sitúa al PSOE en el 1-2. Solo en torno al 10% de los votantes de cada partido se coloca ahí.
-- **Inmigración en España:** el 60% quiere más control de fronteras junto con más vías legales de entrada, el 90% más medios contra la trata de personas, y solo el 39% apoya deportar a migrantes irregulares que trabajan.
+- **Inmigración en España:** el 60% quiere más control de fronteras junto con más vías legales de entrada, el 90% más medios contra la trata de personas, y el 39% apoya deportar a migrantes irregulares que trabajan, frente a más de la mitad que lo rechaza.
 
 El error crece con la exposición a la conversación pública: 8 puntos entre quienes apenas siguen las noticias, 28 entre quienes las siguen casi siempre.
 

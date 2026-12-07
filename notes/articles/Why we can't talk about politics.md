@@ -22,7 +22,7 @@ There is a name for this: false polarization, the belief that the other side is 
 
 - **US:** Democrats and Republicans think about 55% of the other side hold extreme views; the real figure is about 30%.
 - **Spain:** almost 30% of PSOE voters place the PP at 9-10 on a 1-10 ideological scale, and 25% of PP voters place the PSOE at 1-2. Only about 10% of either party's voters place themselves there.
-- **Immigration in Spain:** 60% want stronger border control together with more legal ways to come, 90% want more resources against human trafficking, and only 39% support deporting irregular migrants who are working.
+- **Immigration in Spain:** 60% want stronger border control together with more legal ways to come, 90% want more resources against human trafficking, and 39% support deporting irregular migrants who are working, against more than half who oppose it.
 
 The error grows with exposure to the public conversation: 8 points among people who hardly follow the news, 28 among those who follow it most of the time.
 
