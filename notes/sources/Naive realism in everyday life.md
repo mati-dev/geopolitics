@@ -1,11 +1,13 @@
 ---
 type: source
 kind: book
-url: https://en.wikipedia.org/wiki/Na%C3%AFve_realism_(psychology)
+url: https://www.taylorfrancis.com/books/e/9780203773772/chapters/10.4324/9780203773772-10
 author: [Lee Ross, Andrew Ward]
-publisher: "Values and Knowledge (Erlbaum)"
+publisher: Lawrence Erlbaum
 year: 1996
 ---
+
+Chapter in E. S. Reed, E. Turiel & T. Brown (eds.), *Values and Knowledge*, 1996 (book DOI 10.4324/9780203773772). Peer-reviewed companion: [[Actual versus assumed differences in construal]].
 
 Three tenets of naive realism:
 

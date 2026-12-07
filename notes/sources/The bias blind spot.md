@@ -1,7 +1,8 @@
 ---
 type: source
 kind: peer-reviewed
-url: https://moodle2.units.it/pluginfile.php/171153/mod_resource/content/1/Pronin%2C%20Lin%20%20Ross%2C%202002.pdf
+url: https://doi.org/10.1177/0146167202286008
+doi: 10.1177/0146167202286008
 author: [Emily Pronin, Daniel Y. Lin, Lee Ross]
 publisher: Personality and Social Psychology Bulletin
 year: 2002
