@@ -5,7 +5,7 @@ url: https://doi.org/10.1093/qje/qjy007
 author: [Raj Chetty, Nathaniel Hendren]
 publisher: The Quarterly Journal of Economics
 year: 2018
-aliases: [The Impacts of Neighborhoods on Intergenerational Mobility I: Childhood Exposure Effects]
+aliases: ["The Impacts of Neighborhoods on Intergenerational Mobility I: Childhood Exposure Effects"]
 ---
 
 ## Key findings

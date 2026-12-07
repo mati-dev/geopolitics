@@ -5,7 +5,7 @@ url: https://press.princeton.edu/node/49475
 author: [Kevin J. Mitchell]
 publisher: Princeton University Press
 year: 2023
-aliases: [Free Agents: How Evolution Gave Us Free Will]
+aliases: ["Free Agents: How Evolution Gave Us Free Will"]
 ---
 
 ## Key findings

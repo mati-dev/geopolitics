@@ -5,7 +5,7 @@ url: https://www.penguinrandomhouse.com/books/592344/determined-by-robert-m-sapo
 author: [Robert M. Sapolsky]
 publisher: Penguin Press
 year: 2023
-aliases: [Determined: A Science of Life Without Free Will]
+aliases: ["Determined: A Science of Life Without Free Will"]
 ---
 
 ## Key findings
