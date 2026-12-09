@@ -34,6 +34,10 @@
       "pattern": "^10\\.\\d{4,9}/\\S+$",
       "description": "DOI without the https://doi.org/ prefix."
     },
+    "bias": {
+      "type": "string",
+      "description": "The publisher's stake in the result, if any. See Sourcing in CLAUDE.md."
+    },
     "author": {
       "type": "array",
       "items": {

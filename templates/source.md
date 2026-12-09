@@ -3,6 +3,7 @@ type: source
 kind:
 url:
 doi:
+bias:
 author: []
 publisher:
 year:

@@ -3,6 +3,7 @@ type: source
 kind: report
 url: https://www.moreincommon.com/media/fiiclx3k/atlas-de-la-polarizacio-n-2025-more-in-common-espan-a.pdf
 publisher: More in Common
+bias: "Publisher's mission is reducing polarization; findings that divisions are overstated support it."
 year: 2025
 aliases: [Atlas de la polarización en España 2025]
 ---
