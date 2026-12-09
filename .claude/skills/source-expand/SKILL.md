@@ -14,6 +14,8 @@ A view is weak when either holds:
 - fewer than two tier 1–2 sources support it;
 - no source comes from a leaning opposed to it (leaning from `PUBLISHERS.md`, or the source's override).
 
+Opposed leanings come from the lenses: where `PUBLISHERS.md` maps a leaning to a lens, the lens's `tension` names what opposes it. For a leaning with no lens, propose the opposite and agree it with the user.
+
 ## Steps
 
 1. **State what is weak** and why: the rule that holds, or the maintainer's flag in their words. Agree it with the user.
