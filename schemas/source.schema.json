@@ -5,15 +5,38 @@
   "type": "object",
   "required": [
     "type",
+    "kind",
     "url"
   ],
   "properties": {
     "type": {
       "const": "source"
     },
+    "kind": {
+      "enum": [
+        "peer-reviewed",
+        "data",
+        "book",
+        "report",
+        "journalism",
+        "blog",
+        "video",
+        "reference"
+      ],
+      "description": "What the source is. Sets what it may support: see Sourcing in CLAUDE.md."
+    },
     "url": {
       "type": "string",
       "format": "uri"
+    },
+    "doi": {
+      "type": "string",
+      "pattern": "^10\\.\\d{4,9}/\\S+$",
+      "description": "DOI without the https://doi.org/ prefix."
+    },
+    "bias": {
+      "type": "string",
+      "description": "The publisher's stake in the result, if any. See Sourcing in CLAUDE.md."
     },
     "author": {
       "type": "array",

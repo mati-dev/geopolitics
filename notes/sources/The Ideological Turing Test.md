@@ -1,5 +1,6 @@
 ---
 type: source
+kind: blog
 url: https://www.econlib.org/archives/2011/06/the_ideological.html
 author: [Bryan Caplan]
 publisher: EconLog

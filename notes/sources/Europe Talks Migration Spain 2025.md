@@ -1,7 +1,9 @@
 ---
 type: source
+kind: report
 url: https://www.moreincommon.com/media/rqxiddo5/informe-europe-talks-migration-espan-a-2025-more-in-common.pdf
 publisher: More in Common
+bias: "Publisher's mission is reducing polarization; findings that divisions are overstated support it."
 year: 2025
 ---
 

@@ -1,5 +1,6 @@
 ---
 type: source
+kind: book
 url: https://en.wikipedia.org/wiki/Na%C3%AFve_realism_(psychology)
 author: [Lee Ross, Andrew Ward]
 publisher: "Values and Knowledge (Erlbaum)"
