@@ -19,7 +19,7 @@ The user has a claim to test, usually a note in `notes/`. The goal is a sharper 
    - what changed since step 2;
    - the strongest objection still open;
    - the user's confidence, asked, never assumed.
-8. **Propose updates** to `workbench/<note name>.md` (objections with status, history line if the claim changed) and, if the claim changed, the edit to the note. Write only on the user's yes. The note's claim is the owner's: change it only with the owner's yes. Run `npm run validate` before committing.
+8. **Propose updates** to `workbench/<note name>.md` (objections with status, history line if the claim changed) and, if the claim changed, the edit to the note. Write only on the user's yes. The note's claim belongs to the maintainers who hold it: change it only with their yes. Run `npm run validate` before committing.
 
 ## Sparring well
 
