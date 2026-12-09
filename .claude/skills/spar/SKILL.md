@@ -27,3 +27,4 @@ The user has a claim to test, usually a note in `notes/`. The goal is a sharper 
 - One objection per turn, so each gets a real answer.
 - Never answer an objection on the user's behalf.
 - Structural determinism is fair game like any other idea.
+- When the user flags a view as weak (theirs or the other side's), run `/source-expand` on it before going on.
