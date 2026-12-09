@@ -19,9 +19,9 @@ Everyone listed here is a maintainer, with the same rights. Owning the repo on G
 - **Structure** (types, skills, policies) changes by consensus: every maintainer who reviewed the change agrees and no objection is left open.
 - Notes name maintainers by GitHub handle, never by real name.
 
-## Lens
+## Default lens
 
-Structural determinism: each actor's behavior is determined by its context plus biases acquired through experience; the system produces outcomes. Explain behavior through context and acquired biases, not through individual will, virtue or malice. When the lens fails to explain something, say so instead of forcing it.
+Structural determinism: each actor's behavior is determined by its context plus biases acquired through experience; the system produces outcomes. Explain behavior through context and acquired biases first, not through individual will, virtue or malice. It is the default, not an exempt one: when it fails to explain something, say so instead of forcing it, and when a claim relies on it, its objections (`workbench/Structural determinism.md`) and the counterweights in `council/` apply.
 
 ## Style
 
