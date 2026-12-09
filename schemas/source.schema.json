@@ -34,9 +34,9 @@
       "pattern": "^10\\.\\d{4,9}/\\S+$",
       "description": "DOI without the https://doi.org/ prefix."
     },
-    "bias": {
+    "archive": {
       "type": "string",
-      "description": "The publisher's stake in the result, if any. See Sourcing in CLAUDE.md."
+      "description": "Snapshot URL (Wayback Machine), or \"unavailable\" when it can't be saved (e.g. paywall). See /source-archive."
     },
     "author": {
       "type": "array",
@@ -45,7 +45,12 @@
       }
     },
     "publisher": {
-      "type": "string"
+      "type": "string",
+      "description": "Must have a row in PUBLISHERS.md, which records its leaning and stake."
+    },
+    "leaning": {
+      "type": "string",
+      "description": "Overrides the publisher's leaning for this source only. Say why in the note."
     },
     "year": {
       "type": "integer"

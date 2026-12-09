@@ -4,7 +4,6 @@ kind: report
 url: https://www.moreincommon.com/media/0fmblxb3/the-perception-gap.pdf
 author: [Daniel Yudkin, Stephen Hawkins, Tim Dixon]
 publisher: More in Common
-bias: "Publisher's mission is reducing polarization; findings that divisions are overstated support it."
 year: 2019
 ---
 
