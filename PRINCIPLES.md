@@ -1,6 +1,6 @@
 # Principles
 
-How we argue in this repo. Shared by the owner and collaborators; changed only when all agree. Epistemic only: they say how to reach and hold a position, not which positions to hold. Not published on the site.
+How we argue in this repo. Shared by all maintainers; changed only when all agree. Epistemic only: they say how to reach and hold a position, not which positions to hold. Not published on the site.
 
 1. **No solution before the diagnosis is agreed.** First agree what the problem is and what causes it. Proposals come after.
 2. **Changing your mind is a right.** A changed claim is recorded with its date. It is never held against the person.
