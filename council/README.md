@@ -15,7 +15,7 @@ Lenses for `/council` and `/spar`. A lens is a tradition of thought used to test
 1. Pick its tension: the existing lens it pulls against.
 2. Research: primary texts, the Stanford Encyclopedia of Philosophy or the field's equivalent, and critics from outside the tradition. Cite every claim.
 3. Write `council/<slug>.md` from the template below.
-4. Agree it with the owner before using it.
+4. Agree it among maintainers before using it.
 
 ## Template
 

@@ -81,7 +81,7 @@ Behaviour is the output of neurobiology, genes, hormones, development and evolut
 10. Mark Balaguer, "Sapolsky-Freedom and Libertarian-Freedom", *Teorema* 44(1), 2025. https://doi.org/10.30827/trif.34523 (abstract only). Tier 1.
 11. "Compatibilism", Stanford Encyclopedia of Philosophy, rev. 16 Apr 2024. https://plato.stanford.edu/entries/compatibilism/. Tier 2.
 12. How To Academy, "Daniel Dennett v. Robert Sapolsky - Do We Have Free Will?" (podcast). https://www.globalplayer.com/podcasts/episodes/7DrhjSs/. Tier 3. Title verified; date and content not verified.
-13. Javier Pérez-Jara, YouTube comments under Lino Camprubí, "¿Libertad o determinismo? Las claves de un debate político y filosófico". https://www.youtube.com/watch?v=gezs2Ff-Wmk. Accessed 2026-12-07. Tier 3. Video title and channel verified; comment text not fetched here, taken from the owner's research.
+13. Javier Pérez-Jara, YouTube comments under Lino Camprubí, "¿Libertad o determinismo? Las claves de un debate político y filosófico". https://www.youtube.com/watch?v=gezs2Ff-Wmk. Accessed 2026-12-07. Tier 3. Video title and channel verified; comment text not fetched here, taken from the research shared in #7.
 14. Gloria Andrada, "Agency in a Deterministic World", *Teorema* 44(1), 2025. https://doi.org/10.30827/trif.34370 (abstract only). Tier 1.
 15. Gustavo E. Romero, Javier Pérez-Jara, "Emergent Materialism and the Nature of Natural Laws", *Foundations of Science*, 2026. https://doi.org/10.1007/s10699-026-10045-4. Tier 1. Full text and abstract not reached; content from a search-engine summary of the abstract.
 16. Robert Sapolsky, "In defense of our lives as biological machines", *Teorema* 44(1), 2025. https://doi.org/10.30827/trif.34395 (abstract only). Tier 1.

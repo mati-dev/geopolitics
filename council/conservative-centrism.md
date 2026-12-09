@@ -97,6 +97,6 @@ The lens for institutions and the cost of change. It asks what an existing arran
 - Aron's own texts (The Opium of the Intellectuals, Introduction à la philosophie de l'histoire) were not read; claims come from Stewart's excerpt and chapter abstract [4]. Claims that Aron held a "probabilistic" theory of historical causality were found only in a thesis abstract that could not be accessed, and are not used.
 - Redondo [6] is published by FAES, the foundation linked to the Partido Popular; it is a sympathetic account of reformism. Del Águila [7] is the counterweight on the same period.
 - Critics (Honderich, Marx, Broad, James Mill, MacIntyre, Yack, Scruton) are reported through SEP [1][5], not their own texts.
-- "Pro-state capacity" in this lens's scope is the owner's framing; none of the anchors uses the term. The sources support only "the state keeps general rules" [3] and "planning that works" [1].
+- "Pro-state capacity" in this lens's scope is the repo's framing, set when the lens was scoped; none of the anchors uses the term. The sources support only "the state keeps general rules" [3] and "planning that works" [1].
 - J.J. McCullough: only one written piece was verified [9]; it concerns electoral strategy, not doctrine. His other writing and video commentary were not used.
 - Applying the lens to current Spanish or European disputes, or to left accelerationism as defined in this repo, is extrapolation.
