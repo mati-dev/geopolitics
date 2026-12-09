@@ -33,7 +33,9 @@ Drafts live in `workbench/` if it exists. Otherwise they live in `notes/drafts/`
 
 Read the draft and check it against the six parts in `ESTILO.md`, 1.1. For each missing or vague part, ask the author and wait for their words. The author writes the content. You may only restate it back for confirmation.
 
-**Done when** all six parts are in the draft, in the author's words, and the author has confirmed it.
+Then run `/source-check` and `/source-archive` on the draft's sources, and `/source-expand` on any view that is weak or that the author flags as weak.
+
+**Done when** all six parts are in the draft, in the author's words, the author has confirmed it, and the source skills' proposals have been accepted or declined.
 
 ## 2. Way in
 
@@ -89,6 +91,6 @@ Then repeat step 4 with the Spanish version as the source: same claims, same dat
 
 ## 7. Hand-off
 
-Run `npm run validate` and fix what fails. Show the author both versions, along with what steps 4 and 5 changed. Commit only on the author's approval.
+Run `npm run validate` and fix what fails. Show the author both versions, along with what steps 4 and 5 changed. Commit only on the author's approval. When opening the PR, run `/source-report` and add its section to the PR body.
 
 **Done when** validation passes and the author has approved both versions.
