@@ -41,6 +41,7 @@ Applies to everything written in the repo, articles included.
 - Prefer linking to an existing note; search for it first.
 - A typed note starts from `templates/<type>.md`.
 - Before committing, run `npm run validate`.
+- Objections a claim has faced and its dated changes go in `workbench/<note name>.md` (format in `workbench/README.md`), not in the note.
 
 ## Sourcing
 
