@@ -16,7 +16,7 @@ Casi cada regla lleva ejemplos en tres grados:
 
 Lo aceptable no es un error. Es el punto de partida: el borrador suele estar ahí, y la reescritura lo lleva a bien.
 
-Los ejemplos con datos salen de las fuentes del repo (More in Common, *The Perception Gap*, 2019; *Atlas de la polarización en España*, 2025; *Europe Talks Migration: España*, 2025). Los que no, llevan la marca *(ficticio)*: sus datos y sus opiniones son inventados para ilustrar la forma. **Ningún ejemplo de esta guía es una opinión del dueño.**
+Los ejemplos con datos salen de las fuentes del repo (More in Common, *The Perception Gap*, 2019; *Atlas de la polarización en España*, 2025; *Europe Talks Migration: España*, 2025). Los que no, llevan la marca *(ficticio)*: sus datos y sus opiniones son inventados para ilustrar la forma. **Ningún ejemplo de esta guía es una opinión de los mantenedores.**
 
 Las citas de autores publicados están en `estilo/citas.md`, con su fuente.
 
@@ -36,7 +36,7 @@ Este archivo es el núcleo: se lee entero antes de escribir un artículo. La car
 
 ## 1. Fondo y forma
 
-El fondo es del dueño. La forma es del redactor, sea persona o agente.
+El fondo es del autor: el mantenedor o los mantenedores que firman el borrador. La forma es del redactor, sea persona o agente.
 
 ### 1.1 El borrador
 
@@ -102,8 +102,8 @@ Por dónde se entra a un tema decide cómo se escribe el resto. Se elige en el b
 | **El incentivo** | Un comportamiento que parece absurdo y se explica por lo que gana o evita quien lo hace | Síntoma, actor, incentivo, resultado. Es el ángulo natural del determinismo estructural | Reducirlo todo a un incentivo; sonar a conspiración |
 | **El mito contra el registro** | Un relato que un país o un grupo cuenta de sí mismo | Se pone el relato al lado de los datos y se mide la distancia | Superioridad: sugerir que solo los otros tienen mitos |
 | **El malentendido común** | Algo que casi todo el mundo cree y no es así, o no del todo | Se expone la creencia en su mejor versión y luego se corrige | Condescendencia |
-| **La contradicción propia** | Una duda del dueño, dos cosas que cree y que no encajan | Se deja ver la contradicción sin resolverla a la fuerza | Duda impostada como recurso retórico |
-| **La escena** | Algo que le pasó al dueño o que presenció | La escena abre y la idea sale de ella | Una anécdota que no representa nada |
+| **La contradicción propia** | Una duda del autor, dos cosas que cree y que no encajan | Se deja ver la contradicción sin resolverla a la fuerza | Duda impostada como recurso retórico |
+| **La escena** | Algo que le pasó al autor o que presenció | La escena abre y la idea sale de ella | Una anécdota que no representa nada |
 | **El detalle** | Una palabra, un gesto, una cifra pequeña que condensa el tema | Se vuelve al detalle para cerrar | Oscuridad: que el lector no vea por qué importa |
 
 Los artículos actuales usan la escena (*Por qué no podemos hablar de política*) y el malentendido común (*No tienes toda la información*).
@@ -198,7 +198,7 @@ El primer párrafo dice al lector por qué seguir leyendo sin anunciarlo. "En es
 
 ### 5.1 Primera persona
 
-En primera persona cuando el dueño opina o cuenta. Nunca para una opinión que no esté en el borrador.
+En primera persona cuando el autor opina o cuenta. Nunca para una opinión que no esté en el borrador.
 
 - **Mal:** Este autor considera que... / Se podría argumentar que...
 - **Aceptable:** Parece razonable pensar que la conversación falla por su estructura.
