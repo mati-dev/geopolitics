@@ -9,7 +9,7 @@ anchors: [Santiago Armesilla (source, living), Gustavo Bueno, Karl Marx]
 
 The left reading of Gustavo Bueno's philosophical materialism, fused with Marx ("materialismo político") [2][9]. Use it to ask what a political claim looks like once states, classes, empires and production are treated as material realities that codetermine each other, not as identities or preferences. Its tensions ask "what do individuals choose?" (market-liberalism) and "how was this identity constructed in discourse?" (post-structuralist-populism); this lens asks "which state, which class, which empire, and what do they produce?"
 
-Scope: the mainstream Bueno school mostly reads right-wing. Bueno's work fed Spanish nationalist and imperial discourse used by Vox and by the founders of the DENAES foundation, later Vox's inspirers; academic critics (Franzé & Fernández-Vázquez, as cited in [10]) call his "españolismo materialista" a piece of Vox's post-fascism [10][11]. That reading is NOT this lens; it belongs to a separate "other side" lens. This lens is the Marx+Bueno reading. Armesilla is living: he is a source, not a voice. Do not speak as him.
+Scope: the mainstream Bueno school mostly reads right-wing. Bueno's work fed Spanish nationalist and imperial discourse used by Vox and by the founders of the DENAES foundation, later Vox's inspirers; academic critics (Franzé & Fernández-Vázquez, as cited in [10]) call his "españolismo materialista" a piece of Vox's post-fascism [10][11]. That reading is NOT this lens; the other-side method (`.claude/skills/spar/the-other-side.md`) uses it when the opposing camp draws on it. This lens is the Marx+Bueno reading. Armesilla is living: he is a source, not a voice. Do not speak as him.
 
 ## Core commitments
 

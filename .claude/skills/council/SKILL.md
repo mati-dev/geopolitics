@@ -13,8 +13,9 @@ The user brings a claim (usually a note in `notes/`) or an open question. The go
 3. **Pick only the lenses the topic needs** from `council/`, 2 to 4, each adding an angle the others don't:
    - the lenses with most to say on this topic;
    - at least one `tension` of the leading view, including a counterweight to structural determinism when the note relies on it;
-   - `the-other-side` when the claim has an identifiable opposing camp;
    - `biological-determinism` only when the topic touches human nature.
+
+   When the claim has an identifiable opposing camp, also run the other-side method (`.claude/skills/spar/the-other-side.md`) as a separate agent: it is not a lens and does not count toward the 2 to 4.
 
    Say why each was picked. Run only on the user's yes.
 4. **Run each lens as a separate agent.** Lenses do not see each other's output. Give each: its lens file, the note, the agreed diagnosis, `PRINCIPLES.md`, and the Sourcing section of `CLAUDE.md`. Ask each for:
