@@ -35,7 +35,7 @@ Applies to everything written in the repo, articles included.
 
 ## Writing notes
 
-- Everything in English, except articles: each article has an English and a Spanish version, linked to each other.
+- Everything in English, except articles and the Spanish style guide (`style/es/`): each article has a Spanish and an English version, linked to each other.
 - The file name is the title (no `# H1`) and the link target. Use the plain, common name.
 - Opinions are the maintainers': do not write them on anyone's behalf or change them on your own.
 - Prefer linking to an existing note; search for it first.
