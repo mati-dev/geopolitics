@@ -1,6 +1,6 @@
 # Léxico
 
-Palabras y construcciones: qué usar y qué evitar. Se consulta al revisar. Ante una duda que no esté aquí: Fundéu y el DPD (`estilo/fuentes.md`); lo que se aprenda se añade aquí con su fuente.
+Palabras y construcciones: qué usar y qué evitar. Se consulta al revisar. Ante una duda que no esté aquí: Fundéu y el DPD (`references.md`); lo que se aprenda se añade aquí con su fuente.
 
 ## Palabras de bando
 
@@ -29,7 +29,7 @@ Un sujeto que hace algo, mejor que un sustantivo abstracto que "se produce".
 
 ## Términos técnicos
 
-Se usan cuando son el nombre exacto de algo y se definen la primera vez, como en `ESTILO.md`, 5.5. Si hay una palabra corriente que dice lo mismo, se usa esa.
+Se usan cuando son el nombre exacto de algo y se definen la primera vez, como en `guide.md`, 5.5. Si hay una palabra corriente que dice lo mismo, se usa esa.
 
 ## Español
 

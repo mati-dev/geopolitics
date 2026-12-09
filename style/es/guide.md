@@ -4,7 +4,7 @@ Cómo se escriben los artículos (`notes/articles/`). Las notas de concepto y de
 
 Este libro amplía `CLAUDE.md`, no lo contradice. Lo que allí se prohíbe (relleno, metáfora decorativa, explicar lo que el lector ya sabe) sigue prohibido. Lo que se añade es por qué un artículo bien escrito importa: se entiende antes, se recuerda más y obliga a pensar. El objetivo del proyecto es que el lector piense con más profundidad, no que asienta.
 
-Está en español porque los artículos se escriben primero en español. La adaptación al inglés tiene su propio archivo, en inglés (`estilo/english.md`).
+Es la guía de los artículos en español. Los artículos en inglés tienen la suya, en inglés (`../en/guide.md`). Las dos se escriben por separado, cada una fiel a su idioma, y no son traducción una de otra.
 
 ## 0. Cómo usar esta guía
 
@@ -18,78 +18,26 @@ Lo aceptable no es un error. Es el punto de partida: el borrador suele estar ah�
 
 Los ejemplos con datos salen de las fuentes del repo (More in Common, *The Perception Gap*, 2019; *Atlas de la polarización en España*, 2025; *Europe Talks Migration: España*, 2025). Los que no, llevan la marca *(ficticio)*: sus datos y sus opiniones son inventados para ilustrar la forma. **Ningún ejemplo de esta guía es una opinión de los mantenedores.**
 
-Las citas de autores publicados están en `estilo/citas.md`, con su fuente.
+Las citas de autores publicados están en `quotes.md`, con su fuente.
 
 ### Qué se lee y cuándo
 
-Este archivo es el núcleo: se lee entero antes de escribir un artículo. La carpeta `estilo/` es referencia y se consulta cuando hace falta, sobre todo al revisar:
+Este archivo es el núcleo: se lee entero antes de escribir un artículo. Los demás archivos de esta carpeta son referencia y se consultan cuando hace falta, sobre todo al revisar:
 
 | Archivo | Qué contiene | Cuándo |
 |---|---|---|
-| `estilo/recursos.md` | Figuras retóricas y metáfora, con ejemplos | Al escribir y al revisar |
-| `estilo/lexico.md` | Palabras de bando, eufemismos, calcos, construcciones, clichés | Al revisar |
-| `estilo/tics.md` | Tics de redacción automática y de tono | Al revisar |
-| `estilo/convenciones.md` | Números, fechas, comillas, mayúsculas, formato | Al revisar |
-| `estilo/english.md` | La adaptación al inglés | Al adaptar |
-| `estilo/citas.md` | Citas de autores publicados que ilustran las técnicas | Al buscar un modelo |
-| `estilo/fuentes.md` | Libros de estilo y diccionarios de referencia | Ante una duda que la guía no resuelve |
+| `devices.md` | Figuras retóricas y metáfora, con ejemplos | Al escribir y al revisar |
+| `lexicon.md` | Palabras de bando, eufemismos, calcos, construcciones, clichés | Al revisar |
+| `tics.md` | Tics de redacción automática y de tono | Al revisar |
+| `conventions.md` | Números, fechas, comillas, mayúsculas, formato | Al revisar |
+| `quotes.md` | Citas de autores publicados que ilustran las técnicas | Al buscar un modelo |
+| `references.md` | Libros de estilo y diccionarios de referencia | Ante una duda que la guía no resuelve |
 
 ## 1. Fondo y forma
 
 El fondo es del autor: el mantenedor o los mantenedores que firman el borrador. La forma es del redactor, sea persona o agente.
 
-### 1.1 El borrador
-
-Todo artículo parte de un borrador escrito con el estilo de `CLAUDE.md`, denso y sin forma. Contiene:
-
-- **Tesis**, en una frase.
-- **Argumentos**, en orden.
-- **Datos**, cada uno con su fuente.
-- **Objeciones conocidas** y qué se responde a cada una.
-- **Ángulo de entrada** (sección 2) y su material: la escena, el detalle, la cifra.
-- **Grado de certeza** de cada afirmación: "creo", "los datos indican", "no lo sé".
-
-Dónde vive: en `workbench/` si se acepta la propuesta del issue #7. Si no, como nota con `draft: true`, que Quartz deja fuera del sitio.
-
-### 1.2 La reescritura
-
-El artículo es una reescritura del borrador. **No añade afirmaciones, datos, opiniones, escenas ni citas que no estén en el borrador.** Cada frase del artículo sale de una línea del borrador o es forma pura (una transición, un ritmo). Una escena hipotética se puede escribir si se presenta como hipotética ("imagina que...").
-
-Hay cosas que parecen forma y son fondo.
-
-**El grado de certeza.**
-Borrador: *Creo que la conversación pública empeora la imagen que tenemos del otro. Los datos apuntan en esa dirección.*
-
-- **Mal:** La conversación pública destruye la imagen que tenemos del otro.
-  *(Quita el "creo" y sube la intensidad: "destruye".)*
-- **Aceptable:** Según los datos, la conversación pública empeora la imagen que tenemos del otro.
-  *(Los datos "apuntan"; no lo demuestran.)*
-- **Bien:** Creo que la conversación pública empeora la imagen que tenemos del otro. Los datos apuntan ahí: cuanto más la sigue uno, más se equivoca sobre el otro bando.
-
-**El detalle concreto.**
-Borrador: *Ayer intenté hablar de inmigración con unos amigos. A los pocos minutos hablábamos de demasiadas cosas a la vez, nadie entendía al otro y la conversación se estancó.*
-
-- **Mal:** Ayer, en una cena, un amigo dio un golpe en la mesa en cuanto salió la inmigración.
-  *(Inventa la cena y el golpe. Concretar inventando es mentir.)*
-- **Aceptable:** Ayer intenté hablar de inmigración con unos amigos y la conversación se estancó a los pocos minutos.
-- **Bien:** Ayer intenté hablar de inmigración con unos amigos. Aguantamos unos minutos. Luego hablábamos de demasiadas cosas a la vez, nadie entendía al otro y la conversación se paró.
-
-**La cifra.**
-Borrador: *El 39% apoya deportar a migrantes irregulares que trabajan; más de la mitad lo rechaza.*
-
-- **Mal:** Cuatro de cada diez españoles quieren deportar a los inmigrantes.
-  *(Redondea hacia arriba y quita "irregulares que trabajan".)*
-- **Aceptable:** El 39% apoya deportar a migrantes irregulares que trabajan.
-  *(Exacto pero incompleto: falta la cifra que le da sentido.)*
-- **Bien:** El 39% apoya deportar a migrantes irregulares que trabajan. Más de la mitad lo rechaza.
-
-**La intención.** *(ficticio)*
-Borrador: *Los medios que viven de la audiencia publican lo que la retiene, y el conflicto la retiene.*
-
-- **Mal:** Los medios nos quieren enfrentados.
-  *(Convierte un mecanismo en una intención. Va contra la lente del repo.)*
-- **Aceptable:** A los medios les conviene el conflicto porque genera audiencia.
-- **Bien:** Un medio que vive de la audiencia publica lo que la retiene, y el conflicto la retiene. Para que el resultado sea un país enfrentado no hace falta que nadie en la redacción lo quiera.
+Qué contiene el borrador y la regla de fidelidad (el artículo no añade nada al borrador: ni afirmaciones, ni datos, ni escenas, ni cambios de certeza) están en la skill `/article`, comunes a los dos idiomas. Esta guía trata solo de la forma.
 
 ## 2. Ángulos de entrada
 
@@ -313,7 +261,7 @@ Dos reglas que no se olvidan nunca:
 - **"No es X, es Y"** con un X que nadie había dicho es el tic más reconocible de la redacción automática. La antítesis solo vale si el lector de verdad cree X.
 - **Metáfora**: solo la funcional, la que transporta un mecanismo que lo literal no transmite igual de rápido. Ante la duda, la versión literal.
 
-El catálogo, con ejemplos en tres grados, está en `estilo/recursos.md`.
+El catálogo, con ejemplos en tres grados, está en `devices.md`.
 
 ## 8. Datos y citas
 
@@ -403,7 +351,6 @@ El cierre es la consecuencia más fuerte del argumento, lo que queda abierto, o 
 - [ ] El otro bando está descrito como él se describiría.
 - [ ] Leído en voz alta: el ritmo alterna y ninguna frase obliga a tomar aire.
 - [ ] Cada figura pasa la prueba de quitarla. Como mucho una metáfora, y funcional.
-- [ ] Ningún tic de `estilo/tics.md` ni error de `estilo/lexico.md`.
-- [ ] Números, comillas y formato según `estilo/convenciones.md`.
+- [ ] Ningún tic de `tics.md` ni error de `lexicon.md`.
+- [ ] Números, comillas y formato según `conventions.md`.
 - [ ] El cierre no resume, no termina en aforismo y no dice al lector qué hacer.
-- [ ] La versión inglesa es una adaptación con el mismo fondo, no una traducción literal.

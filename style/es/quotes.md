@@ -82,7 +82,7 @@ Qué hace: frase corta y luego polisíndeton. Cada "and" añade peso y la lista 
 > Defenceless villages are bombarded from the air, the inhabitants driven out into the countryside, the cattle machine-gunned, the huts set on fire with incendiary bullets: this is called *pacification*.
 
 George Orwell, "Politics and the English Language" (1946). [Fuente](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/)
-Qué hace: primero los hechos, uno tras otro; después el eufemismo que los tapa. Ver "Eufemismos" en `estilo/lexico.md`. (Original: "bombarded", a menudo mal citado como "bombed".)
+Qué hace: primero los hechos, uno tras otro; después el eufemismo que los tapa. Ver "Eufemismos" en `lexicon.md`. (Original: "bombarded", a menudo mal citado como "bombed".)
 
 > Pero la sintaxis no engaña […] Su estilo es un cauce limpio que arrastra cantos rodados.
 

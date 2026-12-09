@@ -1,6 +1,6 @@
 # Recursos
 
-Catálogo de figuras y reglas de la metáfora. Parte de `ESTILO.md` (sección 7); se consulta al escribir y al revisar.
+Catálogo de figuras y reglas de la metáfora. Parte de `guide.md` (sección 7); se consulta al escribir y al revisar.
 
 ## Figuras
 

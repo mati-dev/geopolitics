@@ -1,6 +1,6 @@
 # Fuentes
 
-Obras de referencia para las dudas que esta guía no resuelve. No se copian en el repo: se enlazan o se citan. Lo que se aprenda consultándolas se añade al archivo de `estilo/` que corresponda, con la fuente.
+Obras de referencia para las dudas que esta guía no resuelve. No se copian en el repo: se enlazan o se citan. Lo que se aprenda consultándolas se añade al archivo de esta carpeta que corresponda, con la fuente.
 
 ## Para consultar al escribir
 
