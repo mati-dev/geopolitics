@@ -1,10 +1,23 @@
 # CLAUDE.md
 
-Knowledge base of the owner's political opinions, as Markdown notes in `notes/` linked with `[[wiki links]]`. Tooling is in `README.md`.
+Knowledge base of its maintainers' political opinions, as Markdown notes in `notes/` linked with `[[wiki links]]`. Tooling is in `README.md`.
 
 ## How we work
 
-The owner brings a topic and we discuss two things: the political question itself, and how to capture it in the repo. Structure is built as it is needed. Note types (schema + template + folder, see `README.md`) are added only when a discussion calls for one, and agreed with the owner first. Untyped notes are fine.
+A maintainer brings a topic and we discuss two things: the political question itself, and how to capture it in the repo. Structure is built as it is needed. Note types (schema + template + folder, see `README.md`) are added only when a discussion calls for one, and agreed among maintainers first. Untyped notes are fine.
+
+Discussions follow `PRINCIPLES.md`, shared by all maintainers. Read it at the start of every session.
+
+## Maintainers
+
+Everyone listed here is a maintainer, with the same rights. Owning the repo on GitHub gives no extra say. To join, open a PR that adds yourself.
+
+- mati-dev
+- omglikeomg
+
+- **Claims.** When maintainers disagree on a claim, the note records who holds which position. Changing a claim needs the yes of the maintainers who hold it.
+- **Structure** (types, skills, policies) changes by consensus: every maintainer who reviewed the change agrees and no objection is left open.
+- Notes name maintainers by GitHub handle, never by real name.
 
 ## Lens
 
@@ -24,7 +37,7 @@ Applies to everything written in the repo, articles included.
 
 - Everything in English, except articles: each article has an English and a Spanish version, linked to each other.
 - The file name is the title (no `# H1`) and the link target. Use the plain, common name.
-- Opinions are the owner's: do not write them on their behalf or change them on your own.
+- Opinions are the maintainers': do not write them on anyone's behalf or change them on your own.
 - Prefer linking to an existing note; search for it first.
 - A typed note starts from `templates/<type>.md`.
 - Before committing, run `npm run validate`.

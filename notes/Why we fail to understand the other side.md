@@ -4,7 +4,7 @@ aliases: [Understanding asymmetry, You don't have all the information]
 
 **Claim.** When you cannot understand why someone holds an opinion, you are missing information about how they reached it. This holds whatever one believes about free will: an opinion, chosen or determined, is produced from inputs (context, experience, information, temperament), and you see your own inputs but not theirs.
 
-(The owner's own position is closer to no free will, see [[Structural determinism]]. The argument does not depend on it.)
+(mati-dev's own position is closer to no free will, see [[Structural determinism]]. The argument does not depend on it.)
 
 ## Why the gap goes unnoticed
 
