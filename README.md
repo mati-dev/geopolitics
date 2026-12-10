@@ -35,7 +35,7 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 - **Types** are optional, added only when a discussion needs one (see below). Current types: `concept` and `source`.
 - **Sources** follow the sourcing policy in `CLAUDE.md`. Each publisher's leaning and stake are recorded once in [`PUBLISHERS.md`](PUBLISHERS.md).
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
-- **[Council lenses](council/README.md)**: ten traditions to test claims against, each with its counterweight. Not published.
+- **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.
 - **Style guides**: [`style/es/`](style/es/guide.md) and [`style/en/`](style/en/guide.md), one per language, for articles. Notes follow the style rules in `CLAUDE.md`.
 - **Skills** (Claude Code, in `.claude/skills/`): `/spar`, `/council`, `/article`, `/source-check`, `/source-archive`, `/source-expand`, `/source-report`.
 
