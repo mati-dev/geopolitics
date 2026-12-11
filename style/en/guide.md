@@ -160,7 +160,7 @@ First person when the author gives an opinion or tells what happened. Never for 
 
 - **Bad:** It could be argued that... / One might suggest that...
 - **Acceptable:** It seems reasonable to think the conversation fails because of how it's set up.
-- **Good:** I think the conversation fails because of how it's set up, not because of the people in it.
+- **Good:** My bet is that the conversation fails because of how it's set up, not because of the people in it.
 
 Contractions are fine. They set the register: one person talking to another.
 
@@ -172,7 +172,7 @@ If the draft has a thesis, the article argues for it. Rhetorical even-handedness
 
 - **Bad:** There are arguments on both sides, and readers must draw their own conclusions.
 - **Acceptable:** Although there are good arguments against it, I lean toward separating the questions.
-- **Good:** Separating the questions is the only way out. The strongest objection is time: a conversation can't spend six turns on definitions. That's true, and it's why I think it has to happen in writing.
+- **Good:** Separating the questions is the only way out. The strongest objection is time: a conversation can't spend six turns on definitions. That's true, and it's why it has to happen in writing.
 
 Each objection goes where the argument it attacks is made, as a counterpoint along the way, not in a block before the ending: that is where the reader raises it. If the draft has a person who holds it (5.8), let that person raise it.
 
@@ -186,18 +186,19 @@ Say it once, where it belongs, with its reason. Don't spread it across the text 
 - **Acceptable:** The conversation probably fails because of its structure, though there could be other causes.
 - **Good:** The conversation fails because of its structure. What I'm not sure of is how much the topic matters: maybe it fails worse with immigration than with other issues, and I have no data to tell.
 
-The same goes for "I think." Certainty is content (`/article`, Fidelity): for each claim, the reader must be able to tell how sure the author is. It doesn't need a mark on each claim; repeated twenty times, "I think" is monotone. One mark can scope a passage:
+The same goes for "I think." Certainty is content (`/article`, Fidelity): for each claim, the reader must be able to tell how sure the author is. But an article doesn't stand on "I think"; it stands on the case it makes. So:
 
-- A mark that opens a passage ("Here is what I think happens:") covers each claim after it, up to the next subhead or the next mark. A mark inside a sentence covers only that sentence.
-- A claim with a different certainty inside the passage gets its own mark ("the data suggest," "I don't know").
-- Data carry their certainty in the source and the verb ("the survey found," "suggest"), not in "I think."
-- When in doubt, mark again. Fidelity wins over cadence.
+- Don't write "I think." Carry the draft's "I think" in the shape of the argument: what is reasoned ("if this happens, that follows"), what is wagered ("my bet is..."), what is asked and left open. The reader should see why, not how much faith the author has.
+- A mark that opens a paragraph covers that paragraph, nothing more. A mark inside a sentence covers only that sentence.
+- A claim with a different certainty inside the paragraph gets its own mark ("the data suggest," "I don't know").
+- Data carry their certainty in the source and the verb ("the survey found," "suggest").
+- A claim the draft backs only with the author's belief isn't ready: ask the author for the case (a figure, an example, a line of reasoning) before writing it. Writing it as fact for the sake of cadence fails Fidelity.
 
 - **Bad:** I think each of us answers a different question. I think conceding a point reads as switching sides. I think the conversation can't work this way.
-  *(Correct, and monotone.)*
+  *(Correct, and monotone: it asks for faith instead of giving reasons.)*
 - **Bad:** Each of us answers a different question. Conceding a point reads as switching sides. The conversation can't work this way.
-  *(Drops the draft's "I think": a Fidelity failure.)*
-- **Good:** Here is what I think goes wrong. Each of us answers a different question. Conceding a point reads as switching sides. This way, the conversation can't work.
+  *(Drops the draft's certainty: a Fidelity failure.)*
+- **Good:** My hypothesis is that each of us answers a different question, and what follows from it is uncomfortable: if conceding a point reads as switching sides, nobody concedes one, and the conversation can't work.
 
 ### 5.4 Irony
 

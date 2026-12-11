@@ -35,7 +35,7 @@ Este archivo es el núcleo: se lee entero antes de escribir un artículo. Los de
 
 ### La tradición
 
-El modelo es la revista de no ficción larga para el lector general (*Jot Down*, *Letras Libres*), no el artículo académico. El autor piensa delante del lector como en una conversación larga: con personas, lugares y escenas que llevan el argumento (5.8), con ritmo que alterna (6.1) y con ironía cuando señala una contradicción (5.4). Los modelos de técnica están en `quotes.md` (Bustos, Bolaño, Unamuno).
+El modelo es el reportaje y el ensayo largos de revista para el lector general, no el artículo académico: el texto se lee hasta el final porque engancha, no porque obligue. El autor piensa delante del lector como en una conversación larga: con personas, lugares y escenas que llevan el argumento (5.8), con ritmo que alterna (6.1) y con ironía cuando señala una contradicción (5.4). Los modelos de técnica están en `quotes.md` (Bustos, Bolaño, Unamuno).
 
 ## 1. Fondo y forma
 
@@ -156,7 +156,7 @@ En primera persona cuando el autor opina o cuenta. Nunca para una opinión que n
 
 - **Mal:** Este autor considera que... / Se podría argumentar que...
 - **Aceptable:** Parece razonable pensar que la conversación falla por su estructura.
-- **Bien:** Creo que la conversación falla por cómo está montada, no por quienes participan en ella.
+- **Bien:** Mi apuesta es que la conversación falla por cómo está montada, no por quienes participan en ella.
 
 ### 5.2 Tomar posición
 
@@ -166,7 +166,7 @@ Si el borrador tiene una tesis, el artículo la defiende. La equidistancia retó
 
 - **Mal:** Hay argumentos a favor y en contra, y cada uno debe sacar sus conclusiones.
 - **Aceptable:** Aunque hay buenos argumentos en contra, me inclino a pensar que separar las preguntas es la salida.
-- **Bien:** Separar las preguntas es la única salida. La objeción más seria es que no hay tiempo: una conversación no admite seis turnos de definiciones. Es cierto, y por eso creo que hay que hacerlo por escrito.
+- **Bien:** Separar las preguntas es la única salida. La objeción más seria es que no hay tiempo: una conversación no admite seis turnos de definiciones. Es cierto, y por eso hay que hacerlo por escrito.
 
 Cada objeción va donde está el argumento al que ataca, como contrapunto por el camino, no en un bloque antes del cierre: ahí es donde el lector la piensa. Si el borrador tiene una persona que la sostiene (5.8), que la plantee ella.
 
@@ -180,18 +180,19 @@ Se dice una vez, donde está, con su motivo. No se reparte por todo el texto com
 - **Aceptable:** Probablemente la conversación falla por su estructura, aunque podría haber otras causas.
 - **Bien:** La conversación falla por su estructura. De lo que no estoy seguro es de cuánto pesa el tema: quizá con la inmigración falla más que con otros asuntos, y no tengo datos para saberlo.
 
-Lo mismo vale para el "creo". La certeza es fondo (`/article`, Fidelity): el lector tiene que poder saber, de cada afirmación, cuán seguro está el autor. No hace falta marcar cada una; un "creo" repetido veinte veces suena monótono. Una marca puede abarcar un pasaje:
+Lo mismo vale para el "creo". La certeza es fondo (`/article`, Fidelity): el lector tiene que poder saber, de cada afirmación, cuán seguro está el autor. Pero un artículo no se sostiene sobre "creo": se sostiene sobre el caso que hace. Por eso:
 
-- Una marca que abre un pasaje ("Esto es lo que creo que pasa:") cubre cada afirmación que sigue, hasta el siguiente intertítulo o la siguiente marca. Una marca dentro de una frase cubre solo esa frase.
-- Una afirmación con otra certeza dentro del pasaje lleva su propia marca ("los datos apuntan", "no lo sé").
-- Los datos llevan la certeza en la fuente y el verbo ("la encuesta encontró", "sugieren"), no en "creo".
-- Ante la duda, se marca otra vez. La fidelidad gana al ritmo.
+- No se escribe "creo". El "creo" del borrador se traduce en la forma del argumento: lo que se razona ("si esto pasa, aquello se sigue"), lo que se apuesta ("mi apuesta es que..."), lo que se pregunta y queda abierto. Lo que el lector debe ver es por qué, no cuánta fe tiene el autor.
+- Una marca que abre un párrafo cubre ese párrafo, nada más. Una marca dentro de una frase cubre solo esa frase.
+- Una afirmación con otra certeza dentro del párrafo lleva su propia marca ("los datos apuntan", "no lo sé").
+- Los datos llevan la certeza en la fuente y el verbo ("la encuesta encontró", "sugieren").
+- Una afirmación que en el borrador solo tiene detrás la creencia del autor no está lista: hay que pedir al autor el caso (un dato, un ejemplo, un razonamiento) antes de escribirla. Escribirla como hecho para ganar ritmo falla la fidelidad.
 
 - **Mal:** Creo que cada uno responde a una pregunta distinta. Creo que conceder un punto se lee como cambiar de bando. Creo que así la conversación no puede funcionar.
-  *(Correcto, y monótono.)*
+  *(Correcto, y monótono: pide fe en lugar de dar razones.)*
 - **Mal:** Cada uno responde a una pregunta distinta. Conceder un punto se lee como cambiar de bando. Así la conversación no puede funcionar.
-  *(Pierde el "creo" del borrador: falla la fidelidad.)*
-- **Bien:** Esto es lo que creo que falla. Cada uno responde a una pregunta distinta. Conceder un punto se lee como cambiar de bando. Así, la conversación no puede funcionar.
+  *(Pierde la certeza del borrador: falla la fidelidad.)*
+- **Bien:** Mi hipótesis es que cada uno responde a una pregunta distinta, y lo que se sigue de ella es incómodo: si conceder un punto se lee como cambiar de bando, nadie concede ninguno, y la conversación no puede funcionar.
 
 ### 5.4 Ironía
 
