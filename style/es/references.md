@@ -13,6 +13,10 @@ Obras de referencia para las dudas que esta guía no resuelve. No se copian en e
 - ***Libro de estilo de El País*** (Aguilar). El manual de referencia del periodismo español: cientos de páginas sobre palabras, expresiones y extranjerismos que usar o evitar. Se cita; no se copia.
 - ***Libro de estilo de la lengua española según la norma panhispánica*** (RAE, Espasa, 2018). Ortografía y tipografía aplicadas a la escritura.
 
+## Modelos de registro
+
+- ***Jot Down***: revista española de reportaje, entrevista y ensayo largos para el lector general. Referencia del registro de los artículos: escenas, voces, ritmo variado. Se lee como modelo; no se copia. https://www.jotdown.es
+
 ## En inglés
 
 - George Orwell, "Politics and the English Language" (1946). Sobre cómo el lenguaje político esconde lo que describe. https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/

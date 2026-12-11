@@ -2,7 +2,7 @@
 
 How articles in English are written (`notes/articles/`). Concept and source notes follow only the style rules in `CLAUDE.md`.
 
-This guide builds on `CLAUDE.md` and contradicts none of it. What is banned there (filler, decorative metaphor, explaining what the reader already knows) stays banned. What this adds is why a well-written article matters: it is understood sooner, remembered longer, and makes the reader think. The project's aim is a reader who thinks harder, not one who agrees.
+This guide builds on `CLAUDE.md`, which lets it decide how its rules apply to articles. What is banned there (filler, decorative metaphor, explaining what the reader already knows) stays banned. What this adds is why a well-written article matters: it is understood sooner, remembered longer, and makes the reader think. The project's aim is a reader who thinks harder, not one who agrees.
 
 It is the guide for articles in English, written in American English. Articles in Spanish have their own guide (`../es/guide.md`). The two are written separately, each true to its language, and neither is a translation of the other.
 
@@ -35,8 +35,9 @@ This file is the core: read it whole before writing an article. The other files 
 
 ### The tradition
 
-American nonfiction prose has a house tradition, and this guide follows it. Three ideas carry most of the weight:
+American nonfiction prose has a house tradition, and this guide follows it. Four ideas carry most of the weight:
 
+- **The magazine essay** (Orwell's essays, Didion's reporting; `quotes.md`): the register. Articles are written for a general reader, as a long-form magazine writes, not as a paper does. People, places, and scenes carry the argument (5.8), and the cadence varies (6.4).
 - **Classic style** (Thomas & Turner; Pinker): the writer has seen something and points the reader at it, as one intelligent person talking to another. Writing as "a window onto the world" (Pinker). It suits analysis: the data are there for the reader to see too. One limit: classic style poses as if the truth were simply seen. When the draft says "the data suggest," the article says "suggest."
 - **Characters and actions** (Joseph Williams): prose reads as clear when the main characters are the subjects of the sentences and their crucial actions are the verbs. This repo explains outcomes through actors and their incentives; Williams' rule is that lens applied to grammar.
 - **Old before new** (Gopen & Swan): a sentence starts with what the reader already has and ends with what is new. The end of the sentence is the stress position.
@@ -131,11 +132,22 @@ A statement or a concrete question, in sentence case. No academic subtitle after
 - **Good:** We're less divided than we think
 - **Good:** Why we can't talk about politics
 
-Subheads follow the same rule. They are claims that move the argument forward, not labels.
+Subheads follow the same rule, with one difference: a subhead makes the reader want the section, it doesn't give away its conclusion. A question the section answers, a concrete detail from it, or a phrase from inside it. Not a label, and not the section's thesis stated in advance.
 
 - **Bad:** Introduction / Analysis / Conclusion
 - **Acceptable:** The data
-- **Good:** The goal is understanding, not consensus
+- **Acceptable:** The goal is understanding, not consensus
+  *(States the section's conclusion: the reader can skip the section.)*
+- **Good:** What a Democrat thinks a Republican is
+
+The dek (the line under the headline, in the frontmatter as `description:`) is what most readers see before deciding to read: in search, in a shared link. One or two sentences that say what the piece argues and why it matters to the reader. It doesn't repeat the headline, and it doesn't hold the thesis back as bait.
+
+- **Bad:** An exploration of polarization and the challenges of political dialogue today.
+  *(A label: no claim, no reason to read.)*
+- **Acceptable:** Public conversation about politics doesn't work. This article explains why.
+  *(States the claim, then announces.)*
+- **Good:** A claim takes seconds and a rebuttal minutes, and conceding reads as switching sides. That's why we can't talk about politics, and why it isn't anyone's fault.
+  *(Dek for* Why we can't talk about politics.*)*
 
 ## 4. The first sentence
 
@@ -149,6 +161,14 @@ The way in is in the first two sentences. Banned: throat-clearing, the dictionar
 
 The first paragraph tells the reader why to keep reading without announcing it. "In this article, I will explore..." is banned.
 
+By the third paragraph, the reader knows what the piece argues and why it matters to them: the nut graf. A way in that delays it (the scene, the detail) earns the delay by leading straight to it. A reader who reaches the fourth paragraph without knowing the thesis is reading an anecdote, not an argument.
+
+*(fictitious)*
+
+- **Bad:** *(Four paragraphs of the briefing, then:)* This raises many questions about political language.
+- **Acceptable:** *(After the briefing:)* Politicians talk more and more about narratives.
+- **Good:** *(After the briefing:)* "Narrative" is how a spokeswoman says "our version" without saying there is another one. When a government talks about narratives, it has stopped arguing about the facts.
+
 ## 5. Voice
 
 ### 5.1 First person
@@ -157,7 +177,7 @@ First person when the author gives an opinion or tells what happened. Never for 
 
 - **Bad:** It could be argued that... / One might suggest that...
 - **Acceptable:** It seems reasonable to think the conversation fails because of how it's set up.
-- **Good:** I think the conversation fails because of how it's set up, not because of the people in it.
+- **Good:** My bet is that the conversation fails because of how it's set up, not because of the people in it.
 
 Contractions are fine. They set the register: one person talking to another.
 
@@ -169,7 +189,11 @@ If the draft has a thesis, the article argues for it. Rhetorical even-handedness
 
 - **Bad:** There are arguments on both sides, and readers must draw their own conclusions.
 - **Acceptable:** Although there are good arguments against it, I lean toward separating the questions.
-- **Good:** Separating the questions is the only way out. The strongest objection is time: a conversation can't spend six turns on definitions. That's true, and it's why I think it has to happen in writing.
+- **Good:** Separating the questions is the only way out. The strongest objection is time: a conversation can't spend six turns on definitions. That's true, and it's why it has to happen in writing.
+
+Each objection goes where the argument it attacks is made, as a counterpoint along the way, not in a block before the ending: that is where the reader raises it. If the draft has a person who holds it (5.8), let that person raise it.
+
+The objections are the strongest ones a reader who disagrees would raise, not the ones easiest to answer. A piece that answers only weak objections reads as a strawman, and the reader who disagrees stops reading at the first one missing. Where the draft concedes a point, concede it plainly, not in a subordinate clause: a concession costs the argument less than the reader's trust. If the draft answers only weak ones, ask the author (`/editorial`).
 
 ### 5.3 Doubt
 
@@ -180,6 +204,20 @@ Say it once, where it belongs, with its reason. Don't spread it across the text 
 - **Bad:** Perhaps, in some sense, the conversation may be failing, possibly because of its structure.
 - **Acceptable:** The conversation probably fails because of its structure, though there could be other causes.
 - **Good:** The conversation fails because of its structure. What I'm not sure of is how much the topic matters: maybe it fails worse with immigration than with other issues, and I have no data to tell.
+
+The same goes for "I think." Certainty is content (`/article`, Fidelity): for each claim, the reader must be able to tell how sure the author is. But an article doesn't stand on "I think"; it stands on the case it makes. So:
+
+- Carry the draft's "I think" mostly in the shape of the argument: what is reasoned ("if this happens, that follows"), what is wagered ("my bet is..."), what is asked and left open. The reader should see why, not how much faith the author has. "I think" itself appears at most twice per article, where the author's own judgment is the point (Orwell: "I think the following rules will cover most cases"). Vary the shapes: "my bet" or "my hypothesis" repeated is the same monotone with new words (`tics.md`).
+- A mark that opens a paragraph covers that paragraph, nothing more. A mark inside a sentence covers only that sentence.
+- A claim with a different certainty inside the paragraph gets its own mark ("the data suggest," "I don't know").
+- Data carry their certainty in the source and the verb ("the survey found," "suggest").
+- A claim the draft backs only with the author's belief isn't ready: ask the author for the case (a figure, an example, a line of reasoning) before writing it. Writing it as fact for the sake of cadence fails Fidelity.
+
+- **Bad:** I think each of us answers a different question. I think conceding a point reads as switching sides. I think the conversation can't work this way.
+  *(Correct, and monotone: it asks for faith instead of giving reasons.)*
+- **Bad:** Each of us answers a different question. Conceding a point reads as switching sides. The conversation can't work this way.
+  *(Drops the draft's certainty: a Fidelity failure.)*
+- **Good:** My hypothesis is that each of us answers a different question, and what follows from it is uncomfortable: if conceding a point reads as switching sides, nobody concedes one, and the conversation can't work.
 
 ### 5.4 Irony
 
@@ -204,6 +242,22 @@ When a pattern recurs and has no name, give it one. Define it once, use it the s
 - **Good:** This has a name: false polarization, the belief that the other side is more extreme than it is.
 - **Good (coined):** Call it the cost of conceding: what you lose in public when you grant the other side a point.
 
+A label is different from a name: a short noun phrase the piece uses for something concrete without coining it (*the gains*, *the shift*, *the gap*). Labels drift. Repeated across sections, a label loses what it stood for, or starts standing for something else, and the reader can't tell. So:
+
+- The first use is concrete: whose, from what, since when.
+- After a subhead or several paragraphs, restate it concretely.
+- When what it refers to changes, the words change.
+
+The test: replace each use with the label's first concrete statement. If the sentence becomes false or ambiguous, the label has drifted. A drift that comes from the draft is content: ask the author which they mean (`/editorial`).
+
+*(fictitious)*
+
+- **Bad:** *(Section 1)* Since 1990, the savings from automation went to shareholders. *(Section 3)* We should share the savings as free time.
+  *(Section 3's savings are future ones, from another technology: one label, two things.)*
+- **Acceptable:** *(Section 3)* We should share the savings from the next wave of automation as free time.
+  *(Correct, but still "the savings" in both places.)*
+- **Good:** *(Section 1)* Since 1990, what automation saved in labor costs went to shareholders. *(Section 3)* What the next wave saves could go to workers, as time.
+
 ### 5.6 The reader
 
 Give the reader the evidence and let them get there. Don't tell them what to feel.
@@ -222,6 +276,40 @@ Before criticizing a position, state it in terms its holders would accept (the I
 - **Acceptable:** Those who want more border control worry about security and public services.
 - **Good:** 60% of respondents want both more border control and more legal ways in. The majority position isn't open or closed: it's about how people get in.
 
+### 5.8 People, places, and references
+
+An argument is easier to follow through a case: a person, in a place, doing something. Use the draft's scenes, cases, and voices where they carry an argument, not only in the opening: a person's case instead of an abstract objection, a named place instead of "in some countries." The reader also judges the piece against references they already hold (a book, a case, an episode of their country's history); when the draft has one, put it where it bears on the argument.
+
+All of it comes from the draft (`/article`, Fidelity). A scene, person, quote, or reference the draft doesn't have is invented, however vivid. If the draft has none, ask the author; don't supply one. A hypothetical is allowed only presented as one ("imagine..."). A reference belongs to the draft, so both versions carry it; where this version's reader won't know it, explain it in a clause.
+
+*(fictitious)*
+
+- **Bad:** Maria, a waitress in Seville, earns less every year because of immigration.
+  *(Not in the draft: invented.)*
+- **Acceptable:** Some argue that immigration lowers wages.
+  *(An objection no one in the piece holds.)*
+- **Good:** A friend of mine owns a bar. He pays his waiters less than five years ago, and he blames immigration.
+  *(The draft's case, raising the objection.)*
+
+A case stands for something larger. Move between the two: from the person to the system that explains them, and back, so the reader sees the mechanism working on someone. This is the repo's lens in narrative form: the case shows the behavior, the system explains it. A case with no system is an anecdote; a system with no case is a report.
+
+*(fictitious)*
+
+- **Bad:** My friend blames immigration for his waiters' wages. He's wrong, and the data prove it.
+  *(Judges the person; no system.)*
+- **Acceptable:** My friend blames immigration for his waiters' wages. Studies of the effect of immigration on wages disagree.
+  *(Case and system side by side, not connected.)*
+- **Good:** My friend pays his waiters less than five years ago, and he blames immigration. From behind his bar, it's the change he can see: new faces asking for work. What he can't see from there is what else changed in those five years.
+
+### 5.9 What to aim for
+
+Most of this guide says what to avoid. Avoiding all of it gives acceptable prose that no one remembers. A voice is what makes a reader come back, and it is made of things the guide allows and the draft holds:
+
+- **A stake.** Why this matters to the author, if the draft says so. The reader trusts an argument more when they can see what it costs its author.
+- **Conceding against yourself.** The writer's own contradiction (section 2) and the objection that is right (5.2).
+- **Precision as edge.** The exact word, the exact number, the mechanism named flatly (5.4). Edge comes from precision, not from adjectives.
+- **A turn.** At least one moment where the piece goes where the reader didn't expect: the draft's *What's new*, placed where the reader feels it.
+
 ## 6. Rhythm and sentence shape
 
 ### 6.1 Characters as subjects, actions as verbs
@@ -233,7 +321,17 @@ Find who is doing what. Make the who the subject and the what the verb. Abstract
   *(Still no one doing anything.)*
 - **Good:** People stopped conceding points.
 
-The characters can be institutions or abstractions ("The format rewards certainty"), as long as they act. A nominalization that names a known thing (*immigration*, *taxation*) or picks up the previous sentence ("This decision...") is fine.
+A nominalization that names a known thing (*immigration*, *taxation*) is fine. One that picks up the previous sentence ("This decision...") is fine when what it refers to is in that sentence; further back, it is a label (5.5).
+
+An institution can be a character ("The network reported the poll's margin of error as its result"): it is people with a way of deciding. An abstraction (*power*, *the market*, *the system*, *the format*) can be the subject only if a sentence nearby says who acts through it and how. Otherwise it is reification: the abstraction stands in for the actors and the mechanism the argument should show. That is the repo's lens skipped, not applied.
+
+*(fictitious)*
+
+- **Bad:** Power decided who kept the savings.
+  *(Who, and through what?)*
+- **Acceptable:** Those with more bargaining power kept more of the savings.
+  *(A group, but no mechanism.)*
+- **Good:** Shareholders kept most of the savings. The board voted them into buybacks, and the union contract had expired the year before.
 
 ### 6.2 Old before new, weight at the end
 
@@ -266,6 +364,8 @@ The long sentence develops, qualifies, accumulates. The short one lands or turns
 - **Acceptable:** Immigration isn't one question but several: empirical (wages, public finances, crime) and about values (what we owe newcomers, what we ask of them). Each person answers a different one, so nobody answers the same one.
 - **Good:** Immigration isn't one question but several. Some are empirical: what happens to wages, to public finances, to crime. Others are about values: what we owe the people who come and what we ask of them. Each of us answers a different one. Nobody answers the same one.
 
+Length is one part of cadence. The others: a question left for the reader (`devices.md`), a dry ironic line (5.4), a sentence that turns against the one before. An article of uniform short declaratives is the telegram at full length: it reads like a report.
+
 ### 6.5 Paragraphs
 
 Vary the length. A one-sentence paragraph is a punch: one or two per article at most. A paragraph handles one idea. If it handles two, split it. If the idea needs a page, the problem is the idea.
@@ -284,7 +384,7 @@ Vary the length. A one-sentence paragraph is a punch: one or two per article at 
 
 ### 6.7 Out loud
 
-Read every article aloud before publishing. If you need a breath mid-sentence, a clause is too many. If it sounds like a telegram, one is missing. If a word repeats two lines apart by accident, rewrite the sentence; don't swap in a strained synonym. English tolerates repetition better than Spanish: repeating the key term is often clearer than varying it.
+Read every article aloud before publishing. If you need a breath mid-sentence, a clause is too many. If it sounds like a telegram, one is missing. If a word repeats two lines apart by accident, rewrite the sentence; don't swap in a strained synonym. English tolerates repetition better than Spanish: repeating a defined term is often clearer than varying it. A label is another matter (5.5).
 
 ## 7. Devices
 
@@ -304,6 +404,13 @@ The catalog, with examples in three grades, is in `devices.md`.
 - **Bad:** Voters wildly exaggerate how extreme the other side is.
 - **Acceptable:** Voters think 55% of the other party holds extreme views.
 - **Good:** They think it's 55%. The real figure is about 30%.
+
+One number per point. A paragraph that stacks four percentages reads as a table, and the reader keeps none. Lead with the one that hits and give the others their own place where the argument needs them. Every number in the draft stays in the article (`/article`, parity); if there are too many, ask the author to cut some from the draft.
+
+- **Bad:** 60% want more border control and more legal ways in, 90% want more resources against trafficking, and 39% support deporting irregular migrants who work, against more than half who oppose it.
+- **Good:** 60% want more border control and more legal ways in, both at once. *(The 90% and the 39% come later, each where its argument is.)*
+
+When the point is the comparison itself (several groups on one measure, one measure over time), a chart or a short table says it better than a paragraph. The text then says what the reader should see in it, in one sentence, and the figure carries the rest. A chart's data come from the draft like any other number, with its source.
 
 ### 8.2 No adverbs judging the number
 
@@ -334,11 +441,11 @@ Round toward what the number says, never toward what suits the argument. "Almost
 
 ### 8.6 The source in the text
 
-In the body, a short attribution; the full reference goes in the sources section.
+In the body, say who did the work and what they are, in a phrase, as you'd introduce them in conversation: the reader weighs a finding by who found it. No "et al." in the body; name the lead author or the institution. The full reference goes in the sources section. The phrase comes from the draft (the author takes it from the source note or `PUBLISHERS.md`, never from memory), and it describes, it doesn't praise ("a leading economist").
 
-- **Bad:** A study found that...
-- **Acceptable:** A More in Common study found that...
-- **Good:** According to *The Perception Gap* (More in Common, 2019), ...
+- **Bad:** A study found that... / Yudkin et al. (2019) found that...
+- **Acceptable:** According to *The Perception Gap* (More in Common, 2019), ...
+- **Good:** More in Common, a nonprofit whose mission is reducing polarization, asked Democrats and Republicans about the other side.
 
 ### 8.7 Quotes
 
@@ -379,12 +486,18 @@ The ending is the argument's strongest consequence, what remains open, or a retu
 
 - [ ] There is a draft, and the article adds nothing that isn't in it: no claims, data, scenes, or change in certainty.
 - [ ] The way in is in the first two sentences.
-- [ ] Headline and subheads are concrete statements or questions, not labels, in sentence case.
-- [ ] Characters are subjects, actions are verbs; agents are named where responsibility matters.
+- [ ] Headline is a concrete statement or question; subheads invite reading on, neither labels nor the section's thesis. Sentence case.
+- [ ] Characters are subjects, actions are verbs; agents are named where responsibility matters, and no abstraction acts without one (6.1).
+- [ ] Each recurring label refers to the same concrete thing every time, restated after each subhead (5.5).
 - [ ] Every number has a source and a comparison, with no adverbs judging it.
 - [ ] Empirical and value claims are kept apart.
 - [ ] The other side is described as it would describe itself.
 - [ ] Read aloud: the rhythm varies and no sentence needs a breath in the middle.
+- [ ] Each claim's certainty is recoverable, with no mark repeated by rote (5.3).
+- [ ] By the third paragraph, the reader knows the thesis and why it matters (4).
+- [ ] The dek states the argument and why to read it (3).
+- [ ] The draft's cases carry arguments and connect to the system behind them; objections are the strongest ones and sit beside what they attack (5.2, 5.8).
+- [ ] "I think" at most twice; certainty carried in varied shapes (5.3).
 - [ ] Every figure passes the removal test. One metaphor at most, and a working one.
 - [ ] No tic from `tics.md` and no error from `lexicon.md`.
 - [ ] Numbers, quotation marks, and formatting follow `conventions.md`.

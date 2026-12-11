@@ -27,6 +27,16 @@ Un sujeto que hace algo, mejor que un sustantivo abstracto que "se produce".
 - **Aceptable:** Se ha reducido la conflictividad.
 - **Bien:** Hay menos huelgas que hace un año. *(ficticio)*
 
+Una institución puede ser sujeto ("La cadena dio el margen de error de la encuesta como su resultado"): son personas con una forma de decidir. Una abstracción (*el poder*, *el mercado*, *el sistema*, *el formato*) solo puede serlo si una frase cercana dice quién actúa a través de ella y cómo. Si no, es una reificación: la abstracción ocupa el lugar de los actores y del mecanismo que el argumento debería mostrar. Es la lente del repo saltada, no aplicada.
+
+*(ficticio)*
+
+- **Mal:** El poder decidió quién se quedaba el ahorro.
+  *(¿Quién, y cómo?)*
+- **Aceptable:** Quienes tenían más poder de negociación se quedaron más parte del ahorro.
+  *(Un grupo, pero sin mecanismo.)*
+- **Bien:** Los accionistas se quedaron la mayor parte del ahorro. El consejo lo destinó a recomprar acciones, y el convenio había caducado el año anterior.
+
 ## Términos técnicos
 
 Se usan cuando son el nombre exacto de algo y se definen la primera vez, como en `guide.md`, 5.5. Si hay una palabra corriente que dice lo mismo, se usa esa.

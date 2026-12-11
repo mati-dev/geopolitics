@@ -2,7 +2,7 @@
 
 Cómo se escriben los artículos (`notes/articles/`). Las notas de concepto y de fuente siguen solo el estilo de `CLAUDE.md`.
 
-Este libro amplía `CLAUDE.md`, no lo contradice. Lo que allí se prohíbe (relleno, metáfora decorativa, explicar lo que el lector ya sabe) sigue prohibido. Lo que se añade es por qué un artículo bien escrito importa: se entiende antes, se recuerda más y obliga a pensar. El objetivo del proyecto es que el lector piense con más profundidad, no que asienta.
+Este libro amplía `CLAUDE.md`, que le deja decidir cómo se aplican sus reglas a los artículos. Lo que allí se prohíbe (relleno, metáfora decorativa, explicar lo que el lector ya sabe) sigue prohibido. Lo que se añade es por qué un artículo bien escrito importa: se entiende antes, se recuerda más y obliga a pensar. El objetivo del proyecto es que el lector piense con más profundidad, no que asienta.
 
 Es la guía de los artículos en español. Los artículos en inglés tienen la suya, en inglés (`../en/guide.md`). Las dos se escriben por separado, cada una fiel a su idioma, y no son traducción una de otra.
 
@@ -32,6 +32,10 @@ Este archivo es el núcleo: se lee entero antes de escribir un artículo. Los de
 | `conventions.md` | Números, fechas, comillas, mayúsculas, formato | Al revisar |
 | `quotes.md` | Citas de autores publicados que ilustran las técnicas | Al buscar un modelo |
 | `references.md` | Libros de estilo y diccionarios de referencia | Ante una duda que la guía no resuelve |
+
+### La tradición
+
+El modelo es el reportaje y el ensayo largos de revista para el lector general, no el artículo académico: el texto se lee hasta el final porque engancha, no porque obligue. El autor piensa delante del lector como en una conversación larga: con personas, lugares y escenas que llevan el argumento (5.8), con ritmo que alterna (6.1) y con ironía cuando señala una contradicción (5.4). Los modelos de técnica están en `quotes.md` (Bustos, Bolaño, Unamuno).
 
 ## 1. Fondo y forma
 
@@ -124,11 +128,22 @@ Una afirmación o una pregunta concreta. Sin subtítulo académico con dos punto
 - **Bien:** No estamos tan divididos como creemos
 - **Bien:** Por qué no podemos hablar de política
 
-Los intertítulos siguen la misma regla. Son afirmaciones que avanzan el argumento, no etiquetas.
+Los intertítulos siguen la misma regla, con una diferencia: dan ganas de leer la sección, no adelantan su conclusión. Una pregunta que la sección responde, un detalle concreto de ella o una frase de dentro. Ni etiquetas ni la tesis de la sección dicha por adelantado.
 
 - **Mal:** Introducción / Análisis / Conclusión
 - **Aceptable:** Los datos
-- **Bien:** El objetivo es entender, no el consenso
+- **Aceptable:** El objetivo es entender, no el consenso
+  *(Dice la conclusión de la sección: el lector puede saltársela.)*
+- **Bien:** Lo que un votante del PSOE cree que es el PP
+
+La entradilla (la línea bajo el título, en el frontmatter como `description:`) es lo que la mayoría de lectores ve antes de decidir si lee: en un buscador, en un enlace compartido. Una o dos frases que dicen qué defiende el texto y por qué le importa al lector. No repite el título ni esconde la tesis como cebo.
+
+- **Mal:** Una reflexión sobre la polarización y los retos del diálogo político actual.
+  *(Una etiqueta: ni afirmación ni motivo para leer.)*
+- **Aceptable:** La conversación pública sobre política no funciona. Este artículo explica por qué.
+  *(Dice la tesis y luego anuncia.)*
+- **Bien:** Afirmar cuesta segundos y rebatir, minutos, y conceder un punto se lee como cambiar de bando. Por eso no podemos hablar de política, y por eso no es culpa de nadie.
+  *(Entradilla de* Por qué no podemos hablar de política.*)*
 
 ## 4. La primera frase
 
@@ -142,6 +157,14 @@ El ángulo de entrada está en las dos primeras frases. Se prohíben: el preámb
 
 El primer párrafo dice al lector por qué seguir leyendo sin anunciarlo. "En este artículo veremos..." está prohibido.
 
+Al llegar al tercer párrafo, el lector sabe qué defiende el texto y por qué le importa. Un ángulo que lo retrasa (la escena, el detalle) se gana el retraso si lleva directo a ello. Quien llega al cuarto párrafo sin saber la tesis está leyendo una anécdota, no un argumento.
+
+*(ficticio)*
+
+- **Mal:** *(Cuatro párrafos de la rueda de prensa y luego:)* Esto plantea muchas preguntas sobre el lenguaje político.
+- **Aceptable:** *(Tras la rueda de prensa:)* Los políticos hablan cada vez más de relatos.
+- **Bien:** *(Tras la rueda de prensa:)* "Relato" es como una portavoz dice "nuestra versión" sin admitir que hay otra. Cuando un gobierno habla de relatos, ha dejado de discutir los hechos.
+
 ## 5. La voz
 
 ### 5.1 Primera persona
@@ -150,7 +173,7 @@ En primera persona cuando el autor opina o cuenta. Nunca para una opinión que n
 
 - **Mal:** Este autor considera que... / Se podría argumentar que...
 - **Aceptable:** Parece razonable pensar que la conversación falla por su estructura.
-- **Bien:** Creo que la conversación falla por cómo está montada, no por quienes participan en ella.
+- **Bien:** Mi apuesta es que la conversación falla por cómo está montada, no por quienes participan en ella.
 
 ### 5.2 Tomar posición
 
@@ -160,7 +183,11 @@ Si el borrador tiene una tesis, el artículo la defiende. La equidistancia retó
 
 - **Mal:** Hay argumentos a favor y en contra, y cada uno debe sacar sus conclusiones.
 - **Aceptable:** Aunque hay buenos argumentos en contra, me inclino a pensar que separar las preguntas es la salida.
-- **Bien:** Separar las preguntas es la única salida. La objeción más seria es que no hay tiempo: una conversación no admite seis turnos de definiciones. Es cierto, y por eso creo que hay que hacerlo por escrito.
+- **Bien:** Separar las preguntas es la única salida. La objeción más seria es que no hay tiempo: una conversación no admite seis turnos de definiciones. Es cierto, y por eso hay que hacerlo por escrito.
+
+Cada objeción va donde está el argumento al que ataca, como contrapunto por el camino, no en un bloque antes del cierre: ahí es donde el lector la piensa. Si el borrador tiene una persona que la sostiene (5.8), que la plantee ella.
+
+Las objeciones son las más fuertes que plantearía un lector en desacuerdo, no las más fáciles de contestar. Un texto que solo responde a objeciones débiles se lee como un hombre de paja, y quien discrepa deja de leer en la primera que falta. Donde el borrador concede un punto, se concede claro, no en una subordinada: una concesión le cuesta al argumento menos que la confianza del lector. Si el borrador solo responde a objeciones débiles, se le pregunta al autor (`/editorial`).
 
 ### 5.3 La duda
 
@@ -171,6 +198,20 @@ Se dice una vez, donde está, con su motivo. No se reparte por todo el texto com
 - **Mal:** Quizás, en cierto modo, la conversación podría estar fallando, posiblemente por su estructura.
 - **Aceptable:** Probablemente la conversación falla por su estructura, aunque podría haber otras causas.
 - **Bien:** La conversación falla por su estructura. De lo que no estoy seguro es de cuánto pesa el tema: quizá con la inmigración falla más que con otros asuntos, y no tengo datos para saberlo.
+
+Lo mismo vale para el "creo". La certeza es fondo (`/article`, Fidelity): el lector tiene que poder saber, de cada afirmación, cuán seguro está el autor. Pero un artículo no se sostiene sobre "creo": se sostiene sobre el caso que hace. Por eso:
+
+- El "creo" del borrador se traduce sobre todo en la forma del argumento: lo que se razona ("si esto pasa, aquello se sigue"), lo que se apuesta ("mi apuesta es que..."), lo que se pregunta y queda abierto. Lo que el lector debe ver es por qué, no cuánta fe tiene el autor. "Creo" aparece como mucho dos veces por artículo, donde lo que cuenta es el juicio del propio autor. Las formas se varían: "mi apuesta" o "mi hipótesis" repetidas son la misma monotonía con otras palabras (`tics.md`).
+- Una marca que abre un párrafo cubre ese párrafo, nada más. Una marca dentro de una frase cubre solo esa frase.
+- Una afirmación con otra certeza dentro del párrafo lleva su propia marca ("los datos apuntan", "no lo sé").
+- Los datos llevan la certeza en la fuente y el verbo ("la encuesta encontró", "sugieren").
+- Una afirmación que en el borrador solo tiene detrás la creencia del autor no está lista: hay que pedir al autor el caso (un dato, un ejemplo, un razonamiento) antes de escribirla. Escribirla como hecho para ganar ritmo falla la fidelidad.
+
+- **Mal:** Creo que cada uno responde a una pregunta distinta. Creo que conceder un punto se lee como cambiar de bando. Creo que así la conversación no puede funcionar.
+  *(Correcto, y monótono: pide fe en lugar de dar razones.)*
+- **Mal:** Cada uno responde a una pregunta distinta. Conceder un punto se lee como cambiar de bando. Así la conversación no puede funcionar.
+  *(Pierde la certeza del borrador: falla la fidelidad.)*
+- **Bien:** Mi hipótesis es que cada uno responde a una pregunta distinta, y lo que se sigue de ella es incómodo: si conceder un punto se lee como cambiar de bando, nadie concede ninguno, y la conversación no puede funcionar.
 
 ### 5.4 Ironía
 
@@ -196,6 +237,22 @@ Cuando un patrón se repite y no tiene nombre, se le pone uno. Se define una vez
   *(De* Por qué no podemos hablar de política.*)*
 - **Bien (acuñado):** Llamémoslo el coste de conceder: lo que pierde en público quien da la razón al otro en un punto.
 
+Una etiqueta no es un nombre: es un sintagma corto que el texto usa para algo concreto sin haberlo acuñado (*las ganancias*, *el cambio*, *la brecha*). Las etiquetas se desplazan. Repetida de sección en sección, una etiqueta pierde lo que significaba, o pasa a significar otra cosa, y el lector no lo nota. Por eso:
+
+- La primera vez es concreta: de quién, de qué, desde cuándo.
+- Tras un intertítulo o varios párrafos, se vuelve a decir en concreto.
+- Si cambia aquello a lo que se refiere, cambian las palabras.
+
+La prueba: sustituir cada aparición por la primera definición concreta de la etiqueta. Si la frase se vuelve falsa o ambigua, la etiqueta se ha desplazado. Si el desplazamiento viene del borrador, es fondo: se le pregunta al autor a cuál se refiere (`/editorial`).
+
+*(ficticio)*
+
+- **Mal:** *(Sección 1)* Desde 1990, el ahorro de la automatización fue para los accionistas. *(Sección 3)* Hay que repartir el ahorro en forma de tiempo libre.
+  *(El ahorro de la sección 3 es futuro y de otra tecnología: una etiqueta, dos cosas.)*
+- **Aceptable:** *(Sección 3)* Hay que repartir en tiempo libre el ahorro de la próxima automatización.
+  *(Correcto, pero sigue siendo "el ahorro" en los dos sitios.)*
+- **Bien:** *(Sección 1)* Desde 1990, lo que la automatización ahorró en costes laborales fue para los accionistas. *(Sección 3)* Lo que ahorre la próxima podría ir a los trabajadores, en forma de tiempo.
+
 ### 5.6 El lector
 
 Se le dan las pruebas y se le deja llegar. No se le dice qué sentir.
@@ -212,6 +269,40 @@ Antes de criticar una posición se expone en términos que aceptaría quien la d
 - **Aceptable:** Quienes defienden más control de fronteras se preocupan por la seguridad y los servicios públicos.
 - **Bien:** El 60% de los encuestados quiere a la vez más control de fronteras y más vías legales de entrada. La posición mayoritaria no es abrir ni cerrar: es decidir cómo se entra.
 
+### 5.8 Personas, lugares y referencias
+
+Un argumento se sigue mejor a través de un caso: una persona, en un lugar, haciendo algo. Se usan las escenas, los casos y las voces del borrador donde llevan un argumento, no solo en la apertura: el caso de una persona en lugar de una objeción en abstracto, un lugar con nombre en lugar de "en algunos países". El lector juzga además el texto con las referencias que ya tiene (un libro, un caso, un episodio de la historia de su país); si el borrador trae una, se pone donde toca el argumento.
+
+Todo sale del borrador (`/article`, Fidelity). Una escena, una persona, una cita o una referencia que el borrador no tiene es inventada, por viva que sea. Si el borrador no tiene ninguna, se le pide al autor; no se pone una. Lo hipotético se admite solo presentado como tal ("imagina que..."). La referencia es del borrador, así que va en las dos versiones; si el lector de esta versión no la conoce, se explica en un inciso.
+
+*(ficticio)*
+
+- **Mal:** María, camarera en Sevilla, cobra menos cada año por culpa de la inmigración.
+  *(No está en el borrador: inventada.)*
+- **Aceptable:** Hay quien sostiene que la inmigración baja los salarios.
+  *(Una objeción que nadie del texto sostiene.)*
+- **Bien:** Un amigo tiene un bar. Paga a sus camareros menos que hace cinco años, y le echa la culpa a la inmigración.
+  *(El caso del borrador plantea la objeción.)*
+
+Un caso representa algo mayor. Se va de uno a otro: de la persona al sistema que la explica, y vuelta, para que el lector vea el mecanismo actuando sobre alguien. Es la lente del repo en forma de relato: el caso muestra el comportamiento y el sistema lo explica. Un caso sin sistema es una anécdota; un sistema sin caso es un informe.
+
+*(ficticio)*
+
+- **Mal:** Mi amigo culpa a la inmigración de lo que cobran sus camareros. Se equivoca, y los datos lo demuestran.
+  *(Juzga a la persona; no hay sistema.)*
+- **Aceptable:** Mi amigo culpa a la inmigración de lo que cobran sus camareros. Los estudios sobre el efecto de la inmigración en los salarios no se ponen de acuerdo.
+  *(Caso y sistema uno al lado del otro, sin conectar.)*
+- **Bien:** Mi amigo paga a sus camareros menos que hace cinco años, y le echa la culpa a la inmigración. Desde detrás de la barra es el cambio que se ve: caras nuevas pidiendo trabajo. Lo que desde ahí no se ve es qué más cambió en esos cinco años.
+
+### 5.9 A qué se aspira
+
+Casi toda esta guía dice qué evitar. Evitarlo todo da una prosa aceptable que nadie recuerda. Lo que hace volver a un lector es una voz, y se hace con cosas que la guía permite y el borrador tiene:
+
+- **Lo que se juega el autor.** Por qué le importa el tema, si el borrador lo dice. El lector se fía más de un argumento cuando ve lo que le cuesta a quien lo hace.
+- **Conceder contra uno mismo.** La contradicción propia (sección 2) y la objeción que tiene razón (5.2).
+- **La precisión como filo.** La palabra exacta, la cifra exacta, el mecanismo dicho en seco (5.4). El filo sale de la precisión, no de los adjetivos.
+- **Un giro.** Al menos un momento en que el texto va adonde el lector no esperaba: lo nuevo del borrador, puesto donde el lector lo nota.
+
 ## 6. Ritmo
 
 ### 6.1 Alternar frases cortas y largas
@@ -222,6 +313,8 @@ La larga desarrolla, matiza, acumula. La corta remata o cambia de dirección. Tr
 - **Mal (telegrama):** La inmigración no es una pregunta. Son varias. Hay empíricas. Hay de valores. Cada uno responde a una. Nadie se entiende.
 - **Aceptable:** La inmigración no es una pregunta sino varias: empíricas (efectos sobre salarios, cuentas públicas, delincuencia) y de valores (qué le debemos a quien llega, qué le pedimos). Cada uno responde a una distinta, así que nadie responde a lo mismo.
 - **Bien:** La inmigración no es una pregunta sino varias. Unas son empíricas: qué pasa con los salarios, con las cuentas públicas, con la delincuencia. Otras son de valores: qué le debemos a quien llega y qué le pedimos. Cada uno contesta a una distinta. Nadie contesta a lo mismo.
+
+La longitud es una parte del ritmo. Las otras: una pregunta que se deja al lector (`devices.md`), una línea irónica (5.4), una frase que se vuelve contra la anterior. Un artículo de afirmaciones cortas e iguales es el telegrama a lo largo de todo el texto: se lee como un informe.
 
 ### 6.2 El peso al final
 
@@ -271,6 +364,13 @@ El catálogo, con ejemplos en tres grados, está en `devices.md`.
 - **Aceptable:** Los votantes creen que el 55% del otro partido tiene opiniones extremas.
 - **Bien:** Creen que es el 55%. La cifra real ronda el 30%.
 
+Una cifra por idea. Un párrafo que amontona cuatro porcentajes se lee como una tabla, y el lector no retiene ninguno. Se abre con la que golpea y las demás van cada una donde el argumento las necesita. Toda cifra del borrador sigue en el artículo (`/article`, paridad); si son demasiadas, se le pide al autor que quite alguna del borrador.
+
+- **Mal:** El 60% quiere más control de fronteras y más vías legales, el 90% quiere más medios contra la trata y el 39% apoya deportar a los irregulares que trabajan, frente a más de la mitad que lo rechaza.
+- **Bien:** El 60% quiere a la vez más control de fronteras y más vías legales de entrada. *(El 90% y el 39% vienen después, cada uno donde está su argumento.)*
+
+Cuando lo que importa es la comparación misma (varios grupos en una medida, una medida en el tiempo), un gráfico o una tabla corta lo dice mejor que un párrafo. El texto dice entonces, en una frase, qué debe ver el lector en él, y la figura lleva el resto. Los datos del gráfico salen del borrador como cualquier otra cifra, con su fuente.
+
 ### 8.2 Sin adverbios que opinen sobre la cifra
 
 Ni "solo", ni "nada menos que", ni "apenas" aplicado a un número. La cifra se pone al lado de la que le da sentido y el lector juzga.
@@ -300,11 +400,11 @@ Se redondea hacia lo que dice el dato, nunca hacia lo que conviene. "Casi el 30%
 
 ### 8.6 La fuente en el texto
 
-En el cuerpo, una atribución breve; la referencia completa va en la sección de fuentes.
+En el cuerpo se dice quién hizo el trabajo y qué es, en un inciso, como se presentaría en una conversación: el lector pesa un hallazgo por quién lo encontró. Sin "et al." en el cuerpo; se nombra al autor principal o a la institución. La referencia completa va en la sección de fuentes. El inciso sale del borrador (el autor lo toma de la nota de fuente o de `PUBLISHERS.md`, nunca de memoria) y describe, no elogia ("un prestigioso economista").
 
-- **Mal:** Según un estudio, ...
-- **Aceptable:** Según un estudio de More in Common, ...
-- **Bien:** Según el *Atlas de la polarización en España* (More in Common, 2025), ...
+- **Mal:** Según un estudio, ... / Según Yudkin et al. (2019), ...
+- **Aceptable:** Según el *Atlas de la polarización en España* (More in Common, 2025), ...
+- **Bien:** More in Common, una organización cuya misión es reducir la polarización, preguntó a los votantes del PSOE y del PP dónde sitúan al otro partido.
 
 ### 8.7 Citas
 
@@ -345,11 +445,18 @@ El cierre es la consecuencia más fuerte del argumento, lo que queda abierto, o 
 
 - [ ] Hay un borrador y el artículo no añade nada que no esté en él: ni afirmaciones, ni datos, ni escenas, ni grado de certeza.
 - [ ] El ángulo de entrada está en las dos primeras frases.
-- [ ] Título e intertítulos son afirmaciones o preguntas concretas, no etiquetas.
+- [ ] El título es una afirmación o una pregunta concreta; los intertítulos invitan a seguir, ni etiquetas ni la tesis de la sección.
 - [ ] Cada cifra tiene fuente y comparación, sin adverbios que opinen.
 - [ ] Empírico y valorativo están separados.
+- [ ] Ninguna abstracción actúa sin que se diga quién actúa a través de ella (`lexicon.md`, "Verbos y sujetos concretos").
+- [ ] Cada etiqueta recurrente se refiere siempre a lo mismo, y se vuelve a decir en concreto tras cada intertítulo (5.5).
 - [ ] El otro bando está descrito como él se describiría.
 - [ ] Leído en voz alta: el ritmo alterna y ninguna frase obliga a tomar aire.
+- [ ] La certeza de cada afirmación se puede recuperar, sin marcas repetidas por rutina (5.3).
+- [ ] Al llegar al tercer párrafo, el lector sabe la tesis y por qué le importa (4).
+- [ ] La entradilla dice qué defiende el texto y por qué leerlo (3).
+- [ ] Los casos del borrador llevan argumentos y se conectan con el sistema que hay detrás; las objeciones son las más fuertes y están junto a lo que atacan (5.2, 5.8).
+- [ ] "Creo" como mucho dos veces; la certeza va en formas variadas (5.3).
 - [ ] Cada figura pasa la prueba de quitarla. Como mucho una metáfora, y funcional.
 - [ ] Ningún tic de `tics.md` ni error de `lexicon.md`.
 - [ ] Números, comillas y formato según `conventions.md`.
