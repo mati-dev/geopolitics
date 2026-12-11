@@ -242,6 +242,22 @@ When a pattern recurs and has no name, give it one. Define it once, use it the s
 - **Good:** This has a name: false polarization, the belief that the other side is more extreme than it is.
 - **Good (coined):** Call it the cost of conceding: what you lose in public when you grant the other side a point.
 
+A label is different from a name: a short noun phrase the piece uses for something concrete without coining it (*the gains*, *the shift*, *the gap*). Labels drift. Repeated across sections, a label loses what it stood for, or starts standing for something else, and the reader can't tell. So:
+
+- The first use is concrete: whose, from what, since when.
+- After a subhead or several paragraphs, restate it concretely.
+- When what it refers to changes, the words change.
+
+The test: replace each use with the label's first concrete statement. If the sentence becomes false or ambiguous, the label has drifted. A drift that comes from the draft is content: ask the author which they mean (`/editorial`).
+
+*(fictitious)*
+
+- **Bad:** *(Section 1)* Since 1990, the savings from automation went to shareholders. *(Section 3)* We should share the savings as free time.
+  *(Section 3's savings are future ones, from another technology: one label, two things.)*
+- **Acceptable:** *(Section 3)* We should share the savings from the next wave of automation as free time.
+  *(Correct, but still "the savings" in both places.)*
+- **Good:** *(Section 1)* Since 1990, what automation saved in labor costs went to shareholders. *(Section 3)* What the next wave saves could go to workers, as time.
+
 ### 5.6 The reader
 
 Give the reader the evidence and let them get there. Don't tell them what to feel.
@@ -305,7 +321,17 @@ Find who is doing what. Make the who the subject and the what the verb. Abstract
   *(Still no one doing anything.)*
 - **Good:** People stopped conceding points.
 
-The characters can be institutions or abstractions ("The format rewards certainty"), as long as they act. A nominalization that names a known thing (*immigration*, *taxation*) or picks up the previous sentence ("This decision...") is fine.
+A nominalization that names a known thing (*immigration*, *taxation*) is fine. One that picks up the previous sentence ("This decision...") is fine when what it refers to is in that sentence; further back, it is a label (5.5).
+
+An institution can be a character ("The network reported the poll's margin of error as its result"): it is people with a way of deciding. An abstraction (*power*, *the market*, *the system*, *the format*) can be the subject only if a sentence nearby says who acts through it and how. Otherwise it is reification: the abstraction stands in for the actors and the mechanism the argument should show. That is the repo's lens skipped, not applied.
+
+*(fictitious)*
+
+- **Bad:** Power decided who kept the savings.
+  *(Who, and through what?)*
+- **Acceptable:** Those with more bargaining power kept more of the savings.
+  *(A group, but no mechanism.)*
+- **Good:** Shareholders kept most of the savings. The board voted them into buybacks, and the union contract had expired the year before.
 
 ### 6.2 Old before new, weight at the end
 
@@ -358,7 +384,7 @@ Vary the length. A one-sentence paragraph is a punch: one or two per article at 
 
 ### 6.7 Out loud
 
-Read every article aloud before publishing. If you need a breath mid-sentence, a clause is too many. If it sounds like a telegram, one is missing. If a word repeats two lines apart by accident, rewrite the sentence; don't swap in a strained synonym. English tolerates repetition better than Spanish: repeating the key term is often clearer than varying it.
+Read every article aloud before publishing. If you need a breath mid-sentence, a clause is too many. If it sounds like a telegram, one is missing. If a word repeats two lines apart by accident, rewrite the sentence; don't swap in a strained synonym. English tolerates repetition better than Spanish: repeating a defined term is often clearer than varying it. A label is another matter (5.5).
 
 ## 7. Devices
 
@@ -461,7 +487,8 @@ The ending is the argument's strongest consequence, what remains open, or a retu
 - [ ] There is a draft, and the article adds nothing that isn't in it: no claims, data, scenes, or change in certainty.
 - [ ] The way in is in the first two sentences.
 - [ ] Headline is a concrete statement or question; subheads invite reading on, neither labels nor the section's thesis. Sentence case.
-- [ ] Characters are subjects, actions are verbs; agents are named where responsibility matters.
+- [ ] Characters are subjects, actions are verbs; agents are named where responsibility matters, and no abstraction acts without one (6.1).
+- [ ] Each recurring label refers to the same concrete thing every time, restated after each subhead (5.5).
 - [ ] Every number has a source and a comparison, with no adverbs judging it.
 - [ ] Empirical and value claims are kept apart.
 - [ ] The other side is described as it would describe itself.

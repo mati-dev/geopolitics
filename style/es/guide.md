@@ -237,6 +237,22 @@ Cuando un patrón se repite y no tiene nombre, se le pone uno. Se define una vez
   *(De* Por qué no podemos hablar de política.*)*
 - **Bien (acuñado):** Llamémoslo el coste de conceder: lo que pierde en público quien da la razón al otro en un punto.
 
+Una etiqueta no es un nombre: es un sintagma corto que el texto usa para algo concreto sin haberlo acuñado (*las ganancias*, *el cambio*, *la brecha*). Las etiquetas se desplazan. Repetida de sección en sección, una etiqueta pierde lo que significaba, o pasa a significar otra cosa, y el lector no lo nota. Por eso:
+
+- La primera vez es concreta: de quién, de qué, desde cuándo.
+- Tras un intertítulo o varios párrafos, se vuelve a decir en concreto.
+- Si cambia aquello a lo que se refiere, cambian las palabras.
+
+La prueba: sustituir cada aparición por la primera definición concreta de la etiqueta. Si la frase se vuelve falsa o ambigua, la etiqueta se ha desplazado. Si el desplazamiento viene del borrador, es fondo: se le pregunta al autor a cuál se refiere (`/editorial`).
+
+*(ficticio)*
+
+- **Mal:** *(Sección 1)* Desde 1990, el ahorro de la automatización fue para los accionistas. *(Sección 3)* Hay que repartir el ahorro en forma de tiempo libre.
+  *(El ahorro de la sección 3 es futuro y de otra tecnología: una etiqueta, dos cosas.)*
+- **Aceptable:** *(Sección 3)* Hay que repartir en tiempo libre el ahorro de la próxima automatización.
+  *(Correcto, pero sigue siendo "el ahorro" en los dos sitios.)*
+- **Bien:** *(Sección 1)* Desde 1990, lo que la automatización ahorró en costes laborales fue para los accionistas. *(Sección 3)* Lo que ahorre la próxima podría ir a los trabajadores, en forma de tiempo.
+
 ### 5.6 El lector
 
 Se le dan las pruebas y se le deja llegar. No se le dice qué sentir.
@@ -432,6 +448,8 @@ El cierre es la consecuencia más fuerte del argumento, lo que queda abierto, o 
 - [ ] El título es una afirmación o una pregunta concreta; los intertítulos invitan a seguir, ni etiquetas ni la tesis de la sección.
 - [ ] Cada cifra tiene fuente y comparación, sin adverbios que opinen.
 - [ ] Empírico y valorativo están separados.
+- [ ] Ninguna abstracción actúa sin que se diga quién actúa a través de ella (`lexicon.md`, "Verbos y sujetos concretos").
+- [ ] Cada etiqueta recurrente se refiere siempre a lo mismo, y se vuelve a decir en concreto tras cada intertítulo (5.5).
 - [ ] El otro bando está descrito como él se describiría.
 - [ ] Leído en voz alta: el ritmo alterna y ninguna frase obliga a tomar aire.
 - [ ] La certeza de cada afirmación se puede recuperar, sin marcas repetidas por rutina (5.3).
