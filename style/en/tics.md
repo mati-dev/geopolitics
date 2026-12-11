@@ -23,6 +23,7 @@ The evidence is real but drifts. Kobak et al. (*Science Advances*, 2025) found e
 | Doubled adjective | a complex and multifaceted challenge | a complex challenge | *(say what the challenge consists of)* |
 | Announcement | In this article, I will explore... | *(delete)* | *(start with the way in)* |
 | Navigation metaphor | navigate the landscape of... | deal with | *(name the problem)* |
+| Note to the editor | I flag this as such. / This is a value judgment. | That's a question of values. | No survey can say what we owe them. *(fictitious; the fact/value line stays, 8.8, only the label goes)* |
 
 **Words to check**, as of December 2026. Not banned, but each one needs a reason to be there: *delve, underscore, showcase, pivotal, crucial, intricate, tapestry, testament, landscape, navigate, foster, realm, robust, seamless, leverage* (as a verb). Review this list when it goes stale.
 

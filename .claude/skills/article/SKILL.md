@@ -21,9 +21,10 @@ A draft contains:
 - **Thesis**, in one sentence.
 - **Arguments**, in order.
 - **Data**, each with its source.
-- **Known objections**, and the answer to each.
+- **Known objections**, the argument each one attacks, and the answer to each.
 - **Way in** (the guides' section 2) and its material: the scene, the detail, the figure.
 - **Certainty** of each claim: "I think", "the data suggest", "I don't know".
+- **Cases**, if the author has any: people, places, scenes and references the article can use beyond the way in (the guides' 5.8). Each is something the author saw or a source records.
 
 ## Fidelity
 
@@ -46,11 +47,11 @@ Some things look like form and are content:
 
 ## 1. Draft
 
-Read the draft and check it against the six parts above. For each missing or vague part, ask the author and wait for their words. The author writes the content. You may only restate it back for confirmation.
+Read the draft and check it against the parts above. For each missing or vague part, ask the author and wait for their words. The author writes the content. You may only restate it back for confirmation.
 
 Then run `/source-check` and `/source-archive` on the draft's sources, and `/source-expand` on any view that is weak or that the author flags as weak.
 
-**Done when** all six parts are in the draft, in the author's words, the author has confirmed it, and the source skills' proposals have been accepted or declined.
+**Done when** every part is in the draft (Cases only if the author has any), in the author's words, the author has confirmed it, and the source skills' proposals have been accepted or declined.
 
 ## 2. Way in
 
@@ -79,7 +80,7 @@ Each writes its article in `notes/articles/`. Match the existing articles:
 
 For each version, dispatch a subagent with **only** the draft and that version: no conversation, no guide. Its task:
 
-> Trace every sentence of the article to a line of the draft, or mark it as form (a transition, rhythm, a figure that adds no claim). List every sentence that cannot be traced. Also list any change in certainty ("I think" dropped, "suggests" raised to "shows"), any concrete detail not in the draft (places, scenes, quotes, numbers), and any rounding that moves a figure.
+> Trace every sentence of the article to a line of the draft, or mark it as form (a transition, rhythm, a figure that adds no claim). List every sentence that cannot be traced. Also list any change in certainty ("I think" dropped, "suggests" raised to "shows"). A mark that opens a passage ("Here is what I think happens:") covers each claim after it up to the next subhead or the next mark; a claim no mark covers counts as unmarked. List also any concrete detail not in the draft (places, scenes, quotes, numbers), and any rounding that moves a figure.
 
 For each item it lists, either cut it, or ask the author whether it belongs in the draft. If it does, the author adds it to the draft first, and both versions get it.
 
@@ -89,7 +90,7 @@ For each item it lists, either cut it, or ask the author whether it belongs in t
 
 Dispatch a subagent with the draft and both versions. Its task:
 
-> For each version, list in order the ideas it expounds: the thesis, each argument, each piece of data, each objection and its answer. Compare the two lists with each other and with the draft's order. Report anything missing from one version, and anything that comes in a different order. Wording, rhythm, figures and sentence breaks may differ: do not report them.
+> For each version, list in order the ideas it expounds: the thesis, each argument, each piece of data, each objection and its answer. Compare the two lists with each other and with the draft's order. Report anything missing from one version, and anything that comes in a different order. An objection placed beside the argument it attacks is in order. Wording, rhythm, figures and sentence breaks may differ: do not report them.
 
 Fix what it reports in the version that departs from the draft.
 

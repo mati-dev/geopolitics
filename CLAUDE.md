@@ -25,7 +25,7 @@ Structural determinism: each actor's behavior is determined by its context plus 
 
 ## Style
 
-Applies to everything written in the repo, articles included.
+Applies to everything written in the repo. Articles are for a general reader and must also hold them: where their guides in `style/` allow more (scenes, varied cadence, a working figure that passes the removal test), the guides win for articles.
 
 - The goal is to transfer an idea, not to write prose. Be direct and go to the point.
 - Clarity over polish: it must be understood, not pretty or even especially readable.
