@@ -21,4 +21,4 @@ The base is the AP Stylebook, which most American news writing follows, with two
 - **Bold**: not in prose. Only as a label in lists of data.
 - **Lists**: the article is prose. Lists only for parallel data the reader will compare.
 - **Links**: `[[wiki links]]` to repo notes; external links only in source notes.
-- **Length**: what the draft needs. Neither pad nor cut what carries information.
+- **Length**: the draft's *Target length*, set by the author. Cuts are proposed to the author (`/editorial`), never made in the article alone.

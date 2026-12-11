@@ -136,6 +136,15 @@ Los intertítulos siguen la misma regla, con una diferencia: dan ganas de leer l
   *(Dice la conclusión de la sección: el lector puede saltársela.)*
 - **Bien:** Lo que un votante del PSOE cree que es el PP
 
+La entradilla (la línea bajo el título, en el frontmatter como `description:`) es lo que la mayoría de lectores ve antes de decidir si lee: en un buscador, en un enlace compartido. Una o dos frases que dicen qué defiende el texto y por qué le importa al lector. No repite el título ni esconde la tesis como cebo.
+
+- **Mal:** Una reflexión sobre la polarización y los retos del diálogo político actual.
+  *(Una etiqueta: ni afirmación ni motivo para leer.)*
+- **Aceptable:** La conversación pública sobre política no funciona. Este artículo explica por qué.
+  *(Dice la tesis y luego anuncia.)*
+- **Bien:** Afirmar cuesta segundos y rebatir, minutos, y conceder un punto se lee como cambiar de bando. Por eso no podemos hablar de política, y por eso no es culpa de nadie.
+  *(Entradilla de* Por qué no podemos hablar de política.*)*
+
 ## 4. La primera frase
 
 El ángulo de entrada está en las dos primeras frases. Se prohíben: el preámbulo, la definición de diccionario, la cita célebre, la pregunta retórica y el "vivimos tiempos...".
@@ -147,6 +156,14 @@ El ángulo de entrada está en las dos primeras frases. Se prohíben: el preámb
 - **Bien:** Casi un tercio de los votantes del PSOE coloca al PP en el extremo de la escala ideológica: un 9 o un 10 sobre 10.
 
 El primer párrafo dice al lector por qué seguir leyendo sin anunciarlo. "En este artículo veremos..." está prohibido.
+
+Al llegar al tercer párrafo, el lector sabe qué defiende el texto y por qué le importa. Un ángulo que lo retrasa (la escena, el detalle) se gana el retraso si lleva directo a ello. Quien llega al cuarto párrafo sin saber la tesis está leyendo una anécdota, no un argumento.
+
+*(ficticio)*
+
+- **Mal:** *(Cuatro párrafos de la rueda de prensa y luego:)* Esto plantea muchas preguntas sobre el lenguaje político.
+- **Aceptable:** *(Tras la rueda de prensa:)* Los políticos hablan cada vez más de relatos.
+- **Bien:** *(Tras la rueda de prensa:)* "Relato" es como una portavoz dice "nuestra versión" sin admitir que hay otra. Cuando un gobierno habla de relatos, ha dejado de discutir los hechos.
 
 ## 5. La voz
 
@@ -170,6 +187,8 @@ Si el borrador tiene una tesis, el artículo la defiende. La equidistancia retó
 
 Cada objeción va donde está el argumento al que ataca, como contrapunto por el camino, no en un bloque antes del cierre: ahí es donde el lector la piensa. Si el borrador tiene una persona que la sostiene (5.8), que la plantee ella.
 
+Las objeciones son las más fuertes que plantearía un lector en desacuerdo, no las más fáciles de contestar. Un texto que solo responde a objeciones débiles se lee como un hombre de paja, y quien discrepa deja de leer en la primera que falta. Donde el borrador concede un punto, se concede claro, no en una subordinada: una concesión le cuesta al argumento menos que la confianza del lector. Si el borrador solo responde a objeciones débiles, se le pregunta al autor (`/editorial`).
+
 ### 5.3 La duda
 
 Se dice una vez, donde está, con su motivo. No se reparte por todo el texto como precaución.
@@ -182,7 +201,7 @@ Se dice una vez, donde está, con su motivo. No se reparte por todo el texto com
 
 Lo mismo vale para el "creo". La certeza es fondo (`/article`, Fidelity): el lector tiene que poder saber, de cada afirmación, cuán seguro está el autor. Pero un artículo no se sostiene sobre "creo": se sostiene sobre el caso que hace. Por eso:
 
-- No se escribe "creo". El "creo" del borrador se traduce en la forma del argumento: lo que se razona ("si esto pasa, aquello se sigue"), lo que se apuesta ("mi apuesta es que..."), lo que se pregunta y queda abierto. Lo que el lector debe ver es por qué, no cuánta fe tiene el autor.
+- El "creo" del borrador se traduce sobre todo en la forma del argumento: lo que se razona ("si esto pasa, aquello se sigue"), lo que se apuesta ("mi apuesta es que..."), lo que se pregunta y queda abierto. Lo que el lector debe ver es por qué, no cuánta fe tiene el autor. "Creo" aparece como mucho dos veces por artículo, donde lo que cuenta es el juicio del propio autor. Las formas se varían: "mi apuesta" o "mi hipótesis" repetidas son la misma monotonía con otras palabras (`tics.md`).
 - Una marca que abre un párrafo cubre ese párrafo, nada más. Una marca dentro de una frase cubre solo esa frase.
 - Una afirmación con otra certeza dentro del párrafo lleva su propia marca ("los datos apuntan", "no lo sé").
 - Los datos llevan la certeza en la fuente y el verbo ("la encuesta encontró", "sugieren").
@@ -249,6 +268,25 @@ Todo sale del borrador (`/article`, Fidelity). Una escena, una persona, una cita
 - **Bien:** Un amigo tiene un bar. Paga a sus camareros menos que hace cinco años, y le echa la culpa a la inmigración.
   *(El caso del borrador plantea la objeción.)*
 
+Un caso representa algo mayor. Se va de uno a otro: de la persona al sistema que la explica, y vuelta, para que el lector vea el mecanismo actuando sobre alguien. Es la lente del repo en forma de relato: el caso muestra el comportamiento y el sistema lo explica. Un caso sin sistema es una anécdota; un sistema sin caso es un informe.
+
+*(ficticio)*
+
+- **Mal:** Mi amigo culpa a la inmigración de lo que cobran sus camareros. Se equivoca, y los datos lo demuestran.
+  *(Juzga a la persona; no hay sistema.)*
+- **Aceptable:** Mi amigo culpa a la inmigración de lo que cobran sus camareros. Los estudios sobre el efecto de la inmigración en los salarios no se ponen de acuerdo.
+  *(Caso y sistema uno al lado del otro, sin conectar.)*
+- **Bien:** Mi amigo paga a sus camareros menos que hace cinco años, y le echa la culpa a la inmigración. Desde detrás de la barra es el cambio que se ve: caras nuevas pidiendo trabajo. Lo que desde ahí no se ve es qué más cambió en esos cinco años.
+
+### 5.9 A qué se aspira
+
+Casi toda esta guía dice qué evitar. Evitarlo todo da una prosa aceptable que nadie recuerda. Lo que hace volver a un lector es una voz, y se hace con cosas que la guía permite y el borrador tiene:
+
+- **Lo que se juega el autor.** Por qué le importa el tema, si el borrador lo dice. El lector se fía más de un argumento cuando ve lo que le cuesta a quien lo hace.
+- **Conceder contra uno mismo.** La contradicción propia (sección 2) y la objeción que tiene razón (5.2).
+- **La precisión como filo.** La palabra exacta, la cifra exacta, el mecanismo dicho en seco (5.4). El filo sale de la precisión, no de los adjetivos.
+- **Un giro.** Al menos un momento en que el texto va adonde el lector no esperaba: lo nuevo del borrador, puesto donde el lector lo nota.
+
 ## 6. Ritmo
 
 ### 6.1 Alternar frases cortas y largas
@@ -314,6 +352,8 @@ Una cifra por idea. Un párrafo que amontona cuatro porcentajes se lee como una 
 
 - **Mal:** El 60% quiere más control de fronteras y más vías legales, el 90% quiere más medios contra la trata y el 39% apoya deportar a los irregulares que trabajan, frente a más de la mitad que lo rechaza.
 - **Bien:** El 60% quiere a la vez más control de fronteras y más vías legales de entrada. *(El 90% y el 39% vienen después, cada uno donde está su argumento.)*
+
+Cuando lo que importa es la comparación misma (varios grupos en una medida, una medida en el tiempo), un gráfico o una tabla corta lo dice mejor que un párrafo. El texto dice entonces, en una frase, qué debe ver el lector en él, y la figura lleva el resto. Los datos del gráfico salen del borrador como cualquier otra cifra, con su fuente.
 
 ### 8.2 Sin adverbios que opinen sobre la cifra
 
@@ -395,7 +435,10 @@ El cierre es la consecuencia más fuerte del argumento, lo que queda abierto, o 
 - [ ] El otro bando está descrito como él se describiría.
 - [ ] Leído en voz alta: el ritmo alterna y ninguna frase obliga a tomar aire.
 - [ ] La certeza de cada afirmación se puede recuperar, sin marcas repetidas por rutina (5.3).
-- [ ] Los casos del borrador llevan argumentos; las objeciones están junto a lo que atacan (5.2, 5.8).
+- [ ] Al llegar al tercer párrafo, el lector sabe la tesis y por qué le importa (4).
+- [ ] La entradilla dice qué defiende el texto y por qué leerlo (3).
+- [ ] Los casos del borrador llevan argumentos y se conectan con el sistema que hay detrás; las objeciones son las más fuertes y están junto a lo que atacan (5.2, 5.8).
+- [ ] "Creo" como mucho dos veces; la certeza va en formas variadas (5.3).
 - [ ] Cada figura pasa la prueba de quitarla. Como mucho una metáfora, y funcional.
 - [ ] Ningún tic de `tics.md` ni error de `lexicon.md`.
 - [ ] Números, comillas y formato según `conventions.md`.

@@ -9,10 +9,10 @@ Behavior is explained first through [structural determinism](notes/concepts/Stru
 ## How to write
 
 1. **Open an issue** labeled `article` with the first points: the question, a candidate thesis, the arguments and sources you know of, and your doubts. Discussion happens there.
-2. **Open a branch and a PR** that closes the issue. Write the draft in `workbench/`, in plain English, with the six parts `/article` asks for (thesis, arguments, data with sources, known objections, way in, certainty). Then:
+2. **Open a branch and a PR** that closes the issue. Write the draft in `workbench/`, in plain English, with the parts `/article` asks for (thesis, what's new, arguments, data with sources, known objections, way in, certainty, target length, and cases if any). Then:
    - check the sources with `/source-check` and `/source-archive`, and strengthen weak views with `/source-expand`;
    - stress-test the claims with `/spar` (one claim) or `/council` (several lenses). Objections go to the workbench.
-3. **Write the article** with `/article`. It writes the Spanish and English versions in parallel from the draft, each from its own style guide, and checks both against the draft.
+3. **Write the article** with `/article`. It writes the Spanish and English versions in parallel from the draft, each from its own style guide, and checks both against the draft. On the way, `/editorial` reads the draft and then the article as an opinion editor would, and proposes changes for the author to decide.
 4. **Review.** `/source-report` adds a "Sources and bias" section to the PR: how the sources lean and which counterpoints the article addresses. The maintainers who hold the article's claims approve it. Merging publishes it to the site.
 
 One PR per article, with the draft and the article together, so reviewers see what the article was written from.
@@ -37,7 +37,7 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
 - **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.
 - **Style guides**: [`style/es/`](style/es/guide.md) and [`style/en/`](style/en/guide.md), one per language, for articles. Notes follow the style rules in `CLAUDE.md`.
-- **Skills** (Claude Code, in `.claude/skills/`): `/spar`, `/council`, `/article`, `/source-check`, `/source-archive`, `/source-expand`, `/source-report`.
+- **Skills** (Claude Code, in `.claude/skills/`): `/spar`, `/council`, `/article`, `/editorial`, `/source-check`, `/source-archive`, `/source-expand`, `/source-report`.
 
 ### Adding a type
 

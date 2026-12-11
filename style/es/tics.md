@@ -18,6 +18,7 @@ Lo que delata un texto escrito en automático, y el tono que evitamos. Se consul
 | Simetría | Párrafos de la misma longitud con la misma estructura | Variación de longitud | Variación de longitud y de estructura (`guide.md`, sección 6) |
 | Adjetivo doble | un reto complejo y multifacético | un reto complejo | *(se dice en qué consiste el reto)* |
 | Anuncio | En este artículo vamos a analizar... | *(se borra)* | *(se empieza por el ángulo)* |
+| Marco de certeza repetido | Mi apuesta es... Mi hipótesis es... Mi apuesta es... | *(se varía el marco)* | Una apuesta, un condicional ("si esto se cumple, entonces..."), una pregunta abierta, cada uno donde está su certeza (`guide.md` 5.3) |
 | Nota al editor | Lo señalo como tal. / Esto es un juicio de valor. | Eso es una cuestión de valores. | Ninguna encuesta puede decir qué le debemos. *(ficticio; la separación entre hecho y valor se mantiene, 8.8, solo sobra la etiqueta)* |
 
 ## Tono

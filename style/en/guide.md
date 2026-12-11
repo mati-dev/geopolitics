@@ -140,6 +140,15 @@ Subheads follow the same rule, with one difference: a subhead makes the reader w
   *(States the section's conclusion: the reader can skip the section.)*
 - **Good:** What a Democrat thinks a Republican is
 
+The dek (the line under the headline, in the frontmatter as `description:`) is what most readers see before deciding to read: in search, in a shared link. One or two sentences that say what the piece argues and why it matters to the reader. It doesn't repeat the headline, and it doesn't hold the thesis back as bait.
+
+- **Bad:** An exploration of polarization and the challenges of political dialogue today.
+  *(A label: no claim, no reason to read.)*
+- **Acceptable:** Public conversation about politics doesn't work. This article explains why.
+  *(States the claim, then announces.)*
+- **Good:** A claim takes seconds and a rebuttal minutes, and conceding reads as switching sides. That's why we can't talk about politics, and why it isn't anyone's fault.
+  *(Dek for* Why we can't talk about politics.*)*
+
 ## 4. The first sentence
 
 The way in is in the first two sentences. Banned: throat-clearing, the dictionary definition, the famous quote, the rhetorical question, and "in today's world."
@@ -151,6 +160,14 @@ The way in is in the first two sentences. Banned: throat-clearing, the dictionar
 - **Good:** Almost a third of Socialist voters put the People's Party at the far end of the ideological scale: a 9 or a 10 out of 10.
 
 The first paragraph tells the reader why to keep reading without announcing it. "In this article, I will explore..." is banned.
+
+By the third paragraph, the reader knows what the piece argues and why it matters to them: the nut graf. A way in that delays it (the scene, the detail) earns the delay by leading straight to it. A reader who reaches the fourth paragraph without knowing the thesis is reading an anecdote, not an argument.
+
+*(fictitious)*
+
+- **Bad:** *(Four paragraphs of the briefing, then:)* This raises many questions about political language.
+- **Acceptable:** *(After the briefing:)* Politicians talk more and more about narratives.
+- **Good:** *(After the briefing:)* "Narrative" is how a spokeswoman says "our version" without saying there is another one. When a government talks about narratives, it has stopped arguing about the facts.
 
 ## 5. Voice
 
@@ -176,6 +193,8 @@ If the draft has a thesis, the article argues for it. Rhetorical even-handedness
 
 Each objection goes where the argument it attacks is made, as a counterpoint along the way, not in a block before the ending: that is where the reader raises it. If the draft has a person who holds it (5.8), let that person raise it.
 
+The objections are the strongest ones a reader who disagrees would raise, not the ones easiest to answer. A piece that answers only weak objections reads as a strawman, and the reader who disagrees stops reading at the first one missing. Where the draft concedes a point, concede it plainly, not in a subordinate clause: a concession costs the argument less than the reader's trust. If the draft answers only weak ones, ask the author (`/editorial`).
+
 ### 5.3 Doubt
 
 Say it once, where it belongs, with its reason. Don't spread it across the text as insurance. Pinker's diagnosis: writers "sprinkle their prose with hedges... in an attempt to get off the hook should anyone ever try to prove them wrong." One hedge per claim, placed where the uncertainty is, matching the draft.
@@ -188,7 +207,7 @@ Say it once, where it belongs, with its reason. Don't spread it across the text 
 
 The same goes for "I think." Certainty is content (`/article`, Fidelity): for each claim, the reader must be able to tell how sure the author is. But an article doesn't stand on "I think"; it stands on the case it makes. So:
 
-- Don't write "I think." Carry the draft's "I think" in the shape of the argument: what is reasoned ("if this happens, that follows"), what is wagered ("my bet is..."), what is asked and left open. The reader should see why, not how much faith the author has.
+- Carry the draft's "I think" mostly in the shape of the argument: what is reasoned ("if this happens, that follows"), what is wagered ("my bet is..."), what is asked and left open. The reader should see why, not how much faith the author has. "I think" itself appears at most twice per article, where the author's own judgment is the point (Orwell: "I think the following rules will cover most cases"). Vary the shapes: "my bet" or "my hypothesis" repeated is the same monotone with new words (`tics.md`).
 - A mark that opens a paragraph covers that paragraph, nothing more. A mark inside a sentence covers only that sentence.
 - A claim with a different certainty inside the paragraph gets its own mark ("the data suggest," "I don't know").
 - Data carry their certainty in the source and the verb ("the survey found," "suggest").
@@ -255,6 +274,25 @@ All of it comes from the draft (`/article`, Fidelity). A scene, person, quote, o
   *(An objection no one in the piece holds.)*
 - **Good:** A friend of mine owns a bar. He pays his waiters less than five years ago, and he blames immigration.
   *(The draft's case, raising the objection.)*
+
+A case stands for something larger. Move between the two: from the person to the system that explains them, and back, so the reader sees the mechanism working on someone. This is the repo's lens in narrative form: the case shows the behavior, the system explains it. A case with no system is an anecdote; a system with no case is a report.
+
+*(fictitious)*
+
+- **Bad:** My friend blames immigration for his waiters' wages. He's wrong, and the data prove it.
+  *(Judges the person; no system.)*
+- **Acceptable:** My friend blames immigration for his waiters' wages. Studies of the effect of immigration on wages disagree.
+  *(Case and system side by side, not connected.)*
+- **Good:** My friend pays his waiters less than five years ago, and he blames immigration. From behind his bar, it's the change he can see: new faces asking for work. What he can't see from there is what else changed in those five years.
+
+### 5.9 What to aim for
+
+Most of this guide says what to avoid. Avoiding all of it gives acceptable prose that no one remembers. A voice is what makes a reader come back, and it is made of things the guide allows and the draft holds:
+
+- **A stake.** Why this matters to the author, if the draft says so. The reader trusts an argument more when they can see what it costs its author.
+- **Conceding against yourself.** The writer's own contradiction (section 2) and the objection that is right (5.2).
+- **Precision as edge.** The exact word, the exact number, the mechanism named flatly (5.4). Edge comes from precision, not from adjectives.
+- **A turn.** At least one moment where the piece goes where the reader didn't expect: the draft's *What's new*, placed where the reader feels it.
 
 ## 6. Rhythm and sentence shape
 
@@ -346,6 +384,8 @@ One number per point. A paragraph that stacks four percentages reads as a table,
 - **Bad:** 60% want more border control and more legal ways in, 90% want more resources against trafficking, and 39% support deporting irregular migrants who work, against more than half who oppose it.
 - **Good:** 60% want more border control and more legal ways in, both at once. *(The 90% and the 39% come later, each where its argument is.)*
 
+When the point is the comparison itself (several groups on one measure, one measure over time), a chart or a short table says it better than a paragraph. The text then says what the reader should see in it, in one sentence, and the figure carries the rest. A chart's data come from the draft like any other number, with its source.
+
 ### 8.2 No adverbs judging the number
 
 Not "only," not "a whopping," not "just" applied to a number. Put the number beside the one that gives it meaning and let the reader judge.
@@ -427,7 +467,10 @@ The ending is the argument's strongest consequence, what remains open, or a retu
 - [ ] The other side is described as it would describe itself.
 - [ ] Read aloud: the rhythm varies and no sentence needs a breath in the middle.
 - [ ] Each claim's certainty is recoverable, with no mark repeated by rote (5.3).
-- [ ] The draft's cases carry arguments; objections sit beside what they attack (5.2, 5.8).
+- [ ] By the third paragraph, the reader knows the thesis and why it matters (4).
+- [ ] The dek states the argument and why to read it (3).
+- [ ] The draft's cases carry arguments and connect to the system behind them; objections are the strongest ones and sit beside what they attack (5.2, 5.8).
+- [ ] "I think" at most twice; certainty carried in varied shapes (5.3).
 - [ ] Every figure passes the removal test. One metaphor at most, and a working one.
 - [ ] No tic from `tics.md` and no error from `lexicon.md`.
 - [ ] Numbers, quotation marks, and formatting follow `conventions.md`.

@@ -12,4 +12,4 @@ Números, comillas, mayúsculas y formato. Se consulta al revisar.
 - **Negrita**: no en la prosa. Solo como etiqueta en listas de datos.
 - **Listas**: el artículo es prosa. Las listas, solo para datos paralelos que el lector va a comparar.
 - **Enlaces**: `[[wiki links]]` a notas del repo; enlace externo solo en las notas de fuente.
-- **Longitud**: la que pida el borrador. Ni se rellena ni se corta lo que lleva información.
+- **Longitud**: la *Target length* del borrador, que fija el autor. Los cortes se le proponen al autor (`/editorial`); nunca se hacen solo en el artículo.
