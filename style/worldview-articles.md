@@ -16,6 +16,12 @@ A [doxa](../notes/concepts/Doxa.md) has a hard part (a thesis the reader will de
 
 The concession goes in the frontmatter, one line: `concession: <what the reader should grant>`.
 
+Every article breaks the soft part and ends with an open question that raises the hard part, without answering it.
+
+- Productivist: "fine, but something has to be measured."
+- **The soft part can be granted without betraying the reader's values.** If granting it means giving up a value in the worldview note, it is the hard part.
+- **The question is honest.** No answer already decided and hidden in it. If the author knows the answer they want, it is not open.
+
 No policy proposal, no program. One fact at most, sourced as in any note.
 
 ## Three moves
@@ -24,8 +30,8 @@ No policy proposal, no program. One fact at most, sourced as in any note.
    - Productivist: the colleague who keeps the chair warm until seven and gets nothing done.
 2. **Their criterion.** Ask how they would tell the case apart, in their own vocabulary (taken from the worldview's premises), and let them answer it.
    - "How would you tell the one who really delivers?"
-3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly and stop. End on the concession or a question, not on a thesis of the author's.
-   - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two.
+3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly. End on the open question about the hard part, not on a thesis of the author's.
+   - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two. Then: something has to be measured; if not hours, what?
 
 ## Validation
 
