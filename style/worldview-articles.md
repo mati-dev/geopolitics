@@ -35,6 +35,15 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly. End on the open question about the hard part, not on a thesis of the author's.
    - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two. Then: something has to be measured; if not hours, what?
 
+## Voice and rhythm
+
+From comparing with the maintainers' own articles (`Por qué no podemos hablar de política`, `No tienes toda la información`):
+
+- **The scene is identifiable, not necessarily real.** The reader has to recognize it as theirs. First person ("Ayer intenté…") when the author lived it; a type or "you" otherwise. Never claim the reader's experience ("everyone has…").
+- **Honest, not neutral.** The author may say what they believe, with its hedge ("No creo que sea culpa de nadie", "quizá"), given the article's context. What stays forbidden is saying what the reader thinks or feels. Hiding the author's view behind questions reads as a trap.
+- **Explain, don't hammer.** Medium-length sentences; a colon to explain ("no es una pregunta sino varias: …"). No loose fragments ("Un caso inventado."); one short punch sentence per article at most.
+- **Name the concept** when there is one, then give the case or the figure.
+
 ## Pitfalls
 
 Found by the Ideological Turing Test and the persuasion test on the first articles:
