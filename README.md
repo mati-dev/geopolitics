@@ -17,17 +17,15 @@ Behavior is explained first through [structural determinism](notes/concepts/Stru
 
 One PR per article, with the draft and the article together, so reviewers see what the article was written from.
 
-## Dialogue articles
+## Worldview articles
 
-A second article format, for a reader who does not share the repo's frame. Short and conversational: a fragment of fictional dialogue between a questioner and one [worldview](notes/concepts/Worldview.md) (cosmovisión), aimed at one [doxa](notes/concepts/Doxa.md) that reader holds on a topic.
+A second article format, for a reader who does not share the repo's frame. Short, written for one [worldview](notes/concepts/Worldview.md) (cosmovisión), aimed at one [doxa](notes/concepts/Doxa.md) that reader holds on a topic.
 
-- **Built by [immanent critique](notes/concepts/Immanent%20critique.md)** (élenchos): a ladder of small concessions the reader accepts from their own premises, each closing an exit; the doxa returns as an objection in the reader's words; a key question turns the reader's own logic against it.
 - **Assumes the reader's premises.** Each worldview has a note in `notes/worldviews/` listing what that reader already holds; the article does not explain it.
 - **Values fixed, doxa by topic.** A worldview declares its family and its refined Schwartz values once; only its doxa changes by topic. Relations between worldviews (affinity, tension) are derived from values: `npm run worldviews`.
 - **Balance.** An article that breaks one worldview's doxa on a topic gets a counterpart that breaks, with the same force, the doxa of a worldview in tension with it.
 - **Frontmatter**: `worldview: "[[<worldview>]]"` and `doxa: <the belief, one line>`, plus `lang`.
-- Spanish and English versions, linked, like every article. Facts in the dialogue are sourced as in any note; the worldview is a model, not data.
-- `/article` does not cover this format yet. Style and rhetoric get their own pass later.
+- Spanish and English versions, linked, like every article. Facts are sourced as in any note; the worldview is a model, not data.
 
 ## Issues
 

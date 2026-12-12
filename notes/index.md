@@ -13,7 +13,7 @@ The lens is [[Structural determinism]]: each actor's behavior is determined by i
 
 ## Worldviews
 
-Prototype readers for dialogue articles: [[Worldview]], [[Doxa]], [[Immanent critique]].
+Prototype readers for worldview articles: [[Worldview]], [[Doxa]], [[Immanent critique]].
 
 ## Articles
 

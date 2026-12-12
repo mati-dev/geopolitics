@@ -1,6 +1,6 @@
 ---
 type: concept
-definition: A prototype reader. The way of life and values a group of people bring to any topic, plus the doxa it holds on each one. A dialogue article is written for one worldview.
+definition: A prototype reader. The way of life and values a group of people bring to any topic, plus the doxa it holds on each one. A worldview article is written for one worldview.
 aliases: [Cosmovisión]
 related: ["[[Doxa]]", "[[Immanent critique]]"]
 ---
