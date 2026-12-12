@@ -30,7 +30,7 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 
 1. **The scene.** Something the reader has lived and that angers them, told so they are right to be angry. Rapoport's rules ([source](../notes/sources/Intuition%20Pumps%20and%20Other%20Tools%20for%20Thinking.md)): state their position so well they would say "Thanks, I wish I'd thought of putting it that way", and list the points of agreement before any criticism.
    - Productivist: the colleague who keeps the chair warm until seven and gets nothing done.
-2. **Their criterion.** Ask how they would tell the case apart, in their own vocabulary (taken from the worldview's premises), and let them answer it.
+2. **Their criterion.** Ask how they would tell the case apart, in their own vocabulary (taken from the worldview's premises). Don't write their answer: follow with a case where their criterion has to apply, and let them see the result.
    - "How would you tell the one who really delivers?"
 3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly. End on the open question about the hard part, not on a thesis of the author's.
    - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two. Then: something has to be measured; if not hours, what?
@@ -40,7 +40,7 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 Found by the Ideological Turing Test and the persuasion test on the first articles:
 
 - **Don't tell the reader what they feel or that they're right** ("you're right to be angry"). Show the scene; the reader judges it. Validation from outside reads as talking down.
-- **Don't answer the criterion question for them.** Take the answer they would actually give first, often mixed ("the one who's here and delivers"), then show what they check to know it.
+- **No words in the reader's mouth.** No "you'd say", no written reactions ("ah, right", "fine", "fair enough"), no answer to a question on their behalf. The text forces the thinking with questions and cases; the reader draws the conclusion. If the reader's likely answer matters, build the next case around it instead of quoting it.
 - **Their scene, their words.** Use the reader's setting and vocabulary (the bonus and the promotion, not the HR review; "who really works", not "who delivers"), taken from the worldview's premises.
 - **No scare quotes or sneers at the reader's values** ("cuts 'for efficiency'" to someone who values efficiency).
 - **No "yes, but" concessions** stacked just before the pivot: points of agreement stand on their own.

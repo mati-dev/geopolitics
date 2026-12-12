@@ -24,6 +24,7 @@ The user brings a worldview article (`notes/articles/`, frontmatter `worldview`,
    - the concession matches `concession` and passes the value test of `/doxa-split` (no value in the note ranked lower);
    - the ending is an open question about the hard part; honesty test: state the best case for two answers. If only one can be made, the answer is hidden.
    - no policy proposal; at most one fact, sourced.
+   - **no words in the reader's mouth**: list every sentence that answers for the reader ("you'd say", "dirás"), writes their reaction ("ah, right", "fair enough", "vale") or states their conclusion for them. Each one fails; rewrite it as a question or a case.
 5. **Persuasion test.** Different from step 2: not whether it sounds like one of their own, but whether it convinces. Dispatch a subagent with the worldview note and the **whole** article (both versions), not this conversation. Its task:
 
    > You hold this worldview; read as an honest, somewhat stubborn reader, and don't concede to be nice. Mark where you nod, where you resist, and where you dig in, quoting the sentences. At the end: what do you now grant, in your own words; what don't you; your strongest comeback. Only then read `concession` in the frontmatter: concedes, partly, or doesn't, and why. Did the closing question feel honest or like a trap? What single change to the argument (not the style) would most raise the chance you concede?
