@@ -1,6 +1,6 @@
 # Geopolitics
 
-Its maintainers' political thinking, written down as a graph of linked Markdown notes, and turned into articles in Spanish and English.
+Its maintainers' political thinking, written down as a graph of linked Markdown notes, and turned into articles. Article languages are set in [`config.json`](config.json) (`articles.languages`): Spanish for now.
 
 ## The default lens
 
@@ -12,7 +12,7 @@ Behavior is explained first through [structural determinism](notes/concepts/Stru
 2. **Open a branch and a PR** that closes the issue. Write the draft in `workbench/`, in plain English, with the six parts `/article` asks for (thesis, arguments, data with sources, known objections, way in, certainty). Then:
    - check the sources with `/source-check` and `/source-archive`, and strengthen weak views with `/source-expand`;
    - stress-test the claims with `/spar` (one claim) or `/council` (several lenses). Objections go to the workbench.
-3. **Write the article** with `/article`. It writes the Spanish and English versions in parallel from the draft, each from its own style guide, and checks both against the draft.
+3. **Write the article** with `/article`. It writes one version per language in `config.json`, in parallel from the draft, each from its own style guide, and checks each against the draft.
 4. **Review.** `/source-report` adds a "Sources and bias" section to the PR: how the sources lean and which counterpoints the article addresses. The maintainers who hold the article's claims approve it. Merging publishes it to the site.
 
 One PR per article, with the draft and the article together, so reviewers see what the article was written from.
@@ -36,7 +36,8 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 - **Sources** follow the sourcing policy in `CLAUDE.md`. Each publisher's leaning and stake are recorded once in [`PUBLISHERS.md`](PUBLISHERS.md).
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
 - **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.
-- **Style guides**: [`style/es/`](style/es/guide.md) and [`style/en/`](style/en/guide.md), one per language, for articles. Notes follow the style rules in `CLAUDE.md`.
+- **Style guides**: [`style/es/`](style/es/guide.md) and [`style/en/`](style/en/guide.md), one per language, for articles. `style/en/` is kept for when English is accepted again. Notes follow the style rules in `CLAUDE.md`.
+- **Config** in [`config.json`](config.json): `articles.languages`, the languages articles are written in.
 - **Skills** (Claude Code, in `.claude/skills/`): `/spar`, `/council`, `/article`, `/source-check`, `/source-archive`, `/source-expand`, `/source-report`.
 
 ### Adding a type
