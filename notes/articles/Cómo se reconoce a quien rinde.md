@@ -1,21 +1,24 @@
 ---
 lang: es
 draft: true
+aliases: [How to tell who really delivers (es)]
 worldview: "[[Productivist]]"
 doxa: Trabajar menos horas es de vagos; las horas demuestran compromiso.
-concession: El número de horas no es una medida adecuada del trabajo.
+concession: El número de horas, por sí solo, no es una medida adecuada del trabajo.
 ---
 
 > English version: [[How to tell who really delivers]]
 
-Todos hemos tenido ese compañero. Llega el primero, se va el último y nunca falta a una reunión. Cuando llega la entrega, su parte no está, o está a medias, y alguien la termina. Ese alguien suele ser quien ya iba cargado. En la evaluación de fin de año, él sale bien: "siempre está".
+Todos hemos tenido un compañero así. Es el primero en llegar y el último en irse, y no se pierde una reunión ni un café con el jefe. Cuando llega la fecha de entrega, su parte no está, o está a medias, y alguien la termina. Suele terminarla quien ya cargaba con más. Y cuando toca repartir el plus o subir a alguien, sube él: "siempre está aquí". El que saca el trabajo dentro de su horario, ese ni se nota.
 
-Molesta, y con razón. El esfuerzo tiene que notarse, y el que se escaquea no sale gratis: lo paga otro. Un equipo funciona cuando cada uno saca lo suyo, y se rompe cuando el que cumple ve que da igual cumplir.
+Eso no es justo. El esfuerzo tiene que contar. Escaquearse no sale gratis: lo paga otro. Si da igual cumplir que no cumplir, al final nadie cumple. Es lo que criticamos de tanta oficina pública: se premia estar, no hacer.
 
-¿Cómo distinguirías tú a quien rinde de verdad? Seguramente no tardas en responder. Cumple los plazos. Su trabajo no hay que rehacerlo. Cuando aprieta, se puede contar con él. Da la cara cuando algo sale mal.
+Entonces, ¿cómo sabes quién trabaja de verdad?
 
-Fíjate en lo que falta en esa lista: las horas. No es un descuido. El compañero de la silla tiene más horas que nadie, y es justo el que no pasa tu criterio. Las horas no separan al que rinde del que no. A veces premian al segundo, porque estar se ve y rendir hay que comprobarlo.
+El que está y además cumple, dirás. Pero fíjate en lo que miras para saberlo: si cumple los plazos, si lo que entrega hay que rehacerlo, si puedes contar con él cuando aprieta, si da la cara cuando algo sale mal.
 
-Esto no obliga a trabajar menos. Un trabajo puede necesitar diez horas y otro seis. Lo que dice es que el número de horas no mide lo que tú valoras. Si la medida no distingue al que cumple del que calienta la silla, mide otra cosa.
+El reloj no aparece en esa lista. El compañero del principio es el que más horas acumula, y es justo el que no pasa tu prueba. Las horas no separan a quien trabaja de verdad de quien no. A veces premian al segundo, porque estar se ve y cumplir hay que comprobarlo.
 
-Lo que tú valoras es el resultado. Pero algo hay que medir, y el resultado no siempre se ve en una semana ni es fácil de comprobar. Las horas, al menos, se cuentan. Si no son las horas, ¿qué medimos?
+Eso no quiere decir trabajar menos. Un trabajo puede pedir diez horas y otro, seis. Quiere decir que el número de horas, por sí solo, no mide lo que tú valoras.
+
+Queda lo difícil. Algo hay que medir. Los resultados no siempre se ven en una semana ni se comprueban con facilidad; las horas, al menos, se pueden contar, y se cuentan igual para todos. Si no son las horas, ¿qué medimos?

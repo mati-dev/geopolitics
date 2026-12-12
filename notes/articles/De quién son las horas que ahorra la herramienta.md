@@ -1,6 +1,7 @@
 ---
 lang: es
 draft: true
+aliases: [Whose are the hours the tool saves (es)]
 worldview: "[[Techno-optimist]]"
 doxa: La tecnología liberará tiempo por sí sola; no hace falta ninguna regla sobre las horas.
 concession: Quién se queda el tiempo que ahorra la tecnología no lo decide la tecnología.
@@ -8,16 +9,16 @@ concession: Quién se queda el tiempo que ahorra la tecnología no lo decide la 
 
 > English version: [[Whose are the hours the tool saves]]
 
-Montas un agente que hace en minutos lo que te llevaba media mañana. Lo pruebas, lo afinas, lo dejas funcionando. Es lo mejor de este oficio: una tarde de trabajo bien hecho y una tarea entera que ya no hay que hacer.
+Montas un agente que hace en minutos lo que antes te llevaba media mañana. Lo pruebas, lo afinas y lo dejas funcionando solo. Es la mejor parte del trabajo.
 
-A la semana siguiente tienes más tickets. Nadie te ha preguntado. Tu jefe ha visto que vas más rápido y ha llenado el hueco. En otra empresa, la misma mejora habría servido para justificar un recorte "por eficiencia".
+La semana siguiente tienes más tickets. Nadie te ha preguntado: tu responsable vio que ibas más rápido y llenó el hueco. En otra empresa, esa misma mejora habría sido el argumento para recortar plantilla.
 
-Lo que molesta no es la herramienta. La herramienta funciona, y eso es progreso del bueno. Molesta que la mejora la pusiste tú y la decisión sobre lo que ganaste la tomó otro.
+La herramienta funciona, y nadie necesitó una norma para construirla. La mejora la hiciste tú. Qué hacer con ella lo decidió otro.
 
-¿Qué esperabas que pasara? Si lo piensas con tu propio criterio, la tecnología sirve para que cada persona pueda hacer más y decidir más: elegir en qué trabaja, aprender, construir lo siguiente. Eso es lo que hace que valga la pena.
+¿Para qué queremos que la tecnología vaya más rápido? Para que cada uno pueda hacer más con lo suyo y tener más margen: elegir en qué trabaja, aprender, construir lo siguiente.
 
-Ahora mira qué parte del agente decidió qué se hacía con la media mañana. Ninguna. La herramienta ahorra el tiempo; no lo asigna. Eso lo decide alguien, y ninguna versión nueva del modelo cambia quién. No es un problema técnico, y por eso la tecnología no lo va a resolver sola, por mucho que mejore.
+¿Qué parte del agente decidió lo que pasaba con esa media mañana? Ninguna. La herramienta ahorra el tiempo, pero no lo asigna. Lo asigna alguien, y ninguna versión nueva del modelo cambia quién. No es un problema técnico, así que la tecnología no lo va a resolver sola, por buena que llegue a ser.
 
-No hace falta saber todavía cuál es la respuesta buena. Basta con ver que la pregunta existe y que ya se está contestando, cada semana, sin ti.
+Quién se queda el tiempo que ahorra la tecnología no lo decide la tecnología. Y esa pregunta ya se está respondiendo cada semana, sin ti.
 
-Si no lo decide la herramienta, lo decide alguien. ¿Debería haber una regla sobre a quién va ese tiempo, o basta con que cada uno lo negocie?
+Si la herramienta no decide, decide alguien. ¿Tiene que haber una regla sobre quién se queda ese tiempo, o basta con que cada uno lo negocie?

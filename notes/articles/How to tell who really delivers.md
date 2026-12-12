@@ -3,19 +3,21 @@ lang: en
 draft: true
 worldview: "[[Productivist]]"
 doxa: Working fewer hours is for the lazy; hours show commitment.
-concession: The number of hours is not an adequate measure of work.
+concession: The number of hours, on its own, is not an adequate measure of work.
 ---
 
 > Versión en español: [[Cómo se reconoce a quien rinde]]
 
-Everyone has worked with him. First in, last out, never misses a meeting. When the deadline comes, his part isn't there, or it's half done, and someone finishes it. That someone is usually the person who already had the most on their plate. At the year-end review, he does fine: "he's always here."
+Everyone has worked with him. He's the first one in and the last one out, and he never misses a meeting or a coffee with the boss. Then the deadline comes and his part isn't there, or it's half done. Someone else finishes it, usually whoever was already carrying the most. And when the bonus or the promotion comes round, it goes to him: "He's always here." The one who gets the work done within his hours goes unnoticed.
 
-It's maddening, and it should be. Effort has to count, and slacking isn't free: someone else pays for it. A team works when everyone pulls their weight, and it breaks when the people who deliver see that delivering makes no difference.
+That isn't fair. Effort has to count. Slacking off isn't free; someone else pays for it. If it makes no difference whether you get it done or not, in the end nobody gets it done. It's what we complain about in so many public offices: being there gets rewarded, not getting it done.
 
-How would you tell who really delivers? You probably don't need long to answer. They hit their deadlines. Their work doesn't need redoing. When things get tight, you can count on them. They own it when something goes wrong.
+So how do you know who really works?
 
-Look at what's missing from that list: hours. That's not an oversight. The man at the desk has more hours than anyone, and he's exactly the one who fails your test. Hours don't separate the people who deliver from the ones who don't. Sometimes they reward the second kind, because being there is visible and delivering has to be checked.
+The one who's here and gets it done, you'd say. But look at what you check to know it: deadlines met, work that doesn't need redoing, someone you can count on when it gets tight, someone who doesn't pass the buck when it goes wrong.
 
-None of this means working less. One job may need ten hours and another six. It means the number of hours doesn't measure what you value. If a measure can't tell the person who delivers from the one who just keeps the chair warm, it's measuring something else.
+The clock isn't on that list. The colleague at the start has more hours than anyone, and he's exactly the one who fails your test. Hours don't separate the people who really work from the people who don't. Sometimes they reward the second group, because anyone can see who's at a desk, while getting it done has to be checked.
 
-What you value is the result. But something has to be measured, and results don't always show in a week, or check easily. Hours, at least, can be counted. If not hours, what do we measure?
+That doesn't mean working less. One job may need ten hours, another six. It means the number of hours, on its own, doesn't measure what you value.
+
+Fair enough, but something still has to be measured. Results don't always show up within a week, and they aren't always easy to check. Hours, at least, can be counted, and they count the same for everyone. If not hours, what do we measure?
