@@ -14,7 +14,7 @@ A [doxa](../notes/concepts/Doxa.md) has a hard part (a thesis the reader will de
 
 - Productivist. Doxa: "working fewer hours is for the lazy; hours show commitment". Hard part: work 6 hours instead of 8 (not argued). Soft part: the number of hours is not an adequate measure of work.
 
-The concession goes in the frontmatter, one line: `concession: <what the reader should grant>`.
+Find the split with `/doxa-split` (`.claude/skills/doxa-split/SKILL.md`): the soft part passes a value test against the worldview's values and comes from the reader's own criterion. The concession goes in the frontmatter, one line: `concession: <what the reader should grant>`.
 
 Every article breaks the soft part and ends with an open question that raises the hard part, without answering it.
 

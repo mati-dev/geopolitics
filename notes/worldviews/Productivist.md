@@ -18,3 +18,5 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 ## Doxa
 
 - **Working hours**: working fewer hours is for the lazy; hours show commitment.
+  - Soft: hours measure presence, not the work done; they can show commitment, but not how much was done (the measure, at full strength; the reader keeps commitment, a value they hold; its own rule "who produces more should earn more" does the work).
+  - Hard: something has to be measured; if not hours, what?

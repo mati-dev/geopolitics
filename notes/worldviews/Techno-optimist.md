@@ -17,3 +17,5 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 ## Doxa
 
 - **Working hours**: technology will free time by itself; no rule on hours is needed.
+  - Soft: more productivity has not turned into proportionally fewer working hours a year (the causal belief; UK real GDP per person rose about fivefold 1931–2011 while men's annual hours fell about a quarter, [[The 15-Hour Week]]). Reached from the reader's own criterion: data and progress. Narrowed to annual hours: lifetime leisure did rise, much of it in retirement, so "less work" over a lifetime fails the evidence test.
+  - Hard: was that people's choice (more income, time taken as longer retirements, tools that let people set their own pace), or does turning productivity into time need a rule?
