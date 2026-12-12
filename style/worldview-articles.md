@@ -48,7 +48,7 @@ Found by the Ideological Turing Test and the persuasion test on the first articl
 
 ## Validation
 
-[Ideological Turing Test](../notes/sources/The%20Ideological%20Turing%20Test.md): a real reader of that worldview cannot tell whether moves 1 and 2 were written by one of their own. Check them against the worldview's premises; if one says something its holders would not, rewrite it.
+[Ideological Turing Test](../notes/sources/The%20Ideological%20Turing%20Test.md): a real reader of that worldview cannot tell whether moves 1 and 2 were written by one of their own. Check them against the worldview's premises; if one says something its holders would not, rewrite it. `/worldview-check` runs this and Rapoport's rules.
 
 ## Balance
 
