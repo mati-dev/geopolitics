@@ -1,6 +1,6 @@
 # Worldview articles
 
-Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`).
+Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`). Order: content first (three moves, checked with `/worldview-check`), style last, then check again on the styled text.
 
 Skills: `/doxa-split` (find the soft and hard part), `/worldview-article` (write both versions), `/worldview-check` (Rapoport's rules and the Ideological Turing Test).
 
