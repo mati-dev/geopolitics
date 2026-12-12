@@ -4,21 +4,23 @@ draft: true
 worldview: "[[Productivist]]"
 topic: Working hours
 doxa: Working fewer hours is for the lazy; hours show commitment.
-concession: The number of hours, on its own, is not an adequate measure of work.
+concession: Hours measure presence, not the work done.
 ---
 
 > Versión en español: [[Cómo saber quién trabaja de verdad]]
 
-Everyone has worked with him. He's the first one in and the last one out, and he never misses a meeting or a coffee with the boss. Then the deadline comes and his part isn't there, or it's half done. Someone else finishes it, usually whoever was already carrying the most. And when the bonus or the promotion comes round, it goes to him: "He's always here." The one who quietly gets the work done goes unnoticed.
+He's the first one in and the last one out. He never misses a meeting or a coffee with the boss. Then the deadline comes and his part isn't there, or it's half done, and someone else finishes it, usually whoever was already carrying the most. When the bonus or the promotion comes round, it goes to him: "he's always here." The one who gets the work done without making a fuss goes unnoticed.
 
-That isn't fair. Effort has to count, and here someone else pays for it. Same old story in a lot of government jobs: you get paid for showing up, not for getting it done.
+Someone else pays for his work, and he gets the bonus. It's the same old story in a lot of government jobs: paid for being there, not for doing the work.
 
-So how do you know who really works?
+How do you know who really works?
 
-The one who puts in the hours and gets his work done, you'd say. Fine, but how do you know he gets it done? You check whether he meets his deadlines, whether his work needs redoing, whether you can count on him when it gets tight, whether he passes the buck when something goes wrong.
+There are a few things to look at. How much do they get done in a week? Are the deadlines met? Does the work have to be redone? Can you count on them when things get tight?
 
-Hours are only in the first half of your answer, and the colleague at the start passes that half easily. It's the second half he fails. And he doesn't have to be a brown-noser for that: some people stay late in good faith and still get little done. Hours don't separate the people who really work from the people who don't. Sometimes they reward the second group, because anyone can see who's at a desk, while getting it done has to be checked.
+Now take a hypothetical. Two people in the same job. Both meet their deadlines, neither one's work comes back, and both can be counted on when things get tight. One works eight hours a day and closes thirty cases a week. The other works ten and closes twenty-five. If who produces more should earn more, which of them gets the bonus?
 
-That doesn't mean working less. One job may need ten hours, another fewer. It means the number of hours, on its own, doesn't measure what you value.
+And what do the two extra hours measure? If they were more work, it would show in the cases closed. The colleague from the start is the same case taken to the extreme: the most hours, the least work.
 
-Fair enough, but something still has to be measured. Results don't always show up within a week, and they aren't always easy to check. Hours, at least, can be counted, and they count the same for everyone. What do we measure, alongside hours or instead of them?
+Hours measure presence, not the work done. They may show commitment; they don't show how much got done. That doesn't mean working less: some jobs need ten hours.
+
+Still, something has to be measured. Results don't always show within a week, and they aren't always easy to check. Hours, at least, can be counted, and they count the same for everyone. What do we measure, alongside hours or instead of them?
