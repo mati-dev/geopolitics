@@ -1,0 +1,25 @@
+---
+lang: es
+draft: true
+aliases: [How to tell who really works (es)]
+worldview: "[[Productivist]]"
+topic: Working hours
+doxa: Trabajar menos horas es de vagos; las horas demuestran compromiso.
+concession: Las horas miden presencia, no el trabajo hecho.
+---
+
+> English version: [[How to tell who really works]]
+
+Es el primero en llegar y el último en irse. No se pierde una reunión ni un café con el jefe. Llega la fecha de entrega y su parte no está, o está a medias, y la termina otro: casi siempre el que ya cargaba con más. Luego toca repartir el plus o subir a alguien, y sube él, porque "siempre está aquí". El que saca su trabajo sin hacer ruido pasa desapercibido.
+
+Es lo de siempre con muchos funcionarios: cobrar por estar, no por hacer.
+
+¿Cómo se sabe quién trabaja de verdad?
+
+Un caso inventado. Dos personas en el mismo puesto. Las dos cumplen los plazos, no hay que rehacer lo que entregan y responden cuando aprieta. Una trabaja ocho horas al día y cierra 30 casos a la semana. La otra trabaja 10 y cierra 25. Si quien produce más debe ganar más, ¿a cuál de las dos le toca el plus?
+
+El compañero del principio es el mismo caso llevado al extremo: más horas que nadie y menos trabajo que nadie.
+
+Las horas miden presencia, no el trabajo hecho. Pueden mostrar compromiso; cuánto se ha hecho, no.
+
+De todos modos, algo hay que medir. Los resultados no siempre se ven en una semana ni se comprueban con facilidad. Las horas, al menos, se cuentan, y se cuentan igual para todos. ¿Qué medimos, junto a las horas o en su lugar?
