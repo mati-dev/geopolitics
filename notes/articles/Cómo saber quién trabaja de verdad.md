@@ -12,7 +12,7 @@ concession: Las horas miden presencia, no el trabajo hecho.
 
 Es el primero en llegar y el último en irse, y no se pierde una reunión ni un café con el jefe. Pero llega la fecha de entrega y su parte está a medias, y la termina el compañero que ya cargaba con más. Cuando toca repartir el plus o un ascenso, se lo lleva él: "siempre está aquí". El que sacó su trabajo y el ajeno no cobra nada por ello. Echar horas demuestra compromiso, y eso tiene que contar. Lo que no puede ser es cobrar por estar, no por hacer.
 
-A esto se le llama calentar la silla, o presentismo: premiar que alguien esté, en lugar de lo que hace. Pasa porque lo que se mira son las horas. Mientras la medida sean las horas, el plus irá a quien más horas pase en la oficina, trabaje o no.
+A esto se le llama calentar la silla, o presentismo: premiar que alguien esté, en lugar de lo que hace. Pasa cuando lo único que se mira son las horas. Mientras la medida sean las horas, el plus irá a quien más horas pase en la oficina, trabaje o no.
 
 Si el plus tiene que ir a quien trabaja de verdad, primero hay que saber quién es. ¿Cómo se sabe?
 

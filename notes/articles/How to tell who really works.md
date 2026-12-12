@@ -11,7 +11,7 @@ concession: Hours measure presence, not the work done.
 
 He's the first one in and the last one out, and he never misses a meeting or face time with the boss. But the deadline comes and his part is half done, and the colleague who was already carrying the most finishes it. When a bonus or a promotion comes around, it goes to him: "he's always here." The one who did his own work and someone else's gets nothing for it. Putting in hours shows commitment, and that has to count. What's wrong is getting paid for being there, not for doing the work.
 
-This is called warming a seat, or presenteeism: rewarding someone for being there instead of for what they do. It happens because what gets counted is hours. As long as hours are the measure, the bonus goes to whoever spends the most hours in the office, working or not.
+This is called warming a seat, or presenteeism: rewarding someone for being there instead of for what they do. It happens when hours are all that gets counted. As long as hours are the measure, the bonus goes to whoever spends the most hours in the office, working or not.
 
 If the bonus is meant to go to whoever really works, you first have to know who that is. How do you tell?
 
