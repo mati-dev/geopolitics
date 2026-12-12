@@ -6,7 +6,9 @@
     "validate": "npm run validate:schemas && npm run validate:links && npm run validate:publishers",
     "validate:schemas": "remark notes --frail --quiet --no-stdout",
     "validate:links": "node scripts/check-links.mjs notes",
-    "validate:publishers": "node scripts/check-publishers.mjs"
+    "validate:publishers": "node scripts/check-publishers.mjs",
+    "worldviews": "node scripts/worldview-relations.mjs",
+    "worldviews:matrix": "node scripts/worldview-matrix.mjs"
   },
   "repository": {
     "type": "git",

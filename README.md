@@ -17,6 +17,29 @@ Behavior is explained first through [structural determinism](notes/concepts/Stru
 
 One PR per article, with the draft and the article together, so reviewers see what the article was written from.
 
+## Worldview articles
+
+A second article format, for a reader who does not share the repo's frame. Short, written for one [worldview](notes/concepts/Worldview.md) (cosmovisión), aimed at one [doxa](notes/concepts/Doxa.md) that reader holds on a topic.
+
+- **Assumes the reader's premises.** Each worldview has a note in `notes/worldviews/` listing what that reader already holds; the article does not explain it.
+- **Values fixed, doxa by topic.** A worldview declares its family and its refined Schwartz values once; only its doxa changes by topic. Relations between worldviews (affinity, tension) are derived from values: `npm run worldviews`.
+- **Balance.** An article that breaks one worldview's doxa on a topic gets a counterpart that breaks, with the same force, the doxa of a worldview in tension with it.
+- **Frontmatter**: `worldview: "[[<worldview>]]"`, `topic: <topic, as in the worldview's Doxa entry>` and `doxa: <the belief, one line>`, plus `lang`.
+- **What exists and what is missing**: `npm run worldviews:matrix` prints worldviews by topic (`-` no doxa, `doxa`, `split`, or the languages written) and each worldview's counterpart.
+- Spanish and English versions, linked, like every article. Facts are sourced as in any note; the worldview is a model, not data.
+
+### Choosing what to write (proposal, not agreed)
+
+The weight of each topic is the maintainers' call. The rest is a proposal for ordering the work.
+
+- **Unit of work: a balanced set per topic**, not one article. Balance does not have to double the count: one article can be the counterpart of several (the Productivist is the most-tension partner of three worldviews). Per topic, the smallest set is the one where every article has at least one counterpart in the set.
+- **Order inside a topic**: start with the pair in most tension (`npm run worldviews`), then add the worldview whose counterpart is already written.
+- **Order across topics**, after the maintainers' weight:
+  1. a soft part exists for both sides of the pair (`/doxa-split` finds one; if a doxa has none, no article);
+  2. the soft part needs no new evidence, or the evidence is already in `notes/sources/`;
+  3. the worldviews are already modelled (no new worldview note to write first).
+- **Cost**: each article is two versions (es, en) and a `/worldview-check` loop.
+
 ## Issues
 
 Each issue gets one label, by what it turns into. An issue without one hasn't been triaged yet.
@@ -32,7 +55,7 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 
 - **[Principles](PRINCIPLES.md)**: how we argue. **[Maintainers](CLAUDE.md#maintainers)**: who decides, and how disagreements are recorded.
 - **Notes** in `notes/`, linked with Obsidian `[[wiki links]]`, the edges of the graph. The file name is the title.
-- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept` and `source`.
+- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept`, `source` and `worldview`.
 - **Sources** follow the sourcing policy in `CLAUDE.md`. Each publisher's leaning and stake are recorded once in [`PUBLISHERS.md`](PUBLISHERS.md).
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
 - **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.
