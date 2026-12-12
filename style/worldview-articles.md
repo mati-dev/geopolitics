@@ -2,6 +2,8 @@
 
 Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`).
 
+Skills: `/doxa-split` (find the soft and hard part), `/worldview-article` (write both versions), `/worldview-check` (Rapoport's rules and the Ideological Turing Test).
+
 ## What it is
 
 A short opinion article, not a dialogue. A dialogue puts lines in the reader's mouth that a real holder would not say, and reads as a straw man.
@@ -35,7 +37,7 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 
 ## Validation
 
-[Ideological Turing Test](../notes/sources/The%20Ideological%20Turing%20Test.md): a real reader of that worldview cannot tell whether moves 1 and 2 were written by one of their own. Check them against the worldview's premises; if one says something its holders would not, rewrite it.
+[Ideological Turing Test](../notes/sources/The%20Ideological%20Turing%20Test.md): a real reader of that worldview cannot tell whether moves 1 and 2 were written by one of their own. Check them against the worldview's premises; if one says something its holders would not, rewrite it. `/worldview-check` runs this and Rapoport's rules.
 
 ## Balance
 
