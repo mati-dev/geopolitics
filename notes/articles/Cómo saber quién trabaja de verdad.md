@@ -3,6 +3,7 @@ lang: es
 draft: true
 aliases: [How to tell who really works (es)]
 worldview: "[[Productivist]]"
+topic: Working hours
 doxa: Trabajar menos horas es de vagos; las horas demuestran compromiso.
 concession: El número de horas, por sí solo, no es una medida adecuada del trabajo.
 ---

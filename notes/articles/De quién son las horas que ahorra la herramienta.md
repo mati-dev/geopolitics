@@ -3,6 +3,7 @@ lang: es
 draft: true
 aliases: [Whose are the hours the tool saves (es)]
 worldview: "[[Techno-optimist]]"
+topic: Working hours
 doxa: La tecnología liberará tiempo por sí sola; no hace falta ninguna regla sobre las horas.
 concession: Quién se queda el tiempo que ahorra la tecnología no lo decide la tecnología.
 ---

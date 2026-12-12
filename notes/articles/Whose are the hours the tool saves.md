@@ -2,6 +2,7 @@
 lang: en
 draft: true
 worldview: "[[Techno-optimist]]"
+topic: Working hours
 doxa: Technology will free time by itself; no rule on hours is needed.
 concession: Who keeps the time technology saves is not decided by the technology.
 ---

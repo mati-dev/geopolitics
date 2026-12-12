@@ -2,6 +2,7 @@
 lang: en
 draft: true
 worldview: "[[Productivist]]"
+topic: Working hours
 doxa: Working fewer hours is for the lazy; hours show commitment.
 concession: The number of hours, on its own, is not an adequate measure of work.
 ---
