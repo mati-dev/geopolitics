@@ -26,7 +26,7 @@ The user brings a worldview article (`notes/articles/`, frontmatter `worldview`,
    - no policy proposal; at most one fact, sourced.
 5. **Report.** For each version: every sentence that fails, which check it fails, and a proposed rewrite. A sentence the ITT subagent flags is a failure unless the user, knowing the worldview, overrules it. Fix only on the user's yes; the article's content belongs to the maintainers who sign it.
 
-**Done when** a fresh ITT run flags nothing in moves 1 and 2 of either version, and steps 3 and 4 pass.
+**Done when** a fresh ITT run flags nothing in moves 1 and 2 of either version, and steps 3 and 4 pass, **on the final text**. After any fix, re-run steps 2 to 4 on the new version: a verdict on an earlier draft does not count. Record each round's verdict in the PR, the last one on the committed text.
 
 ## Checking well
 
