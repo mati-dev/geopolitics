@@ -18,5 +18,5 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 ## Doxa
 
 - **Working hours**: working fewer hours is for the lazy; hours show commitment.
-  - Soft: the number of hours is not an adequate measure of work (a measure; its own criterion is results).
+  - Soft: the number of hours, on its own, is not an adequate measure of work (a measure; its own criterion is results; to the reader hours stay necessary, not sufficient).
   - Hard: something has to be measured; if not hours, what?
