@@ -35,6 +35,16 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly. End on the open question about the hard part, not on a thesis of the author's.
    - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two. Then: something has to be measured; if not hours, what?
 
+## Say it
+
+Not putting words in the reader's mouth does not mean the author says nothing. An article that only asks leaves the idea in the air.
+
+- **The soft part is stated plainly, as the author's claim.** Only the hard part stays open.
+- **Order:** case → mechanism (why it happens, one or two sentences) → the concept, named ("presentismo", "the default effect") → the claim. The author may assert; what stays forbidden is stating what the reader thinks or feels.
+- **Two questions at most**: the one that asks for the reader's criterion and the closing one.
+- **Frame early.** The reader knows what the article is about within the first paragraphs, as in `No tienes toda la información`.
+- **Comprehension test** (`/worldview-check`): a reader outside the worldview summarizes the article in one sentence. If the summary is not the `concession`, the article doesn't say it.
+
 ## Voice and rhythm
 
 From comparing with the maintainers' own articles (`Por qué no podemos hablar de política`, `No tienes toda la información`):
