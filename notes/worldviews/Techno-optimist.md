@@ -17,5 +17,5 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 ## Doxa
 
 - **Working hours**: technology will free time by itself; no rule on hours is needed.
-  - Soft: who keeps the time technology saves is not decided by the technology (a causal belief; its own criterion is self-direction).
-  - Hard: should there be a rule on who gets that time, or is negotiation enough?
+  - Soft: more productivity has not, by itself, turned into proportionally less work (the causal belief; UK income per person rose about fivefold 1931–2011 while annual hours fell about a quarter, [[The 15-Hour Week]]). Reached from the reader's own criterion: data and progress.
+  - Hard: was that people's choice (more income, saving for longer retirements), or does turning productivity into time need a rule?
