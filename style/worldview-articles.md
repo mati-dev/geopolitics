@@ -2,6 +2,8 @@
 
 Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`).
 
+Skills: `/doxa-split` (find the soft and hard part), `/worldview-article` (write both versions), `/worldview-check` (Rapoport's rules and the Ideological Turing Test).
+
 ## What it is
 
 A short opinion article, not a dialogue. A dialogue puts lines in the reader's mouth that a real holder would not say, and reads as a straw man.
