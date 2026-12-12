@@ -15,7 +15,7 @@ Not `/article`: that one turns a maintainer's long draft into an article. This o
    1. **Scene**: something the reader has lived and that angers them, told so they are right. Points of agreement, real ones. Use only scenes the user supplies or that are presented as typical (a recognizable type, such as "the colleague who...", or "you" in a common situation), never claimed as the reader's own experience ("everyone has..."); no invented specifics passed off as fact.
    2. **Criterion**: the question that asks for the reader's own criterion, and the answer in their vocabulary, taken from the worldview's premises.
    3. **Turn**: how the criterion rejects the doxa's measure; the concession; the closing open question on the hard part, with the best case for two answers (honesty test).
-   Plus: at most one fact, with its source note. No policy proposal.
+   Plus: the facts that support the one idea, each with its source note. No policy proposal.
 3. **Write both versions.** Dispatch two subagents in parallel, one per language. Give each the plan, the worldview note, `style/worldview-articles.md`, and `style/<lang>/guide.md` in full. Neither sees the other's version. Each writes to `notes/articles/`:
    - frontmatter: `lang`, `draft: true`, `worldview: "[[<worldview>]]"`, `doxa`, `concession` (in the article's language);
    - first line: `> English version: [[<English title>]]` or `> Versión en español: [[<Spanish title>]]`;

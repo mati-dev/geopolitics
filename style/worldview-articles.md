@@ -24,7 +24,7 @@ Every article breaks the soft part and ends with an open question that raises th
 - **The soft part can be granted without betraying the reader's values.** If granting it means giving up a value in the worldview note, it is the hard part.
 - **The question is honest.** No answer already decided and hidden in it. If the author knows the answer they want, it is not open.
 
-No policy proposal, no program. One fact at most, sourced as in any note.
+No policy proposal, no program. Facts and sources can be several, as long as they all support the one idea (the soft part); each is sourced as in any note. A fact that opens a second idea goes in another article.
 
 ## Three moves
 
