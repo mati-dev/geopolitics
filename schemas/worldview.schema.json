@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Worldview",
+  "description": "A prototype reader: the family of cultural theory it belongs to, the values it ranks highest, and the premises it already holds. Dialogue articles are written for one worldview.",
+  "type": "object",
+  "required": ["type", "family", "values"],
+  "properties": {
+    "type": { "const": "worldview" },
+    "family": {
+      "enum": ["hierarchist", "individualist", "egalitarian", "fatalist"],
+      "description": "Way of life in cultural theory (Douglas and Wildavsky). See [[Worldview]]."
+    },
+    "values": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["self-direction", "stimulation", "hedonism", "achievement", "power", "security", "conformity", "tradition", "benevolence", "universalism"]
+      },
+      "description": "Schwartz basic values this worldview ranks highest, most important first."
+    },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "related": { "$ref": "./_common.schema.json#/$defs/wikilinks" }
+  }
+}

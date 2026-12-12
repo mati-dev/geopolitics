@@ -17,6 +17,16 @@ Behavior is explained first through [structural determinism](notes/concepts/Stru
 
 One PR per article, with the draft and the article together, so reviewers see what the article was written from.
 
+## Dialogue articles
+
+A second article format, for a reader who does not share the repo's frame. Short and conversational: a fragment of fictional dialogue between a questioner and one [worldview](notes/concepts/Worldview.md) (cosmovisión), aimed at one [doxa](notes/concepts/Doxa.md) that reader holds on a topic.
+
+- **Built by [immanent critique](notes/concepts/Immanent%20critique.md)** (élenchos): a ladder of small concessions the reader accepts from their own premises, each closing an exit; the doxa returns as an objection in the reader's words; a key question turns the reader's own logic against it.
+- **Assumes the reader's premises.** Each worldview has a note in `notes/worldviews/` listing what that reader already holds; the article does not explain it.
+- **Frontmatter**: `worldview: "[[<worldview>]]"` and `doxa: <the belief, one line>`, plus `lang`.
+- Spanish and English versions, linked, like every article. Facts in the dialogue are sourced as in any note; the worldview is a model, not data.
+- `/article` does not cover this format yet. Style and rhetoric get their own pass later.
+
 ## Issues
 
 Each issue gets one label, by what it turns into. An issue without one hasn't been triaged yet.
@@ -32,7 +42,7 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 
 - **[Principles](PRINCIPLES.md)**: how we argue. **[Maintainers](CLAUDE.md#maintainers)**: who decides, and how disagreements are recorded.
 - **Notes** in `notes/`, linked with Obsidian `[[wiki links]]`, the edges of the graph. The file name is the title.
-- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept` and `source`.
+- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept`, `source` and `worldview`.
 - **Sources** follow the sourcing policy in `CLAUDE.md`. Each publisher's leaning and stake are recorded once in [`PUBLISHERS.md`](PUBLISHERS.md).
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
 - **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.

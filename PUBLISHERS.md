@@ -72,6 +72,12 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Marginal Revolution | blog | libertarian | |
 | Reason | blog | libertarian | |
 | Cambridge University Press (Elements in American Politics) | book | academic | |
+| Cambridge University Press | book | academic | |
+| University of California Press | book | academic | |
+| Routledge | book | academic | |
+| Routledge Encyclopedia of Philosophy | reference | academic | |
+| Online Readings in Psychology and Culture | book | academic | Edited open-access collection hosted by a university repository (Grand Valley State University); the overview is by the theory's own author |
+| Risk Analysis | peer-reviewed | academic | Journal of the Society for Risk Analysis |
 | Foundations of Science | peer-reviewed | academic | |
 | Journal of Personality and Social Psychology | peer-reviewed | academic | Field skew: social psychology faculty lean strongly left (Duarte et al. 2015, *Behavioral and Brain Sciences* 38, doi:10.1017/S0140525X14000430) |
 | Lawrence Erlbaum | book | academic | |
