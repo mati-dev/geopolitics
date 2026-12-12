@@ -18,4 +18,4 @@ Fíjate en lo que falta en esa lista: las horas. No es un descuido. El compañer
 
 Esto no obliga a trabajar menos. Un trabajo puede necesitar diez horas y otro seis. Lo que dice es que el número de horas no mide lo que tú valoras. Si la medida no distingue al que cumple del que calienta la silla, mide otra cosa.
 
-Lo que tú valoras es el resultado. ¿Por qué seguimos contando horas?
+Lo que tú valoras es el resultado. Pero algo hay que medir, y el resultado no siempre se ve en una semana ni es fácil de comprobar. Las horas, al menos, se cuentan. Si no son las horas, ¿qué medimos?

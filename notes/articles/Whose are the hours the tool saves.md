@@ -20,4 +20,4 @@ Now look at which part of the agent decided what happened to that half morning. 
 
 You don't need to know the right answer yet. It's enough to see that the question exists, and that it's already being answered, every week, without you.
 
-If the tool doesn't decide, who do you want deciding?
+If the tool doesn't decide, someone does. Should there be a rule on who gets that time, or is it enough for each person to negotiate it?

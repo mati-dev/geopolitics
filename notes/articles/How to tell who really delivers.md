@@ -18,4 +18,4 @@ Look at what's missing from that list: hours. That's not an oversight. The man a
 
 None of this means working less. One job may need ten hours and another six. It means the number of hours doesn't measure what you value. If a measure can't tell the person who delivers from the one who just keeps the chair warm, it's measuring something else.
 
-What you value is the result. So why are we still counting hours?
+What you value is the result. But something has to be measured, and results don't always show in a week, or check easily. Hours, at least, can be counted. If not hours, what do we measure?

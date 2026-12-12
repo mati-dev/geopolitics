@@ -20,4 +20,4 @@ Ahora mira qué parte del agente decidió qué se hacía con la media mañana. N
 
 No hace falta saber todavía cuál es la respuesta buena. Basta con ver que la pregunta existe y que ya se está contestando, cada semana, sin ti.
 
-Si no lo decide la herramienta, ¿quién quieres que lo decida?
+Si no lo decide la herramienta, lo decide alguien. ¿Debería haber una regla sobre a quién va ese tiempo, o basta con que cada uno lo negocie?
