@@ -83,6 +83,7 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Lawrence Erlbaum | book | academic | |
 | Nature Human Behaviour | peer-reviewed | academic | |
 | Penguin Press | book | none (trade publisher) | |
+| W. W. Norton | book | none (trade publisher) | |
 | Personality and Social Psychology Bulletin | peer-reviewed | academic | Field skew: social psychology faculty lean strongly left (Duarte et al. 2015, *Behavioral and Brain Sciences* 38, doi:10.1017/S0140525X14000430) |
 | Princeton University Press | book | academic | |
 | Public Opinion Quarterly | peer-reviewed | academic | |

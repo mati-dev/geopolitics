@@ -24,7 +24,8 @@ A second article format, for a reader who does not share the repo's frame. Short
 - **Assumes the reader's premises.** Each worldview has a note in `notes/worldviews/` listing what that reader already holds; the article does not explain it.
 - **Values fixed, doxa by topic.** A worldview declares its family and its refined Schwartz values once; only its doxa changes by topic. Relations between worldviews (affinity, tension) are derived from values: `npm run worldviews`.
 - **Balance.** An article that breaks one worldview's doxa on a topic gets a counterpart that breaks, with the same force, the doxa of a worldview in tension with it.
-- **Frontmatter**: `worldview: "[[<worldview>]]"` and `doxa: <the belief, one line>`, plus `lang`.
+- **Format**: a short opinion article, not a dialogue, aimed at the soft part of the doxa, in three moves (scene, the reader's criterion, the turn) and checked with the Ideological Turing Test. Rules: [`style/worldview-articles.md`](style/worldview-articles.md).
+- **Frontmatter**: `worldview: "[[<worldview>]]"`, `doxa: <the belief, one line>` and `concession: <what the reader should grant>`, plus `lang`.
 - Spanish and English versions, linked, like every article. Facts are sourced as in any note; the worldview is a model, not data.
 
 ## Issues
