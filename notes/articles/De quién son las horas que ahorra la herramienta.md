@@ -12,11 +12,11 @@ concession: Más productividad no se ha convertido en proporcionalmente menos ho
 
 Montas un agente que hace en minutos lo que antes te llevaba media mañana. Lo pruebas, lo afinas y lo dejas funcionando, sin pedir permiso a nadie. Cada herramienta amplía lo que una persona puede hacer sola, y la IA más que ninguna. Si cada uno puede hacer más, cada uno elige qué hacer con lo que gana: más proyectos, más ingresos o más tiempo libre. Para eso no hace falta ninguna norma sobre las horas.
 
-En 1930 Keynes calculó que hacia 2030 seríamos entre cuatro y ocho veces más ricos y que nos bastaría con la semana de 15 horas. En el Reino Unido, el PIB real por persona de 2011 era algo más de cinco veces el de 1931 (Crafts, *Economica*, 2022), dentro de su cálculo.
+Si es así, tiene que verse en los datos: un siglo de productividad creciente tendría que haber dejado semanas mucho más cortas. ¿Las ha dejado?
 
-Las horas anuales de trabajo de los hombres británicos bajaron de 2.500 a 1.840: algo más de una cuarta parte, frente a los dos tercios que suponía la semana de 15 horas.
+Keynes lo calculó en 1930: hacia 2030 seríamos entre cuatro y ocho veces más ricos y nos bastaría con la semana de 15 horas, dos tercios menos de trabajo. En el Reino Unido, entre 1931 y 2011 el PIB real por persona se multiplicó por algo más de cinco, pero las horas anuales de trabajo de los hombres solo bajaron algo más de una cuarta parte (Crafts, *Economica*, 2022).
 
-Crafts repasa una explicación sin probarla, los bienes nuevos que la gente quiere pagar, y propone la suya: una jubilación más larga hay que ahorrarla trabajando antes. Más productividad no se ha convertido en proporcionalmente menos horas de trabajo al año. El tiempo sí llegó en parte, pero al final: el ocio a lo largo de la vida subió, y buena parte llega tras la jubilación. La tecnología crea el margen; en qué se convierte, renta o tiempo, no lo decide ella.
+Más productividad no se ha convertido en proporcionalmente menos horas de trabajo al año. El tiempo llegó en parte, pero al final de la vida, con jubilaciones más largas. Crafts recoge explicaciones de otros (bienes nuevos, publicidad, gastar para no quedarse atrás) y añade la suya, sin probar ninguna: una jubilación más larga se paga ahorrando antes, y eso frena reducir horas mientras se trabaja. La tecnología crea el margen; si la media mañana que ahorra tu agente acaba siendo tiempo tuyo o más trabajo, no lo decide el agente.
 
 No sé si eso fue lo que la gente prefería o si tomar el tiempo cada semana no estaba a su alcance. ¿Convertir productividad en tiempo sale solo, o necesita una regla?
 
