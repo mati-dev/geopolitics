@@ -8,16 +8,14 @@ concession: Who keeps the time technology saves is not decided by the technology
 
 > Versión en español: [[De quién son las horas que ahorra la herramienta]]
 
-You build an agent that does in minutes what used to take you half a morning. You test it, tune it, and leave it running. It's the best part of the job.
+You build an agent that does in minutes what used to take you half a morning. You test it, tune it, and leave it running. You built it yourself, without asking anyone's permission.
 
-The next week you have more tickets. Nobody asked you. Your manager saw you were faster and filled the slack. At another company, the same gain would have been the case for cutting headcount.
+What gives people room has never been rules but tools: each one lets you do more on your own, and AI more than any. We want technology to move faster so we can do more: choose what to work on, learn, build the next thing.
 
-The tool works, and no rule was needed to build it. You made the gain. Someone else decided what to do with it.
+The next week you have more tickets. Your manager saw you were faster and filled the slack. You didn't decide that.
 
-Why do we want technology to move faster? So each person can do more with what's theirs and have more room: choose what to work on, learn, build the next thing.
+When is the time you gain yours? When you choose where it goes, you'd say. And what did the agent do to let you choose? It saved the time, nothing more. The tool saves the time; it doesn't assign it. At that company your manager assigned it, and the agent had no part in that.
 
-Which part of the agent decided what happened to that half morning? None. The tool saves the time; it doesn't assign it. Someone does, and no new model version changes who. That isn't a technical problem, so technology won't solve it by itself, however good it gets.
+Who keeps the time technology saves isn't decided by the technology. Someone decides it.
 
-Who keeps the time technology saves isn't decided by the technology. And the question isn't waiting for an answer. It's being answered every week, without you.
-
-If the tool doesn't decide, someone does. Should there be a rule on who gets that time, or is it enough for each person to negotiate it?
+A rule would protect whoever can't negotiate. It would also freeze today's way of working, and whoever can build an agent like that has something to bargain with. Should there be a rule on who gets that time, or is it enough for each person to negotiate it?
