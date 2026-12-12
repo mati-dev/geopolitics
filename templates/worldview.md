@@ -15,6 +15,6 @@ What this reader already holds. Articles for this worldview assume these and do 
 
 ## Doxa
 
-Beliefs this reader takes as self-evident, by topic. Each dialogue article targets one.
+Beliefs this reader takes as self-evident, by topic. Each worldview article targets one.
 
 - **<topic>**: 

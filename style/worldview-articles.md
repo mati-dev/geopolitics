@@ -1,0 +1,36 @@
+# Worldview articles
+
+Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`).
+
+## What it is
+
+A short opinion article, not a dialogue. A dialogue puts lines in the reader's mouth that a real holder would not say, and reads as a straw man.
+
+It assumes the reader's context: the premises in the worldview note are not explained. It leads the reader to ask themselves questions until they grant one point.
+
+## Goal: the soft part of the doxa
+
+A [doxa](../notes/concepts/Doxa.md) has a hard part (a thesis the reader will defend) and a soft part (an assumption under it the reader can drop without giving up their worldview). The article aims at the soft part only.
+
+- Productivist. Doxa: "working fewer hours is for the lazy; hours show commitment". Hard part: work 6 hours instead of 8 (not argued). Soft part: the number of hours is not an adequate measure of work.
+
+The concession goes in the frontmatter, one line: `concession: <what the reader should grant>`.
+
+No policy proposal, no program. One fact at most, sourced as in any note.
+
+## Three moves
+
+1. **The scene.** Something the reader has lived and that angers them, told so they are right to be angry. Rapoport's rules ([source](../notes/sources/Intuition%20Pumps%20and%20Other%20Tools%20for%20Thinking.md)): state their position so well they would say "Thanks, I wish I'd thought of putting it that way", and list the points of agreement before any criticism.
+   - Productivist: the colleague who keeps the chair warm until seven and gets nothing done.
+2. **Their criterion.** Ask how they would tell the case apart, in their own vocabulary (taken from the worldview's premises), and let them answer it.
+   - "How would you tell the one who really delivers?"
+3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly and stop. End on the concession or a question, not on a thesis of the author's.
+   - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two.
+
+## Validation
+
+[Ideological Turing Test](../notes/sources/The%20Ideological%20Turing%20Test.md): a real reader of that worldview cannot tell whether moves 1 and 2 were written by one of their own. Check them against the worldview's premises; if one says something its holders would not, rewrite it.
+
+## Balance
+
+Each article has a counterpart for a worldview in tension with it (`npm run worldviews`), on the same topic, aimed at its soft part with the same force.

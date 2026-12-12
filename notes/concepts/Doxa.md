@@ -7,4 +7,4 @@ related: ["[[Worldview]]", "[[Immanent critique]]"]
 
 From [[Outline of a Theory of Practice]]. A doxa is not defended because it is not seen as a position.
 
-In this repo, a dialogue article targets one doxa of one [[Worldview]]: it brings the belief into the argued range, using the reader's own premises ([[Immanent critique]]). Each worldview note lists its doxa by topic.
+In this repo, a worldview article targets one doxa of one [[Worldview]]: it brings the belief into the argued range, using the reader's own premises ([[Immanent critique]]). Each worldview note lists its doxa by topic.
