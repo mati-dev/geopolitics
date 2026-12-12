@@ -26,6 +26,7 @@ A second article format, for a reader who does not share the repo's frame. Short
 - **Balance.** An article that breaks one worldview's doxa on a topic gets a counterpart that breaks, with the same force, the doxa of a worldview in tension with it.
 - **Frontmatter**: `worldview: "[[<worldview>]]"`, `topic: <topic, as in the worldview's Doxa entry>` and `doxa: <the belief, one line>`, plus `lang`.
 - **What exists and what is missing**: `npm run worldviews:matrix` prints worldviews by topic (`-` no doxa, `doxa`, `split`, or the languages written) and each worldview's counterpart.
+- Spanish and English versions, linked, like every article. Facts are sourced as in any note; the worldview is a model, not data.
 
 ### Choosing what to write (proposal, not agreed)
 
@@ -38,7 +39,6 @@ The weight of each topic is the maintainers' call. The rest is a proposal for or
   2. the soft part needs no new evidence, or the evidence is already in `notes/sources/`;
   3. the worldviews are already modelled (no new worldview note to write first).
 - **Cost**: each article is two versions (es, en) and a `/worldview-check` loop.
-- Spanish and English versions, linked, like every article. Facts are sourced as in any note; the worldview is a model, not data.
 
 ## Issues
 
