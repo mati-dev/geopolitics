@@ -1,6 +1,6 @@
 ---
 name: worldview-article
-description: Write a worldview article in Spanish and English: scene that gives the reader reason, their criterion, the turn, the soft part conceded, an honest open question on the hard part. Use for articles aimed at one worldview's doxa.
+description: Write a worldview article in Spanish and English: scene that gives the reader reason, their criterion, the turn, the soft part conceded, an honest open question on the hard part; style last. Use for articles aimed at one worldview's doxa.
 disable-model-invocation: true
 ---
 
@@ -22,8 +22,11 @@ Not `/article`: that one turns a maintainer's long draft into an article. This o
    - short: the three moves and the question; no headings.
 4. **Fidelity and parity.** One subagent per version, with only the plan and that version: list every sentence that adds a claim, a fact or a premise not in the plan or the worldview note. Then one subagent with both versions: same moves, same concession, same question, same order. Fix what they report.
 5. **Check.** Run `/worldview-check` on both versions. Fix on the user's yes.
-6. **Balance.** Name the counterpart (`npm run worldviews`, the worldview in most tension on this topic) and propose writing its article with the same force. Without it, the PR says the counterpart is pending.
-7. **Hand-off.** Run `npm run validate`. Show both versions and what steps 4 and 5 changed. Commit on the user's approval; `draft: true` stays until the maintainers who sign it approve.
+6. **Style**, last, once the content has passed step 5. For each version, dispatch a subagent with the version, `style/<lang>/guide.md`, `devices.md`, `tics.md`, `lexicon.md` and `conventions.md`. Its task: check the version against **every** rule in those files and the guide's checklist (section 11), and rewrite only the form (rhythm, word choice, sentence length, transitions, the title). It may not change a move, the concession, the question, a premise or the reader's words taken from the worldview note. Then:
+   - **Form only**: one subagent with the pre-style and post-style versions lists any change in content (a claim, a nuance, the strength of a statement). Revert those.
+   - **Re-check**: run `/worldview-check` again on the styled text (ITT and persuasion included). Style can break both: a polished sentence may stop sounding like the reader. A verdict on the pre-style text does not count.
+7. **Balance.** Name the counterpart (`npm run worldviews`, the worldview in most tension on this topic) and propose writing its article with the same force. Without it, the PR says the counterpart is pending.
+8. **Hand-off.** Run `npm run validate`. Show both versions and what steps 4 to 6 changed. Commit on the user's approval; `draft: true` stays until the maintainers who sign it approve.
 
 ## Writing well
 

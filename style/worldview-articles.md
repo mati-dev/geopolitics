@@ -1,6 +1,6 @@
 # Worldview articles
 
-Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`).
+Format rules for articles written for one [worldview](../notes/concepts/Worldview.md). Common to both languages; each version also follows its language guide (`es/guide.md`, `en/guide.md`). Order: content first (three moves, checked with `/worldview-check`), style last, then check again on the styled text.
 
 Skills: `/doxa-split` (find the soft and hard part), `/worldview-article` (write both versions), `/worldview-check` (Rapoport's rules and the Ideological Turing Test).
 
@@ -37,13 +37,15 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 
 ## Pitfalls
 
-Found by the Ideological Turing Test on the first articles:
+Found by the Ideological Turing Test and the persuasion test on the first articles:
 
 - **Don't tell the reader what they feel or that they're right** ("you're right to be angry"). Show the scene; the reader judges it. Validation from outside reads as talking down.
 - **Don't answer the criterion question for them.** Take the answer they would actually give first, often mixed ("the one who's here and delivers"), then show what they check to know it.
 - **Their scene, their words.** Use the reader's setting and vocabulary (the bonus and the promotion, not the HR review; "who really works", not "who delivers"), taken from the worldview's premises.
 - **No scare quotes or sneers at the reader's values** ("cuts 'for efficiency'" to someone who values efficiency).
 - **No "yes, but" concessions** stacked just before the pivot: points of agreement stand on their own.
+- **Face the case the doxa is about**, not one the reader already rejects. Beating the colleague who stays late and delivers nothing wins nothing: the productivist despised him already. The doxa is about the one who works fewer hours.
+- **The concession has to cost something.** If the reader can grant it and keep the doxa intact ("someone decides, yes: the market"), it is a near-tautology. Found by the persuasion test, not the ITT.
 - **Leave out exits that answer the hard part** (e.g. "you can switch jobs, but the next one is the same" leans the closing question).
 
 ## Validation
