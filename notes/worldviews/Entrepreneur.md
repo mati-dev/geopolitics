@@ -1,9 +1,8 @@
 ---
 type: worldview
 family: individualist
-values: [achievement, power, self-direction]
+values: [achievement, power-resources, self-direction-action]
 aliases: [Emprendedor]
-related: ["[[Techno-optimist]]", "[[Productivist]]"]
 ---
 
 Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.md` 5).

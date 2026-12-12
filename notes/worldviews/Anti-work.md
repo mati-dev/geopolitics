@@ -1,9 +1,8 @@
 ---
 type: worldview
 family: egalitarian
-values: [universalism, self-direction, hedonism]
+values: [universalism-concern, self-direction-action, hedonism]
 aliases: [Antitrabajo]
-related: ["[[Precarious worker]]"]
 ---
 
 Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.md` 5).
