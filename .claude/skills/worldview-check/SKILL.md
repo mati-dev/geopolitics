@@ -33,6 +33,8 @@ The user brings a worldview article (`notes/articles/`, frontmatter `worldview`,
    "Partly" is the usual first result. Look for two failures: the article beats a case the reader never defended (a straw man of the doxa), or the concession costs the reader nothing (a near-tautology the doxa survives). Fix the argument, not the wording. A fix that closes the reader's exit by answering the hard part breaks the honesty test in step 4: raise that with the user instead.
 7. **Report.** For each version: every sentence that fails, which check it fails, and a proposed rewrite. A sentence the ITT subagent flags is a failure unless the user, knowing the worldview, overrules it. Fix only on the user's yes; the article's content belongs to the maintainers who sign it.
 
+**Closing**: on the final text, run `/disputed-lines` instead of repeating single runs until one passes. It fixes what every run agrees on and puts the lines the runs disagree on to the user, whose picks are the verdict.
+
 **Done when** a fresh ITT run flags nothing in moves 1 and 2 of either version, steps 3 and 4 pass, and the persuasion test concedes (or the user accepts "partly" with the reason recorded), **on the final text**. After any fix, re-run steps 2 to 6 on the new version: a verdict on an earlier draft does not count. Record each round's verdict in the PR, the last one on the committed text.
 
 ## Checking well
