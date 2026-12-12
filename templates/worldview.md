@@ -18,3 +18,5 @@ What this reader already holds. Articles for this worldview assume these and do 
 Beliefs this reader takes as self-evident, by topic. Each worldview article targets one.
 
 - **<topic>**: 
+  - Soft: <grantable without ranking a value lower> (`/doxa-split`)
+  - Hard: <the open question>

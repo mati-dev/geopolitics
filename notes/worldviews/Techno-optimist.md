@@ -17,3 +17,5 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 ## Doxa
 
 - **Working hours**: technology will free time by itself; no rule on hours is needed.
+  - Soft: who keeps the time technology saves is not decided by the technology (a causal belief; its own criterion is self-direction).
+  - Hard: should there be a rule on who gets that time, or is negotiation enough?
