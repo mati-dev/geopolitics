@@ -43,6 +43,7 @@ Not putting words in the reader's mouth does not mean the author says nothing. A
 - **Order:** case → mechanism (why it happens, one or two sentences) → the concept, named ("presentismo", "the default effect") → the claim. The author may assert; what stays forbidden is stating what the reader thinks or feels.
 - **Two questions at most**: the one that asks for the reader's criterion and the closing one.
 - **Frame early.** The reader knows what the article is about within the first paragraphs, as in `No tienes toda la información`.
+- **State it without announcing the turn.** Say the claim, but don't signal from outside that the reader's view is about to be tested. No framing the reader's belief as "an idea" or "a theory" ("De ahí sale una idea…"), no set-up agreement that waits for its "but" ("acertó en lo más difícil…"), no half concessions that ration a value the reader holds in full ("cuando hace falta"), no grievance bolted on to please them (a public-sector line in a private-office scene). Their view is stated as theirs, in their terms, at full strength; the claim comes after, from their own criterion.
 - **Comprehension test** (`/worldview-check`): a reader outside the worldview summarizes the article in one sentence. If the summary is not the `concession`, the article doesn't say it.
 
 ## Voice and rhythm
