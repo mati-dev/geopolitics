@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "Political opinions as a graph of linked Markdown notes, through the lens of structural determinism",
   "scripts": {
-    "validate": "npm run validate:schemas && npm run validate:links && npm run validate:publishers",
+    "validate": "npm run validate:schemas && npm run validate:links && npm run validate:articles && npm run validate:publishers",
     "validate:schemas": "remark notes --frail --quiet --no-stdout",
     "validate:links": "node scripts/check-links.mjs notes",
+    "validate:articles": "node scripts/check-articles.mjs",
     "validate:publishers": "node scripts/check-publishers.mjs"
   },
   "repository": {
