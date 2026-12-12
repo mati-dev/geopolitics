@@ -23,7 +23,7 @@ The user brings a worldview article (`notes/articles/`, frontmatter `worldview`,
    - the turn comes from the reader's criterion in move 2, not from a premise the reader doesn't hold;
    - the concession matches `concession` and passes the value test of `/doxa-split` (no value in the note ranked lower);
    - the ending is an open question about the hard part; honesty test: state the best case for two answers. If only one can be made, the answer is hidden.
-   - no policy proposal; at most one fact, sourced.
+   - no policy proposal; every fact is sourced and supports the one idea (no fact opening a second one).
    - **no words in the reader's mouth**: list every sentence that answers for the reader ("you'd say", "dirás"), writes their reaction ("ah, right", "fair enough", "vale") or states their conclusion for them. Each one fails; rewrite it as a question or a case.
 5. **Comprehension test.** Dispatch a subagent with only the article (no worldview note, no frontmatter `concession`): "Summarize what this article claims in one sentence. Then list what it leaves open." Compare with `concession` and the hard part. If the summary misses the concession, the article doesn't say it (`style/worldview-articles.md`, "Say it"): fix before persuading.
 6. **Persuasion test.** Different from step 2: not whether it sounds like one of their own, but whether it convinces. Dispatch a subagent with the worldview note and the **whole** article (both versions), not this conversation. Its task:
