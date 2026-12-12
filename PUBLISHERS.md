@@ -79,6 +79,7 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Online Readings in Psychology and Culture | book | academic | Edited open-access collection hosted by a university repository (Grand Valley State University); the overview is by the theory's own author |
 | Risk Analysis | peer-reviewed | academic | Journal of the Society for Risk Analysis |
 | Foundations of Science | peer-reviewed | academic | |
+| Economica | peer-reviewed | academic | Journal of the London School of Economics |
 | Journal of Personality and Social Psychology | peer-reviewed | academic | Field skew: social psychology faculty lean strongly left (Duarte et al. 2015, *Behavioral and Brain Sciences* 38, doi:10.1017/S0140525X14000430) |
 | Lawrence Erlbaum | book | academic | |
 | Nature Human Behaviour | peer-reviewed | academic | |
