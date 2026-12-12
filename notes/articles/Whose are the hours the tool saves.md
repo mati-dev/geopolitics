@@ -9,21 +9,15 @@ concession: More productivity has not turned into proportionally fewer working h
 
 > Versión en español: [[De quién son las horas que ahorra la herramienta]]
 
-You build an agent that does in minutes what used to take you half a morning. You test it, tune it, and leave it running. You built it yourself, without asking anyone's permission.
+You build an agent that does in minutes what used to take you half a morning. You test it, tune it, and leave it running, without asking anyone's permission. That's what tools do: each one widens what one person can do alone, and AI does so more than any other.
 
-What gives people room is tools, not rules. Each one lets a person do more on their own, and AI does that more than any tool before it. The faster technology moves, the more each person can do: choose what to work on, learn, build the next thing.
+What happens to that half morning next depends on where you work. On your own, you decide: starting another project, learning something new, or building the next thing. With a manager, the decision is no longer only yours: the next week may bring more tickets.
 
-The next week you have more tickets. Your manager saw you were faster and filled the slack. If you worked for yourself, you'd fill the slack, or not.
+That's one case, and the underlying question is whether productivity turns into shorter hours across the economy and over the long run. There is data to check it. Keynes made the bet in 1930: by 2030 people would be four to eight times richer and work 15 hours a week. By 2011, real GDP per person in the UK was a little over five times its 1931 level (Crafts, *Economica*, 2022). The annual hours British men worked fell from 2,500 to 1,840: slightly more than a quarter. The 15-hour week meant a fall of two-thirds.
 
-And over the long run, across the economy, does productivity turn into shorter hours? There is data to check.
+More productivity hasn't turned into proportionally fewer working hours a year. Leisure over a lifetime did rise, and much of it comes after retirement: maybe people chose to take it at the end rather than every week.
 
-In 1930, John Maynard Keynes wrote that by 2030 people would be four to eight times richer and work 15 hours a week. By 2011, real GDP per person in the UK was a little over five times its 1931 level (Crafts, *Economica*, 2022). Over those 80 years, the annual hours British men worked fell from 2,500 to 1,840: a little over a quarter. The 15-hour week meant a fall of two-thirds.
-
-More productivity hasn't turned into proportionally fewer working hours a year.
-
-Leisure over a lifetime did rise, and much of it falls after retirement: time people may have chosen to take at the end rather than every week.
-
-Was that a choice, or does turning productivity into time take a rule?
+I don't know whether it was a choice, or whether something was missing for taking it every week to be a real option. Does turning productivity into time happen by itself, or does it take a rule?
 
 ## Sources
 
