@@ -24,7 +24,20 @@ A second article format, for a reader who does not share the repo's frame. Short
 - **Assumes the reader's premises.** Each worldview has a note in `notes/worldviews/` listing what that reader already holds; the article does not explain it.
 - **Values fixed, doxa by topic.** A worldview declares its family and its refined Schwartz values once; only its doxa changes by topic. Relations between worldviews (affinity, tension) are derived from values: `npm run worldviews`.
 - **Balance.** An article that breaks one worldview's doxa on a topic gets a counterpart that breaks, with the same force, the doxa of a worldview in tension with it.
-- **Frontmatter**: `worldview: "[[<worldview>]]"` and `doxa: <the belief, one line>`, plus `lang`.
+- **Frontmatter**: `worldview: "[[<worldview>]]"`, `topic: <topic, as in the worldview's Doxa entry>` and `doxa: <the belief, one line>`, plus `lang`.
+- **What exists and what is missing**: `npm run worldviews:matrix` prints worldviews by topic (`-` no doxa, `doxa`, `split`, or the languages written) and each worldview's counterpart.
+
+### Choosing what to write (proposal, not agreed)
+
+The weight of each topic is the maintainers' call. The rest is a proposal for ordering the work.
+
+- **Unit of work: a balanced set per topic**, not one article. Balance does not have to double the count: one article can be the counterpart of several (the Productivist is the most-tension partner of three worldviews). Per topic, the smallest set is the one where every article has at least one counterpart in the set.
+- **Order inside a topic**: start with the pair in most tension (`npm run worldviews`), then add the worldview whose counterpart is already written.
+- **Order across topics**, after the maintainers' weight:
+  1. a soft part exists for both sides of the pair (`/doxa-split` finds one; if a doxa has none, no article);
+  2. the soft part needs no new evidence, or the evidence is already in `notes/sources/`;
+  3. the worldviews are already modelled (no new worldview note to write first).
+- **Cost**: each article is two versions (es, en) and a `/worldview-check` loop.
 - Spanish and English versions, linked, like every article. Facts are sourced as in any note; the worldview is a model, not data.
 
 ## Issues
