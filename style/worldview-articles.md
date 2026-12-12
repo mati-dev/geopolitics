@@ -33,6 +33,17 @@ No policy proposal, no program. One fact at most, sourced as in any note.
 3. **The turn.** It comes by itself: the reader's own criterion rejects the doxa's measure. State it briefly. End on the open question about the hard part, not on a thesis of the author's.
    - Their criterion is results; the warm-chair colleague has the hours. Hours don't separate the two. Then: something has to be measured; if not hours, what?
 
+## Pitfalls
+
+Found by the Ideological Turing Test on the first articles:
+
+- **Don't tell the reader what they feel or that they're right** ("you're right to be angry"). Show the scene; the reader judges it. Validation from outside reads as talking down.
+- **Don't answer the criterion question for them.** Take the answer they would actually give first, often mixed ("the one who's here and delivers"), then show what they check to know it.
+- **Their scene, their words.** Use the reader's setting and vocabulary (the bonus and the promotion, not the HR review; "who really works", not "who delivers"), taken from the worldview's premises.
+- **No scare quotes or sneers at the reader's values** ("cuts 'for efficiency'" to someone who values efficiency).
+- **No "yes, but" concessions** stacked just before the pivot: points of agreement stand on their own.
+- **Leave out exits that answer the hard part** (e.g. "you can switch jobs, but the next one is the same" leans the closing question).
+
 ## Validation
 
 [Ideological Turing Test](../notes/sources/The%20Ideological%20Turing%20Test.md): a real reader of that worldview cannot tell whether moves 1 and 2 were written by one of their own. Check them against the worldview's premises; if one says something its holders would not, rewrite it.
