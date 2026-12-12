@@ -12,13 +12,13 @@ concession: Las horas miden presencia, no el trabajo hecho.
 
 Es el primero en llegar y el último en irse. No se pierde una reunión ni un café con el jefe. Llega la fecha de entrega y su parte no está, o está a medias, y la termina otro: casi siempre el que ya cargaba con más. Luego toca repartir el plus o subir a alguien, y sube él, porque "siempre está aquí". El que saca su trabajo sin hacer ruido pasa desapercibido.
 
-Su trabajo lo saca otro, y el plus se lo lleva él. Es lo de siempre con muchos funcionarios: cobrar por estar, no por hacer.
+Es lo de siempre con muchos funcionarios: cobrar por estar, no por hacer.
 
 ¿Cómo se sabe quién trabaja de verdad?
 
 Un caso inventado. Dos personas en el mismo puesto. Las dos cumplen los plazos, no hay que rehacer lo que entregan y responden cuando aprieta. Una trabaja ocho horas al día y cierra 30 casos a la semana. La otra trabaja 10 y cierra 25. Si quien produce más debe ganar más, ¿a cuál de las dos le toca el plus?
 
-¿Y qué miden las dos horas de más, si los casos cerrados son menos? El compañero del principio es el mismo caso llevado al extremo: más horas que nadie y menos trabajo que nadie.
+El compañero del principio es el mismo caso llevado al extremo: más horas que nadie y menos trabajo que nadie.
 
 Las horas miden presencia, no el trabajo hecho. Pueden mostrar compromiso; cuánto se ha hecho, no.
 
