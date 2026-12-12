@@ -1,9 +1,8 @@
 ---
 type: worldview
 family: hierarchist
-values: [conformity, security, achievement, tradition]
+values: [conformity-rules, achievement, security-societal, tradition]
 aliases: [Productivista]
-related: ["[[Entrepreneur]]"]
 ---
 
 Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.md` 5).

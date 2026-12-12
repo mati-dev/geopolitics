@@ -1,9 +1,8 @@
 ---
 type: worldview
 family: fatalist
-values: [security, hedonism]
+values: [security-personal, hedonism, conformity-rules]
 aliases: [Precario]
-related: ["[[Anti-work]]"]
 ---
 
 Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.md` 5).

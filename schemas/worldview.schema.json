@@ -1,13 +1,24 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Worldview",
-  "description": "A prototype reader: the family of cultural theory it belongs to, the values it ranks highest, and the premises it already holds. Dialogue articles are written for one worldview.",
+  "description": "A prototype reader: its family in cultural theory and the values it ranks highest. Values are stable across topics; relations between worldviews are derived from them, not declared. Only the doxa changes by topic (body). See [[Worldview]].",
   "type": "object",
-  "required": ["type", "family", "values"],
+  "required": [
+    "type",
+    "family",
+    "values"
+  ],
   "properties": {
-    "type": { "const": "worldview" },
+    "type": {
+      "const": "worldview"
+    },
     "family": {
-      "enum": ["hierarchist", "individualist", "egalitarian", "fatalist"],
+      "enum": [
+        "hierarchist",
+        "individualist",
+        "egalitarian",
+        "fatalist"
+      ],
       "description": "Way of life in cultural theory (Douglas and Wildavsky). See [[Worldview]]."
     },
     "values": {
@@ -15,11 +26,36 @@
       "minItems": 1,
       "uniqueItems": true,
       "items": {
-        "enum": ["self-direction", "stimulation", "hedonism", "achievement", "power", "security", "conformity", "tradition", "benevolence", "universalism"]
+        "enum": [
+          "self-direction-thought",
+          "self-direction-action",
+          "stimulation",
+          "hedonism",
+          "achievement",
+          "power-dominance",
+          "power-resources",
+          "face",
+          "security-personal",
+          "security-societal",
+          "tradition",
+          "conformity-rules",
+          "conformity-interpersonal",
+          "humility",
+          "benevolence-caring",
+          "benevolence-dependability",
+          "universalism-concern",
+          "universalism-nature",
+          "universalism-tolerance"
+        ]
       },
-      "description": "Schwartz basic values this worldview ranks highest, most important first."
+      "description": "Refined Schwartz values (19, in circle order) this worldview ranks highest, most important first."
     },
-    "aliases": { "type": "array", "items": { "type": "string" } },
-    "related": { "$ref": "./_common.schema.json#/$defs/wikilinks" }
-  }
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
 }

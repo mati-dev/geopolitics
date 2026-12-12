@@ -3,7 +3,6 @@ type: worldview
 family:
 values: []
 aliases: []
-related: []
 ---
 
 Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.md` 5).
