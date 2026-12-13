@@ -10,6 +10,8 @@ A short opinion article for one prototype reader, not a dialogue. A dialogue put
 
 It assumes the reader's context: the premises in the worldview note are not explained.
 
+**The author is the opposing worldview**, the other side of the pair, speaking to the reader directly (`tú`). It challenges: first it grants the reader what they are right about, in earnest, then puts in front of them the fact that does not fit. No neutral narrator describing both camps ("quien cree que sí… quien cree que no").
+
 ## The question
 
 An article starts from a question in dispute, not from a worldview. A question qualifies only if all three hold:
@@ -49,7 +51,7 @@ The worldview note is the audience (Perelman's particular audience): its premise
 
 Frontmatter `move`. One per article. Each has critical questions (Walton); `/worldview-check` answers them.
 
-Every move opens with a scene the reader recognises and that gives them reason. Rapoport's rules ([source](../notes/sources/Intuition%20Pumps%20and%20Other%20Tools%20for%20Thinking.md)): state their position so well they would say "Thanks, I wish I'd thought of putting it that way", and list real points of agreement before any criticism.
+Every move opens with a scene the reader recognises and that gives them reason: the first blow is granting it. Rapoport's rules ([source](../notes/sources/Intuition%20Pumps%20and%20Other%20Tools%20for%20Thinking.md)): state their position so well they would say "Thanks, I wish I'd thought of putting it that way", and list real points of agreement before any criticism.
 
 ### Dissociation
 
@@ -83,26 +85,27 @@ Two beliefs the reader holds, shown to collide in one case ([immanent critique](
 - **The soft part is stated plainly, as the author's claim.** Only the hard part stays open.
 - **Order:** case → mechanism (one or two sentences) → the concept, named → the claim.
 - **Two questions at most**: the one that asks for the reader's criterion, in the reader's own frame (not the critic's), and the closing one.
-- **Frame early**: the reader knows what the article is about within the first paragraphs.
+- **Frame early**: the reader knows what the article is about within the first paragraph.
 - **Estimates belong to their authors**: "the study estimates", not a bare fact.
-- **Don't announce the turn.** No framing the reader's belief as "an idea" or "a theory", no set-up agreement waiting for its "but", no half concessions that ration a value the reader holds in full.
+- **Don't announce the turn.** No framing the reader's belief as "an idea" or "a theory", no agreement that is only a set-up (what the author grants must stand on its own), no half concessions that ration a value the reader holds in full.
 
 ## Voice
 
 From the maintainers' own articles (`Por qué no podemos hablar de política`, `No tienes toda la información`):
 
 - **The scene is identifiable, not necessarily real.** First person when the author lived it; a type or "you" otherwise. Never claim the reader's experience ("everyone has…").
-- **Honest, not neutral.** The author may say what they believe, with its hedge. Forbidden: saying what the reader thinks or feels, or that they are right.
+- **Partisan, not neutral.** The author speaks as the opposing worldview and says what it believes ("lo que no me creo es…"). It may cite the reader's public position as theirs ("la IA nos dará tiempo, dicen"); forbidden: stating what the reader privately thinks or feels ("tú piensas que…"), or telling them they are right to feel it.
+- **Direct.** Short paragraphs, the fact as a challenge ("¿Dónde está el resto?"), no throat-clearing, no explaining the method to the reader.
 - **No words in the reader's mouth.** No "you'd say", no written reactions ("ah, right", "fair enough"), no answering for them. If their likely answer matters, build the next case around it.
 - **Their setting and vocabulary**, from the worldview's premises. No scare quotes or sneers at their values.
 - **Face the case the doxa is about**, not one the reader already rejects.
-- **Explain, don't hammer.** Medium-length sentences; one short punch sentence per article at most.
+- **Challenge, don't sneer.** The fact does the challenging. No insults, no sarcasm about the reader's values.
 
 ## Balance and synthesis
 
 Each article has a counterpart: the article for the other side of the same question, at the same `stasis`, with the same force. Without it the PR says the counterpart is pending.
 
-Once both exist, a short synthesis piece joins them (frontmatter `synthesis`: links to both articles). Not a third argument: it states what each side conceded, in that side's terms, with a link; what the two concessions say together, only if both entail it; and each side's hard part, left open. It may end on the question where the two hard parts meet, listing each side's answer without starting from one side's premise. No new facts, no thesis beyond the concessions. When the concessions have different scopes (one industry, a whole country), say they are two findings and don't merge them under one verb.
+Once both exist, a short synthesis piece joins them (frontmatter `synthesis`: links to both articles). It does not introduce the two camps: it opens with what is left standing once both conceded ("La jornada no baja sola, pero tampoco solo a golpe de huelga"). Not a third argument: it states what each side conceded, in that side's terms, with a link; what the two concessions say together, only if both entail it; and each side's hard part, left open. It may end on the question where the two hard parts meet, listing each side's answer without starting from one side's premise. No new facts, no thesis beyond the concessions. When the concessions have different scopes (one industry, a whole country), say they are two findings and don't merge them under one verb.
 
 Critical questions:
 
