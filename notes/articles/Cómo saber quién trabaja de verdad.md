@@ -5,6 +5,8 @@ aliases: [How to tell who really works (es)]
 worldview: "[[Productivist]]"
 topic: Working hours
 doxa: Trabajar menos horas es de vagos; las horas demuestran compromiso.
+stasis: definition
+move: dissociation
 concession: Las horas miden presencia, no el trabajo hecho.
 ---
 
@@ -16,7 +18,7 @@ A esto se le llama calentar la silla, o presentismo: premiar que alguien esté, 
 
 Si el plus tiene que ir a quien trabaja de verdad, primero hay que saber quién es. ¿Cómo se sabe?
 
-Pongamos un ejemplo inventado: dos personas en el mismo puesto reciben los casos por turno, así que les tocan igual de difíciles. Las dos cumplen los plazos, no hay que rehacer lo que entregan y responden cuando aprieta. Una trabaja ocho horas al día y cierra 30 casos a la semana; la otra trabaja 10 y cierra 25. Si quien produce más debe ganar más, el plus es para la primera, aunque eche menos horas.
+Pongamos un ejemplo inventado: dos personas en el mismo puesto reciben los casos por turno, así que les tocan igual de difíciles. Las dos cumplen los plazos, no hay que rehacer lo que entregan y responden cuando aprieta. Una trabaja ocho horas al día y cierra 30 casos a la semana; la otra trabaja 10 y cierra 25. Si quien produce más debe ganar más, el plus es para la primera, aunque eche menos horas. Las dos horas de más de la segunda muestran compromiso, y eso puede contar para otras cosas, pero no son trabajo hecho.
 
 Por eso las horas no sirven como medida del trabajo: miden presencia y pueden mostrar compromiso, pero no el trabajo hecho. Si se mide por horas, la de 25 casos queda por delante de la de 30, y el compañero del principio por delante de todos.
 

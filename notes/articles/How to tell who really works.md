@@ -4,6 +4,8 @@ draft: true
 worldview: "[[Productivist]]"
 topic: Working hours
 doxa: Working fewer hours is for the lazy; hours show commitment.
+stasis: definition
+move: dissociation
 concession: Hours measure presence, not the work done.
 ---
 
@@ -15,7 +17,7 @@ This is called warming a seat, or presenteeism: rewarding someone for being ther
 
 If the bonus is meant to go to whoever really works, you first have to know who that is. How do you tell?
 
-Take a made-up example: two people in the same job get their cases in turn, so the cases are equally hard. Both meet their deadlines, neither one's work has to be redone, and both can be counted on when things get tight. One works eight hours a day and closes 30 cases a week; the other works 10 and closes 25. If whoever produces more should earn more, the bonus goes to the first one, even though she puts in fewer hours.
+Take a made-up example: two people in the same job get their cases in turn, so the cases are equally hard. Both meet their deadlines, neither one's work has to be redone, and both can be counted on when things get tight. One works eight hours a day and closes 30 cases a week; the other works 10 and closes 25. If whoever produces more should earn more, the bonus goes to the first one, even though she puts in fewer hours. The second one's two extra hours show commitment, and that can count for other things, but they are not work done.
 
 That's why hours don't work as a measure of work: they measure presence and can show commitment, but not the work done. Ranked by hours, the one with 25 cases comes ahead of the one with 30, and the colleague we started with comes ahead of everyone.
 
