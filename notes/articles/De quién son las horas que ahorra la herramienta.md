@@ -9,7 +9,7 @@ move: enthymeme
 concession: En el Reino Unido, más PIB real por persona no se convirtió en proporcionalmente menos horas anuales de trabajo de los hombres.
 ---
 
-Tu agente hace en minutos lo que antes te llevaba media mañana, y lo montaste tú solo, sin pedir permiso a nadie. En eso tienes razón: cada herramienta deja a una persona hacer más, y la IA más que ninguna. Lo que no me creo es que esa media mañana se convierta sola en menos horas de trabajo.
+Tu agente hace en minutos lo que antes te llevaba media mañana, y lo montaste tú solo, sin pedir permiso a nadie. En eso tienes razón: cada herramienta deja a una persona hacer más, y la IA también. Lo que no me creo es que esa media mañana se convierta sola en menos horas de trabajo.
 
 Keynes prometió lo mismo en 1930: hacia 2030 seríamos entre cuatro y ocho veces más ricos y nos bastaría con 15 horas a la semana. En el Reino Unido, entre 1931 y 2011, el PIB real por persona se multiplicó por algo más de cinco. Las horas anuales de trabajo de los hombres bajaron algo más de una cuarta parte (Crafts, *Economica*, 2022). ¿Dónde está el resto?
 
