@@ -80,6 +80,8 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Risk Analysis | peer-reviewed | academic | Journal of the Society for Risk Analysis |
 | Foundations of Science | peer-reviewed | academic | |
 | Economica | peer-reviewed | academic | Journal of the London School of Economics |
+| Brookings Papers on Economic Activity | peer-reviewed | academic | Conference journal edited and published by Brookings (centre-left) |
+| American Economic Review: Insights | peer-reviewed | academic | |
 | The Journal of Economic History | peer-reviewed | academic | Journal of the Economic History Association |
 | Industrial and Labor Relations Review | peer-reviewed | academic | Journal of the Cornell ILR School |
 | Journal of Personality and Social Psychology | peer-reviewed | academic | Field skew: social psychology faculty lean strongly left (Duarte et al. 2015, *Behavioral and Brain Sciences* 38, doi:10.1017/S0140525X14000430) |
