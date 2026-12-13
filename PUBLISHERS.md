@@ -86,3 +86,7 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Routledge Encyclopedia of Philosophy | reference | academic | |
 | Online Readings in Psychology and Culture | book | academic | Edited open-access collection hosted by a university repository (Grand Valley State University); the overview is by the theory's own author |
 | W. W. Norton | book | none (trade publisher) | |
+| The Journal of Legal Studies | peer-reviewed | academic | Edited at the University of Chicago Law School, a centre of the law-and-economics school |
+| Journal of Applied Econometrics | peer-reviewed | academic | |
+| BOE | reference | official | Official gazette of Spain: publishes the law as passed |
+| Journal of Social Policy | peer-reviewed | academic | |
