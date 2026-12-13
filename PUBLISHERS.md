@@ -86,3 +86,8 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Routledge Encyclopedia of Philosophy | reference | academic | |
 | Online Readings in Psychology and Culture | book | academic | Edited open-access collection hosted by a university repository (Grand Valley State University); the overview is by the theory's own author |
 | W. W. Norton | book | none (trade publisher) | |
+| Economica | peer-reviewed | academic | Journal of the London School of Economics |
+| Brookings Papers on Economic Activity | peer-reviewed | academic | Conference journal edited and published by Brookings (centre-left) |
+| American Economic Review: Insights | peer-reviewed | academic | |
+| The Journal of Economic History | peer-reviewed | academic | Journal of the Economic History Association |
+| Industrial and Labor Relations Review | peer-reviewed | academic | Journal of the Cornell ILR School |
