@@ -6,18 +6,16 @@ topic: Working hours
 doxa: La tecnología liberará tiempo por sí sola; no hace falta ninguna regla sobre las horas.
 stasis: fact
 move: enthymeme
-concession: En el Reino Unido, más productividad no se convirtió en proporcionalmente menos horas anuales de trabajo de los hombres.
+concession: En el Reino Unido, más PIB real por persona no se convirtió en proporcionalmente menos horas anuales de trabajo de los hombres.
 ---
 
-Montas un agente que hace en minutos lo que antes te llevaba media mañana. Lo pruebas, lo afinas y lo dejas funcionando, sin pedir permiso a nadie. Cada herramienta amplía lo que una persona puede hacer sola, y la IA más que ninguna. Si cada uno puede hacer más, cada uno elige qué hacer con lo que gana: más proyectos, más ingresos o más tiempo libre. Para eso no hace falta ninguna norma sobre las horas.
+Tu agente hace en minutos lo que antes te llevaba media mañana, y lo montaste tú solo, sin pedir permiso a nadie. En eso tienes razón: cada herramienta deja a una persona hacer más, y la IA más que ninguna. Lo que no me creo es que esa media mañana se convierta sola en menos horas de trabajo.
 
-Con ochenta años de productividad creciente, ¿cuánto de esa ganancia se ha convertido en tiempo?
+Keynes prometió lo mismo en 1930: hacia 2030 seríamos entre cuatro y ocho veces más ricos y nos bastaría con 15 horas a la semana. En el Reino Unido, entre 1931 y 2011, el PIB real por persona se multiplicó por algo más de cinco. Las horas anuales de trabajo de los hombres bajaron algo más de una cuarta parte (Crafts, *Economica*, 2022). ¿Dónde está el resto?
 
-Keynes lo calculó en 1930: hacia 2030 seríamos entre cuatro y ocho veces más ricos y nos bastaría con la semana de 15 horas, dos tercios menos de trabajo. En el Reino Unido, entre 1931 y 2011 el PIB real por persona se multiplicó por algo más de cinco, pero las horas anuales de trabajo de los hombres solo bajaron algo más de una cuarta parte (Crafts, *Economica*, 2022). Crafts recoge explicaciones posibles, sin probarlas: bienes y deseos nuevos, gastar para no quedarse atrás, y jubilaciones más largas que hay que pagar ahorrando mientras se trabaja.
+Crafts da explicaciones posibles, sin probarlas: bienes y deseos nuevos, gastar para no quedarse atrás, y jubilaciones más largas que hay que pagar ahorrando mientras se trabaja. El tiempo libre a lo largo de la vida sí creció, pero buena parte llegó al final, como jubilación. En el Reino Unido, cinco veces más riqueza por persona no se convirtió en proporcionalmente menos horas anuales de trabajo de los hombres. Esos datos no dan razón para esperar que tu media mañana se convierta sola en menos horas al año.
 
-En el Reino Unido, más productividad no se convirtió en proporcionalmente menos horas anuales de trabajo de los hombres. El tiempo libre a lo largo de la vida sí creció, pero buena parte llegó al final, como jubilaciones más largas. Nada en esos datos garantiza que la media mañana que ahorra tu agente acabe siendo tiempo libre.
-
-No sé si eso fue lo que la gente prefería o si tomar el tiempo cada semana no estaba a su alcance. ¿Convertir productividad en tiempo sale solo, o necesita una regla?
+No sé si la gente prefirió el dinero o si tomar el tiempo no estaba a su alcance. Esa es la pregunta que te dejo: ¿convertir riqueza en tiempo sale solo, o necesita una regla?
 
 ## Fuentes
 
