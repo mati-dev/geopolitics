@@ -10,6 +10,16 @@ A short opinion article, not a dialogue. A dialogue puts lines in the reader's m
 
 It assumes the reader's context: the premises in the worldview note are not explained. It leads the reader to ask themselves questions until they grant one point.
 
+## The question
+
+An article starts from a question in dispute, not from a worldview. A question qualifies only if all three hold:
+
+1. **People really argue about it**, in public, in these terms.
+2. **There is evidence that makes each side concede something.** If the data only cut one way, it is a lesson, not a dispute.
+3. **Both sides argue it at the same level**: both about a fact, a definition, a value or a policy.
+
+Then pick the two worldviews that answer it from opposite sides; each gets one article (see Balance). A question that fails any condition gets no articles.
+
 ## Goal: the soft part of the doxa
 
 A [doxa](../notes/concepts/Doxa.md) has a hard part (a thesis the reader will defend) and a soft part (an assumption under it the reader can drop without giving up their worldview). The article aims at the soft part only.
