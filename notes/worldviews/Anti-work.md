@@ -16,4 +16,6 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 
 ## Doxa
 
-- **Working hours**: any argument from productivity is the employer's argument.
+- **Working hours**: the working day only falls when it is won, by strikes, unions and laws; growth gives no time away.
+  - Soft: in US manufacturing 1914–1919, about half of the fall in hours came with rising wages, not from hours laws or, directly, union growth ([[Winning the Eight-Hour Day]]: US manufacturing 1914–1919, wages about half of the fall, unions about one-seventh, state hours laws little effect). Reached from the reader's own premise: life is more than work, and workers chose it when they could. Laws also cut hours in other periods ([[Hours of Work and the Fair Labor Standards Act]]), so the soft part is "part", not "most".
+  - Hard: did wages rise through the market or through workers' bargaining power (wartime labour scarcity, unions)? Would hours fall with wages when workers are plentiful?
