@@ -74,4 +74,4 @@ Found by the Ideological Turing Test and the persuasion test on the first articl
 
 ## Balance
 
-Each article has a counterpart for a worldview in tension with it (`npm run worldviews`), on the same topic, aimed at its soft part with the same force.
+Each article has a counterpart for a worldview in tension with it (`npm run worldviews`), on the same topic, aimed at its soft part with the same force. The pair is chosen by the question in dispute: both articles answer the same question at the same `stasis` level (`moves.md`), from opposite sides. Tension in values is necessary but not enough; a pair that concedes at different levels has nothing to join in its synthesis.

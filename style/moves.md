@@ -51,7 +51,7 @@ Critical questions:
 
 ## Synthesis
 
-One short piece per counterpart pair, once both articles exist. Not a third argument: it states what each side conceded, in that side's terms and with a link to its article; what the two concessions say together, only if both entail it; and each side's hard part, left open. It may end on the question where the two hard parts meet. No new facts beyond the pair's, no thesis beyond the concessions. Pairs often concede at different levels (one person, a whole country): then say they are two findings, and don't merge them under one verb. The meeting question lists each side's answer, without starting from one side's premise.
+One short piece per counterpart pair, once both articles exist. The pair shares one question and one stasis level (balance rule in `worldview-articles.md`). Not a third argument: it states what each side conceded, in that side's terms and with a link to its article; what the two concessions say together, only if both entail it; and each side's hard part, left open. It may end on the question where the two hard parts meet. No new facts beyond the pair's, no thesis beyond the concessions. Pairs often concede at different levels (one person, a whole country): then say they are two findings, and don't merge them under one verb. The meeting question lists each side's answer, without starting from one side's premise.
 
 Critical questions:
 1. Would each side recognise its concession as stated?
