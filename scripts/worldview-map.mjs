@@ -113,6 +113,7 @@ details p{margin:0 0 12px;max-width:70ch}
 .pair h3,.syn h3{margin:4px 0 10px;font-size:20px;line-height:1.2}
 .pair p,.syn p{margin:0 0 12px;max-width:70ch}
 .syn{margin-top:14px;border-left:6px solid var(--acc)}
+.gbox{position:relative;min-width:0}.gbox svg{display:block;width:100%;touch-action:none}.zc{position:absolute;top:10px;right:10px;display:flex;gap:6px}.zc button{font:600 15px "Schibsted Grotesk",sans-serif;min-width:36px;height:36px;padding:0 10px;background:var(--panel);border:1px solid var(--ink);cursor:pointer}.zc button:hover{background:var(--ink);color:var(--panel)}
 .gwrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:14px;margin-top:18px}
 @media(max-width:800px){.gwrap{grid-template-columns:minmax(0,1fr)}}
 #g{width:100%;height:min(72vh,680px);background:var(--panel);touch-action:none;cursor:grab;display:block}
@@ -176,7 +177,7 @@ const graph=()=>{
  for(const t of D.topics)for(const l of t.leads)if(ix[l.to]!==undefined)E.push({s:ix[t.id],t:ix[l.to],via:l.via});
  return{N,E};
 };
-const graphView=()=>'<h2>Grafo de la conversación</h2><p class="lead">Cada nodo es una pregunta en disputa; cada flecha, la tensión que lleva de una a otra. Las dos mitades del nodo son los dos lados. Nodo pálido: aún sin artículos. Clic para ver la ficha; arrastra y rueda para moverte.</p><div class="legend">'+Object.keys(D.views).map(v=>'<span><i style="background:'+vcol[v]+'"></i>'+V(v)+'</span>').join('')+'</div><div class="gwrap"><svg id="g" role="img" aria-label="Grafo de preguntas en disputa unidas por sus tensiones"></svg><div class="panel" id="gp"><p class="lead">Elige una pregunta.</p></div></div>';
+const graphView=()=>'<h2>Grafo de la conversación</h2><p class="lead">Cada nodo es una pregunta en disputa; cada flecha, la tensión que lleva de una a otra. Las dos mitades del nodo son los dos lados. Nodo pálido: aún sin artículos. Clic para ver la ficha. Arrastra para moverte; rueda, pellizco o los botones para acercar.</p><div class="legend">'+Object.keys(D.views).map(v=>'<span><i style="background:'+vcol[v]+'"></i>'+V(v)+'</span>').join('')+'</div><div class="gwrap"><div class="gbox"><svg id="g" role="img" aria-label="Grafo de preguntas en disputa unidas por sus tensiones"></svg><div class="zc"><button id="zin" aria-label="Acercar">+</button><button id="zout" aria-label="Alejar">−</button><button id="zfit">Encuadrar</button></div></div><div class="panel" id="gp"><p class="lead">Elige una pregunta.</p></div></div>';
 const startGraph=()=>{
  const svg=document.getElementById('g'),panel=document.getElementById('gp'),NS='http://www.w3.org/2000/svg';
  const {N,E}=graph();const W=svg.clientWidth,H=svg.clientHeight;
@@ -195,14 +196,14 @@ const startGraph=()=>{
   N.forEach((n,i)=>{shapes[i].setAttribute('transform','translate('+n.x+','+n.y+')');
    labels[i].setAttribute('x',n.x);labels[i].setAttribute('y',n.y+n.r+13)})};
  const LEN=230;
- let alpha=1,drag=null;
+ let alpha=1,drag=null,warm=false,fitted=false;
  const tick=()=>{
   for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j];let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy||1;const f=Math.min(30000/d2,10)*alpha;const d=Math.sqrt(d2);dx/=d;dy/=d;a.vx-=dx*f;a.vy-=dy*f;b.vx+=dx*f;b.vy+=dy*f}
   for(const e of E){const a=N[e.s],b=N[e.t];const dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1;const f=(d-LEN)*0.02*alpha;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
   for(const n of N){n.vx+=(W/2-n.x)*0.006*alpha;n.vy+=(H/2-n.y)*0.008*alpha;if(n!==drag){n.x+=n.vx;n.y+=n.vy}n.vx*=0.6;n.vy*=0.6}
-  draw();alpha=Math.max(alpha*0.985,drag?0.3:0);if(alpha>0.005)sim=requestAnimationFrame(tick);else sim=null};
+  if(!warm)draw();alpha=Math.max(alpha*0.985,drag?0.3:0);if(warm)return;if(alpha>0.005)sim=requestAnimationFrame(tick);else{sim=null;if(!fitted){fitted=true;fit()}}};
  const kick=()=>{alpha=Math.max(alpha,0.5);if(!sim)sim=requestAnimationFrame(tick)};
- if(matchMedia('(prefers-reduced-motion: reduce)').matches){for(let i=0;i<300;i++){tick();cancelAnimationFrame(sim)}draw()}else sim=requestAnimationFrame(tick);
+ 
  const show=i=>{const n=N[i],t=n.t;
   shapes.forEach((s,j)=>s.classList.toggle('dim',j!==i&&!adj[i].has(j)));labels.forEach((s,j)=>s.classList.toggle('dim',j!==i&&!adj[i].has(j)));
   lines.forEach((l,k)=>l.classList.toggle('dim',E[k].s!==i&&E[k].t!==i));vias.forEach((l,k)=>l.classList.toggle('dim',E[k].s!==i&&E[k].t!==i));
@@ -221,7 +222,18 @@ const startGraph=()=>{
  svg.addEventListener('pointerdown',ev=>{pan={x:ev.clientX-view.x,y:ev.clientY-view.y};svg.setPointerCapture(ev.pointerId)});
  svg.addEventListener('pointermove',ev=>{if(drag){const p=pt(ev);drag.x=p.x;drag.y=p.y;moved=true;kick()}else if(pan){view.x=ev.clientX-pan.x;view.y=ev.clientY-pan.y;draw()}});
  svg.addEventListener('pointerup',ev=>{if(drag&&!moved){const i=N.indexOf(drag);show(i)}drag=null;pan=null});
- svg.addEventListener('wheel',ev=>{ev.preventDefault();const r=svg.getBoundingClientRect(),mx=ev.clientX-r.left,my=ev.clientY-r.top,k2=Math.min(3,Math.max(.3,view.k*(ev.deltaY<0?1.12:1/1.12)));view.x=mx-(mx-view.x)*k2/view.k;view.y=my-(my-view.y)*k2/view.k;view.k=k2;draw()},{passive:false});
+ const zoomAt=(mx,my,f)=>{const k2=Math.min(4,Math.max(.2,view.k*f));view.x=mx-(mx-view.x)*k2/view.k;view.y=my-(my-view.y)*k2/view.k;view.k=k2;draw()};
+ svg.addEventListener('wheel',ev=>{ev.preventDefault();const r=svg.getBoundingClientRect();zoomAt(ev.clientX-r.left,ev.clientY-r.top,Math.exp(-ev.deltaY*(ev.ctrlKey?0.01:0.0015)))},{passive:false});
+ const fit=()=>{let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const n of N){x0=Math.min(x0,n.x-110);x1=Math.max(x1,n.x+110);y0=Math.min(y0,n.y-n.r-10);y1=Math.max(y1,n.y+n.r+22)}
+  const k=Math.min(4,Math.max(.2,Math.min(W/(x1-x0),H/(y1-y0))));view.k=k;view.x=W/2-(x0+x1)/2*k;view.y=H/2-(y0+y1)/2*k;draw()};
+ document.getElementById('zin').onclick=()=>zoomAt(W/2,H/2,1.3);document.getElementById('zout').onclick=()=>zoomAt(W/2,H/2,1/1.3);document.getElementById('zfit').onclick=fit;
+ svg.addEventListener('keydown',ev=>{if(ev.key==='+'||ev.key==='=')zoomAt(W/2,H/2,1.3);else if(ev.key==='-')zoomAt(W/2,H/2,1/1.3);else if(ev.key==='0')fit()});
+ const ptrs=new Map();let pinch=null;
+ svg.addEventListener('pointerdown',ev=>{ptrs.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)};pan=null;drag=null}},true);
+ svg.addEventListener('pointermove',ev=>{if(!ptrs.has(ev.pointerId))return;ptrs.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});if(pinch&&ptrs.size===2){const [a,b]=[...ptrs.values()];const d=Math.hypot(a.x-b.x,a.y-b.y),r=svg.getBoundingClientRect();zoomAt((a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top,d/pinch.d);pinch.d=d;ev.stopImmediatePropagation()}},true);
+ const up=ev=>{ptrs.delete(ev.pointerId);if(ptrs.size<2)pinch=null};svg.addEventListener('pointerup',up,true);svg.addEventListener('pointercancel',up,true);
+ warm=true;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;for(let i=0;i<(reduce?400:220);i++)tick();warm=false;fit();if(reduce)fitted=true;else sim=requestAnimationFrame(tick);
+
 };
 const app=document.getElementById('app'),far=document.getElementById('z-far'),near=document.getElementById('z-near'),gr=document.getElementById('z-graph');
 const route=()=>{
