@@ -1,14 +1,14 @@
 ---
 name: article
-description: Turn a maintainer's draft into a published article in Spanish and English, written in parallel, each from its own style guide in style/.
+description: Turn a maintainer's draft into a published article, one version per language in config.json, each from its own style guide in style/.
 disable-model-invocation: true
 ---
 
 # /article
 
-Turns a **draft** into an article in two languages, written in parallel. The draft holds the content and belongs to its **author**: the maintainer or maintainers who sign it. This skill only writes the form.
+Turns a **draft** into an article, one version per language in `config.json` (`articles.languages`), written in parallel. Read that list first; below, "each version" means each language in it. The draft holds the content and belongs to its **author**: the maintainer or maintainers who sign it. This skill only writes the form.
 
-Each language has its own style guide, written to stand on its own: `style/es/` and `style/en/`. The two versions are not translations of each other. Each says everything the draft says, with the ideas in the same order, in prose native to its language.
+Each language has its own style guide, written to stand on its own: `style/<lang>/`. Versions are not translations of each other. Each says everything the draft says, with the ideas in the same order, in prose native to its language.
 
 Argument: the draft's path, or a topic to find it by.
 
@@ -54,7 +54,7 @@ Then run `/source-check` and `/source-archive` on the draft's sources, and `/sou
 
 ## 2. Way in
 
-The way in is content: both versions open the same way. Read section 2 of the guide in the draft's language.
+The way in is content: every version opens the same way. Read section 2 of the guide of an accepted language.
 
 - **The draft names a way in:** confirm that its material is in the draft.
 - **It doesn't:** propose two or three ways in that the draft's material supports. For each, give:
@@ -64,16 +64,15 @@ The way in is content: both versions open the same way. Read section 2 of the gu
 
 **Done when** the author has chosen one, and its material is in the draft.
 
-## 3. Write both versions
+## 3. Write each version
 
-Dispatch two subagents in parallel, one per language. Give each the draft, the chosen way in, this skill's Draft and Fidelity sections, and its own guide: `style/<lang>/guide.md` in full and `style/<lang>/devices.md`. Neither sees the other's version.
+Dispatch one subagent per language, in parallel. Give each the draft, the chosen way in, this skill's Draft and Fidelity sections, and its own guide: `style/<lang>/guide.md` in full and `style/<lang>/devices.md`. None sees another's version.
 
-Each writes its article in `notes/articles/`. Match the existing articles:
+Each writes its article in `notes/articles/`, with frontmatter `lang: <lang>` and a sources section linking the source notes (`## Fuentes` in Spanish, `## Sources` in English).
 
-- Spanish: frontmatter `lang: es` and `aliases: [<English title> (es)]`; first line `> English version: [[<English title>]]`; a `## Fuentes` section linking the source notes.
-- English: frontmatter `lang: en`; first line `> Versión en español: [[<Spanish title>]]`; a `## Sources` section.
+With more than one language, each version also links to the others on its first line, as the existing articles do (`> English version: [[<English title>]]`, `> Versión en español: [[<Spanish title>]]`); `npm run validate` checks these links.
 
-**Done when** both files exist, and each passes its guide's checklist (section 11).
+**Done when** every version exists and passes its guide's checklist (section 11).
 
 ## 4. Fidelity review
 
@@ -81,15 +80,15 @@ For each version, dispatch a subagent with **only** the draft and that version: 
 
 > Trace every sentence of the article to a line of the draft, or mark it as form (a transition, rhythm, a figure that adds no claim). List every sentence that cannot be traced. Also list any change in certainty ("I think" dropped, "suggests" raised to "shows"), any concrete detail not in the draft (places, scenes, quotes, numbers), and any rounding that moves a figure.
 
-For each item it lists, either cut it, or ask the author whether it belongs in the draft. If it does, the author adds it to the draft first, and both versions get it.
+For each item it lists, either cut it, or ask the author whether it belongs in the draft. If it does, the author adds it to the draft first, and every version gets it.
 
-**Done when** a fresh run returns no untraced sentences for either version.
+**Done when** a fresh run returns no untraced sentences for any version.
 
 ## 5. Parity review
 
-Dispatch a subagent with the draft and both versions. Its task:
+Only with more than one language. Dispatch a subagent with the draft and all versions. Its task:
 
-> For each version, list in order the ideas it expounds: the thesis, each argument, each piece of data, each objection and its answer. Compare the two lists with each other and with the draft's order. Report anything missing from one version, and anything that comes in a different order. Wording, rhythm, figures and sentence breaks may differ: do not report them.
+> For each version, list in order the ideas it expounds: the thesis, each argument, each piece of data, each objection and its answer. Compare the lists with each other and with the draft's order. Report anything missing from a version, and anything that comes in a different order. Wording, rhythm, figures and sentence breaks may differ: do not report them.
 
 Fix what it reports in the version that departs from the draft.
 
@@ -101,10 +100,10 @@ For each version, read `style/<lang>/tics.md`, `lexicon.md` and `conventions.md`
 
 For a doubt none of them covers, look it up in `style/<lang>/references.md`. If the answer is worth keeping, propose adding it to the matching file with its source. That addition is a separate change.
 
-**Done when** every rule in the three files has been checked for both versions, and every doubt has been either resolved with a source or raised with the author.
+**Done when** every rule in the three files has been checked for every version, and every doubt has been either resolved with a source or raised with the author.
 
 ## 7. Hand-off
 
-Run `npm run validate` and fix what fails. Show the author both versions, along with what steps 4 to 6 changed. Commit only on the author's approval. When opening the PR, run `/source-report` and add its section to the PR body.
+Run `npm run validate` and fix what fails. Show the author every version, along with what steps 4 to 6 changed. Commit only on the author's approval. When opening the PR, run `/source-report` and add its section to the PR body.
 
-**Done when** validation passes and the author has approved both versions.
+**Done when** validation passes and the author has approved every version.

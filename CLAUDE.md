@@ -35,8 +35,9 @@ Applies to everything written in the repo, articles included.
 
 ## Writing notes
 
-- Everything in English, except articles and the Spanish style guide (`style/es/`): each article has a Spanish and an English version, linked to each other.
-- Articles are written with `/article`, which writes the Spanish and English versions in parallel from a draft, each from its own guide in `style/`.
+- Everything in English, except articles and the Spanish style guide (`style/es/`).
+- Articles are written in the languages listed in `config.json` (`articles.languages`), currently Spanish only. With more than one, each article has one version per language, linked to each other.
+- Articles are written with `/article`, which writes one version per accepted language from a draft, each from its own guide in `style/`.
 - The file name is the title (no `# H1`) and the link target. Use the plain, common name.
 - Opinions are the maintainers': do not write them on anyone's behalf or change them on your own.
 - Prefer linking to an existing note; search for it first.
