@@ -6,6 +6,7 @@ import remarkLintFrontmatterSchema from 'remark-lint-frontmatter-schema';
 const types = {
   concept: 'concepts',
   source: 'sources',
+  worldview: 'worldviews',
 };
 
 const schemas = Object.fromEntries(

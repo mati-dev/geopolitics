@@ -82,3 +82,7 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Public Opinion Quarterly | peer-reviewed | academic | |
 | South European Society and Politics | peer-reviewed | academic | |
 | The Quarterly Journal of Economics | peer-reviewed | academic | |
+| Cambridge University Press | book | academic | |
+| Routledge Encyclopedia of Philosophy | reference | academic | |
+| Online Readings in Psychology and Culture | book | academic | Edited open-access collection hosted by a university repository (Grand Valley State University); the overview is by the theory's own author |
+| W. W. Norton | book | none (trade publisher) | |

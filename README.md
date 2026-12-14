@@ -17,6 +17,15 @@ Behavior is explained first through [structural determinism](notes/concepts/Stru
 
 One PR per article, with the draft and the article together, so reviewers see what the article was written from.
 
+## Worldview articles
+
+A second article format, for a reader who does not share the repo's frame. Short, written for one [worldview](notes/concepts/Worldview.md) (cosmovisión), aimed at the soft part of one [doxa](notes/concepts/Doxa.md) that reader holds. Rules: [`style/worldview-articles.md`](style/worldview-articles.md).
+
+- **Starts from a disputed question**, really argued, with evidence that makes each side concede, argued by both sides at the same level.
+- **One article per side**, each making one rhetorical move judged by its critical questions, plus a short synthesis joining the pair.
+- **Worldview notes** in `notes/worldviews/`: values (stable) and doxa by topic. A model, not data.
+- Skills: `/doxa-split`, `/worldview-article`, `/worldview-check`.
+
 ## Issues
 
 Each issue gets one label, by what it turns into. An issue without one hasn't been triaged yet.
@@ -32,13 +41,13 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 
 - **[Principles](PRINCIPLES.md)**: how we argue. **[Maintainers](CLAUDE.md#maintainers)**: who decides, and how disagreements are recorded.
 - **Notes** in `notes/`, linked with Obsidian `[[wiki links]]`, the edges of the graph. The file name is the title.
-- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept` and `source`.
+- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept`, `source` and `worldview`.
 - **Sources** follow the sourcing policy in `CLAUDE.md`. Each publisher's leaning and stake are recorded once in [`PUBLISHERS.md`](PUBLISHERS.md).
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
 - **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.
 - **Style guides**: [`style/es/`](style/es/guide.md) and [`style/en/`](style/en/guide.md), one per language, for articles. `style/en/` is kept for when English is accepted again. Notes follow the style rules in `CLAUDE.md`.
 - **Config** in [`config.json`](config.json): `articles.languages`, the languages articles are written in.
-- **Skills** (Claude Code, in `.claude/skills/`): `/spar`, `/council`, `/article`, `/source-check`, `/source-archive`, `/source-expand`, `/source-report`.
+- **Skills** (Claude Code, in `.claude/skills/`): `/spar`, `/council`, `/article`, `/doxa-split`, `/worldview-article`, `/worldview-check`, `/source-check`, `/source-archive`, `/source-expand`, `/source-report`.
 
 ### Adding a type
 
