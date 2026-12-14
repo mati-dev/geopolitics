@@ -7,6 +7,9 @@ const types = {
   concept: 'concepts',
   source: 'sources',
   worldview: 'worldviews',
+  question: 'questions',
+  finding: 'findings',
+  mechanism: 'mechanisms',
 };
 
 const schemas = Object.fromEntries(
