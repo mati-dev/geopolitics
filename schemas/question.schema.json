@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Question",
+  "description": "A question in dispute that worldview articles answer in pairs (style/worldview-articles.md, \"The question\"). Its links make the reader graph: the worldviews on each side, the questions it leads to. Articles link back to it with `question`.",
+  "type": "object",
+  "required": ["type", "stasis", "sides"],
+  "properties": {
+    "type": { "const": "question" },
+    "stasis": { "enum": ["fact", "definition", "quality", "policy"] },
+    "sides": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "The worldviews that answer it from opposite sides." },
+    "leads_to": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Questions that an open question of this one opens." },
+    "aliases": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}
