@@ -168,7 +168,7 @@ const pair=t=>{
  return '<h2>'+esc(t.question)+'</h2><div class="pair">'+t.articles.map(id=>{const a=A[id];return '<article><div class="meta"><span>Para <b>'+V(a.reader)+'</b></span><span>Escribe <b>'+V(a.author)+'</b></span></div><h3><a href="#a-'+a.id+'">'+esc(a.title)+'</a></h3>'+a.paras.map(p=>'<p>'+md(p)+'</p>').join('')+'</article>'}).join('')+'</div>'+
  (s?'<div class="syn"><p class="k">Síntesis</p><h3>'+esc(s.title)+'</h3>'+s.paras.map(p=>'<p>'+md(p)+'</p>').join('')+'</div>':'')+'<div style="margin-top:14px">'+threadLinks(t)+'</div>';
 };
-const COL=['#c8371e','#2f6f9f','#d29a1e','#4f8a3c','#7a4fa0','#1f8f8a'];
+const COL=['#c8371e','#2f6f9f','#d29a1e','#4f8a3c','#7a4fa0','#1f8f8a','#8a5a2b','#b0457a'];
 const vcol=Object.fromEntries(Object.keys(D.views).map((v,i)=>[v,COL[i%COL.length]]));
 let sim=null;
 const graph=()=>{
