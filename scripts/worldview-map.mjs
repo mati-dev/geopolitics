@@ -116,9 +116,9 @@ details p{margin:0 0 12px;max-width:70ch}
 .gwrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:14px;margin-top:18px}
 @media(max-width:800px){.gwrap{grid-template-columns:minmax(0,1fr)}}
 #g{width:100%;height:min(72vh,680px);background:var(--panel);touch-action:none;cursor:grab;display:block}
-#g line{stroke:var(--line);stroke-width:1.4}#g line.reply{stroke:var(--acc);stroke-width:2.4}#g line.side{stroke:var(--mute);stroke-width:1}#g line.thread{stroke:var(--ink);stroke-dasharray:5 4;stroke-width:1.6}
+#g line{stroke:var(--line);stroke-width:1.4}#g line.reply{stroke:var(--acc);stroke-width:2.4}#g line.side{stroke:var(--mute);stroke-width:1}#g line.thread{stroke:#777;stroke-width:1.6}
 #g text{font:12px "Schibsted Grotesk",sans-serif;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:3px}
-#g circle,#g rect{cursor:pointer;stroke:var(--panel);stroke-width:2}
+#g .qn{cursor:pointer}#g .qn.pending{opacity:.45}#g text.via{font-size:11px;fill:var(--mute)}#g text.via{display:none}
 #g .dim{opacity:.15}
 .panel{background:var(--panel);padding:18px;display:grid;gap:8px;align-content:start}
 .panel h3{margin:0;font-size:19px;line-height:1.2}.panel p{margin:0}
@@ -172,54 +172,47 @@ const COL=['#c8371e','#2f6f9f','#d29a1e','#4f8a3c','#7a4fa0','#1f8f8a','#8a5a2b'
 const vcol=Object.fromEntries(Object.keys(D.views).map((v,i)=>[v,COL[i%COL.length]]));
 let sim=null;
 const graph=()=>{
- const N=[],E=[],ix={};
- const add=(id,kind,label,extra)=>{if(!ix[id]){ix[id]=N.length;N.push(Object.assign({id,kind,label},extra))}};
- for(const v in D.views)add('v:'+v,'view',D.views[v],{r:22,c:vcol[v]});
- for(const t of D.topics){add('q:'+t.id,'question',t.question,{r:t.articles.length?16:11,pending:!t.articles.length});for(const v of t.sides)if(D.views[v])E.push(['q:'+t.id,'v:'+v,'side']);for(const s of t.evidence){add('s:'+s,'source',s,{r:6});E.push(['q:'+t.id,'s:'+s,'cites'])}}
- for(const a of D.articles){add('a:'+a.id,'article',a.title,{r:10,c:vcol[a.reader],a});
-  E.push(['a:'+a.id,'v:'+a.reader,'for']);if(a.author)E.push(['v:'+a.author,'a:'+a.id,'writes']);
-  E.push(['a:'+a.id,'q:'+topicOf(a).id,'on']);
-  if(a.counterpart&&a.id<a.counterpart)E.push(['a:'+a.id,'a:'+a.counterpart,'reply']);
-  for(const s of a.sources){add('s:'+s,'source',s,{r:6});E.push(['a:'+a.id,'s:'+s,'cites'])}}
- for(const s of D.syntheses){const t=D.topics.find(t=>t.key===s.topic);add('y:'+s.id,'synthesis',s.title,{r:12});if(t)E.push(['y:'+s.id,'q:'+t.id,'on'])}
- for(const t of D.topics)for(const l of t.leads)if(ix['q:'+l.to]!==undefined)E.push(['q:'+t.id,'q:'+l.to,'thread',l.via]);
- return{N,E:E.map(([s,t,k,via])=>({s:ix[s],t:ix[t],k,via}))};
+ const N=D.topics.map(t=>({id:t.id,t,r:t.articles.length?18:13,label:t.question})),ix=Object.fromEntries(N.map((n,i)=>[n.id,i])),E=[];
+ for(const t of D.topics)for(const l of t.leads)if(ix[l.to]!==undefined)E.push({s:ix[t.id],t:ix[l.to],via:l.via});
+ return{N,E};
 };
-const graphView=()=>'<h2>Grafo de la conversación</h2><p class="lead">Arrastra los nodos, rueda para acercar, clic para ver la ficha. Círculos grandes: cosmovisiones. Cuadrados: preguntas. Línea roja: réplica entre los dos artículos de un par. Línea discontinua: hilo hacia otra pregunta.</p><div class="legend">'+Object.keys(D.views).map(v=>'<span><i style="background:'+vcol[v]+'"></i>'+V(v)+'</span>').join('')+'<span><i style="background:var(--ink)"></i>pregunta</span><span><i style="background:var(--mute)"></i>síntesis</span><span><i style="background:var(--line)"></i>dato</span></div><div class="gwrap"><svg id="g" role="img" aria-label="Grafo de cosmovisiones, preguntas, artículos y datos"></svg><div class="panel" id="gp"><p class="lead">Elige un nodo.</p></div></div>';
+const graphView=()=>'<h2>Grafo de la conversación</h2><p class="lead">Cada nodo es una pregunta en disputa; cada flecha, la tensión que lleva de una a otra. Las dos mitades del nodo son los dos lados. Nodo pálido: aún sin artículos. Clic para ver la ficha; arrastra y rueda para moverte.</p><div class="legend">'+Object.keys(D.views).map(v=>'<span><i style="background:'+vcol[v]+'"></i>'+V(v)+'</span>').join('')+'</div><div class="gwrap"><svg id="g" role="img" aria-label="Grafo de preguntas en disputa unidas por sus tensiones"></svg><div class="panel" id="gp"><p class="lead">Elige una pregunta.</p></div></div>';
 const startGraph=()=>{
  const svg=document.getElementById('g'),panel=document.getElementById('gp'),NS='http://www.w3.org/2000/svg';
  const {N,E}=graph();const W=svg.clientWidth,H=svg.clientHeight;
  N.forEach((n,i)=>{const a=i/N.length*Math.PI*2;n.x=W/2+Math.cos(a)*W/4;n.y=H/2+Math.sin(a)*H/4;n.vx=0;n.vy=0});
  const view={k:1,x:0,y:0};const g=document.createElementNS(NS,'g');svg.appendChild(g);
  const mk=(tag,attrs,parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);(parent||g).appendChild(e);return e};
- const lines=E.map(e=>mk('line',{class:e.k==='reply'?'reply':e.k==='thread'?'thread':e.k==='side'?'side':''}));
- const fill=n=>n.kind==='question'?(n.pending?'var(--line)':'var(--ink)'):n.kind==='synthesis'?'var(--mute)':n.kind==='source'?'var(--line)':n.c;
- const shapes=N.map(n=>n.kind==='question'?mk('rect',{width:n.r*2,height:n.r*2,fill:fill(n),tabindex:0}):mk('circle',{r:n.r,fill:fill(n),tabindex:0}));
- const labels=N.map(n=>{const t=mk('text',{'text-anchor':'middle'});t.textContent=n.kind==='source'?'':n.label.length>38?n.label.slice(0,36)+'…':n.label;return t});
+ mk('defs',{}).innerHTML='<marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#777"/></marker>';
+ const lines=E.map(e=>mk('line',{class:'thread','marker-end':'url(#arr)'}));
+ const vias=E.map(e=>{const t=mk('text',{'text-anchor':'middle',class:'via dim'});t.textContent=e.via.length>48?e.via.slice(0,46)+'…':e.via;return t});
+ const half=(r,side)=>'M0,'+(-r)+'A'+r+','+r+' 0 0,'+(side?1:0)+' 0,'+r+'Z';
+ const shapes=N.map(n=>{const gg=mk('g',{tabindex:0,class:'qn'+(n.t.articles.length?'':' pending')});const [l,rr]=n.t.sides;mk('path',{d:half(n.r,0),fill:vcol[l]||'#999'},gg);mk('path',{d:half(n.r,1),fill:vcol[rr]||vcol[l]||'#999'},gg);mk('circle',{r:n.r,fill:'none',stroke:'#111','stroke-width':n.t.articles.length?2:0},gg);return gg});
+ const labels=N.map(n=>{const t=mk('text',{'text-anchor':'middle'});t.textContent=n.label.length>44?n.label.slice(0,42)+'…':n.label;return t});
  const adj=N.map(()=>new Set());E.forEach(e=>{adj[e.s].add(e.t);adj[e.t].add(e.s)});
  const draw=()=>{g.setAttribute('transform','translate('+view.x+','+view.y+') scale('+view.k+')');
-  E.forEach((e,i)=>{const a=N[e.s],b=N[e.t];lines[i].setAttribute('x1',a.x);lines[i].setAttribute('y1',a.y);lines[i].setAttribute('x2',b.x);lines[i].setAttribute('y2',b.y)});
-  N.forEach((n,i)=>{if(n.kind==='question'){shapes[i].setAttribute('x',n.x-n.r);shapes[i].setAttribute('y',n.y-n.r)}else{shapes[i].setAttribute('cx',n.x);shapes[i].setAttribute('cy',n.y)}
+  E.forEach((e,i)=>{const a=N[e.s],b=N[e.t];const dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1;lines[i].setAttribute('x1',a.x+dx/d*a.r);lines[i].setAttribute('y1',a.y+dy/d*a.r);lines[i].setAttribute('x2',b.x-dx/d*(b.r+3));lines[i].setAttribute('y2',b.y-dy/d*(b.r+3));vias[i].setAttribute('x',(a.x+b.x)/2);vias[i].setAttribute('y',(a.y+b.y)/2-4)});
+  N.forEach((n,i)=>{shapes[i].setAttribute('transform','translate('+n.x+','+n.y+')');
    labels[i].setAttribute('x',n.x);labels[i].setAttribute('y',n.y+n.r+13)})};
- const LEN={for:140,writes:170,on:110,reply:120,cites:60,thread:220,side:180};
+ const LEN=230;
  let alpha=1,drag=null;
  const tick=()=>{
-  for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j];let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy||1;const f=Math.min(9000/d2,8)*alpha;const d=Math.sqrt(d2);dx/=d;dy/=d;a.vx-=dx*f;a.vy-=dy*f;b.vx+=dx*f;b.vy+=dy*f}
-  for(const e of E){const a=N[e.s],b=N[e.t];const dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1;const f=(d-LEN[e.k])*0.02*alpha;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
+  for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j];let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy||1;const f=Math.min(30000/d2,10)*alpha;const d=Math.sqrt(d2);dx/=d;dy/=d;a.vx-=dx*f;a.vy-=dy*f;b.vx+=dx*f;b.vy+=dy*f}
+  for(const e of E){const a=N[e.s],b=N[e.t];const dx=b.x-a.x,dy=b.y-a.y,d=Math.sqrt(dx*dx+dy*dy)||1;const f=(d-LEN)*0.02*alpha;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
   for(const n of N){n.vx+=(W/2-n.x)*0.006*alpha;n.vy+=(H/2-n.y)*0.008*alpha;if(n!==drag){n.x+=n.vx;n.y+=n.vy}n.vx*=0.6;n.vy*=0.6}
   draw();alpha=Math.max(alpha*0.985,drag?0.3:0);if(alpha>0.005)sim=requestAnimationFrame(tick);else sim=null};
  const kick=()=>{alpha=Math.max(alpha,0.5);if(!sim)sim=requestAnimationFrame(tick)};
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){for(let i=0;i<300;i++){tick();cancelAnimationFrame(sim)}draw()}else sim=requestAnimationFrame(tick);
- const show=i=>{const n=N[i];
+ const show=i=>{const n=N[i],t=n.t;
   shapes.forEach((s,j)=>s.classList.toggle('dim',j!==i&&!adj[i].has(j)));labels.forEach((s,j)=>s.classList.toggle('dim',j!==i&&!adj[i].has(j)));
-  lines.forEach((l,k)=>l.classList.toggle('dim',E[k].s!==i&&E[k].t!==i));
-  let h='';
-  if(n.kind==='article'){const a=n.a;h='<p class="k">'+esc(topicOf(a).question)+'</p><h3>'+esc(a.title)+'</h3><div class="meta"><span>Para <b>'+V(a.reader)+'</b></span><span>Escribe <b>'+V(a.author)+'</b></span></div><p class="k">Concede</p><p>'+md(a.concession)+'</p><p class="k">Deja abierto</p><p>'+md(a.open)+'</p><p><a href="#a-'+a.id+'">Abrir la ficha y los carriles</a></p>'}
-  else if(n.kind==='question'){const t=T[n.id.slice(2)];h='<p class="k">Pregunta en disputa</p><h3>'+esc(t.question)+'</h3>'+'<p>'+t.sides.map(V).join(' frente a ')+'</p>'+(t.articles.length?'<p><a href="#q-'+t.id+'">Leer el par y la síntesis</a></p>':'<p>Pendiente: sin artículos todavía.</p>')+t.leads.map(l=>'<p>→ '+esc(T[l.to]?.question)+'<br><small>por: '+esc(l.via)+'</small></p>').join('')}
-  else if(n.kind==='view'){const v=n.id.slice(2);h='<p class="k">Cosmovisión</p><h3>'+V(v)+'</h3><p class="k">Le escriben</p>'+D.articles.filter(a=>a.reader===v).map(a=>'<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a></p>').join('')+'<p class="k">Escribe</p>'+D.articles.filter(a=>a.author===v).map(a=>'<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a></p>').join('')}
-  else if(n.kind==='synthesis'){const s=S[n.id.slice(2)];h='<p class="k">Síntesis</p><h3>'+esc(s.title)+'</h3><p>'+md(s.paras[0])+'</p>'}
-  else{h='<p class="k">Dato (fuente)</p><h3>'+esc(n.label)+'</h3><p class="k">Lo usan</p>'+D.articles.filter(a=>a.sources.includes(n.label)).map(a=>'<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a> · para '+V(a.reader)+'</p>').join('')}
-  panel.innerHTML=h};
+  lines.forEach((l,k)=>l.classList.toggle('dim',E[k].s!==i&&E[k].t!==i));vias.forEach((l,k)=>l.classList.toggle('dim',E[k].s!==i&&E[k].t!==i));
+  const syn=D.syntheses.find(s=>s.topic===t.key);
+  const inc=E.filter(e=>e.t===i),out=E.filter(e=>e.s===i);
+  panel.innerHTML='<p class="k">Pregunta en disputa</p><h3>'+esc(t.question)+'</h3><p>'+t.sides.map(v=>'<b style="color:'+vcol[v]+'">'+V(v)+'</b>').join(' frente a ')+'</p>'+
+   (t.articles.length?'<p class="k">Artículos</p>'+t.articles.map(id=>{const a=A[id];return '<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a><br><small>'+V(a.author)+' escribe a '+V(a.reader)+'</small></p>'}).join('')+(syn?'<p class="k">Síntesis</p><p><a href="#q-'+t.id+'">'+esc(syn.title)+'</a></p>':''):'<p>Sin artículos todavía.</p>')+
+   (t.evidence.length?'<p class="k">Datos</p><p><small>'+[...new Set(t.evidence)].map(esc).join(' · ')+'</small></p>':'')+
+   (out.length?'<p class="k">Lleva a</p>'+out.map(e=>'<p>→ '+esc(N[e.t].label)+'<br><small>por: '+esc(e.via)+'</small></p>').join(''):'')+
+   (inc.length?'<p class="k">Viene de</p>'+inc.map(e=>'<p>← '+esc(N[e.s].label)+'<br><small>por: '+esc(e.via)+'</small></p>').join(''):'')};
  const pt=ev=>{const r=svg.getBoundingClientRect();return{x:(ev.clientX-r.left-view.x)/view.k,y:(ev.clientY-r.top-view.y)/view.k}};
  let pan=null,moved=false;
  shapes.forEach((s,i)=>{s.addEventListener('pointerdown',ev=>{ev.stopPropagation();drag=N[i];moved=false;svg.setPointerCapture(ev.pointerId)});
