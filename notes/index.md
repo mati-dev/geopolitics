@@ -18,6 +18,7 @@ Prototype readers for worldview articles: [[Worldview]], [[Doxa]], [[Immanent cr
 - [[Anti-work]]
 - [[Entrepreneur]]
 - [[Productivist]]
+- [[Precarious worker]]
 - [[Degrowth]]
 - [[Collapsist]]
 - [[Entrepreneurial state]]

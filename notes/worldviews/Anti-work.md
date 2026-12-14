@@ -24,7 +24,7 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 - **Useless jobs**: many paid jobs are useless; the people doing them know it ([[On the Phenomenon of Bullshit Jobs]]).
   - Soft: few workers say their own job is useless: in 2015, under 5% of EU employees rarely or never feel they do useful work ([[Alienation Is Not 'Bullshit']]), and about 8% across 37 countries disagree that their job is useful to society ([[Socially Useless Jobs]]). Reached from the reader's own criterion: the workers' own word, which Graeber himself appeals to.
   - Hard: does a worker's own feeling measure whether the job is useful, or does a job feel useful because the worker needs it to?
-- **Hours wanted**: most people would work less if they could afford it.
+- **Hours wanted**: most people would work less if they could afford it and their employer let them.
   - Soft / Hard: pending (`/doxa-split`).
 - **Basic income**: a basic income frees people; it does not make them lazy.
   - Soft / Hard: pending (`/doxa-split`).

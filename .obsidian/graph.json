@@ -55,6 +55,13 @@
       }
     },
     {
+      "query": "file:\"Precarious worker\" OR [worldview:\"Precarious worker\"]",
+      "color": {
+        "a": 1,
+        "rgb": 11552122
+      }
+    },
+    {
       "query": "path:notes/questions",
       "color": {
         "a": 1,
