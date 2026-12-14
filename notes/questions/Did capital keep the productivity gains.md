@@ -2,7 +2,7 @@
 type: question
 stasis: fact
 sides: ["[[Anti-work]]", "[[Entrepreneur]]"]
-leads_to: ["[[Does housing take the gains that do not go to wages]]"]
+leads_to: ["[[Does housing take the gains that do not go to wages]]", "[[Does industrial policy work]]"]
 aliases: ["¿Se ha quedado el capital la ganancia de productividad?"]
 ---
 
@@ -20,3 +20,4 @@ aliases: ["¿Se ha quedado el capital la ganancia de productividad?"]
 
 - Is the income that goes to housing another way capital takes the gain? → [[Does housing take the gains that do not go to wages]]
 - Is bargaining power part of how the market pays value, or what pulls pay away from it?
+- Can the state change who captures the gains? → [[Does industrial policy work]]

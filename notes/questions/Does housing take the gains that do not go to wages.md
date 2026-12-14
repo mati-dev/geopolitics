@@ -6,7 +6,7 @@ leads_to: []
 aliases: ["¿Se queda la vivienda la ganancia que no va al salario?"]
 ---
 
-Pending: no articles yet. Opened by [[Did capital keep the productivity gains]].
+Pending: no articles yet. From omglikeomg's draft (PR #25).
 
 ## Sides
 
@@ -15,7 +15,8 @@ Pending: no articles yet. Opened by [[Did capital keep the productivity gains]].
 
 ## Evidence
 
-- [[Revisiting the Global Decline of the (Non-Housing) Labor Share]]: the fall in the usual series comes largely from housing and the self-employed.
+- Entrepreneur concedes: the fall in the usual labour-share series comes largely from housing and the self-employed ([[Revisiting the Global Decline of the (Non-Housing) Labor Share]]).
+- Anti-work concedes: the share of people spending over 40% of income on housing fell in Spain and the EU since 2015, tenants at market rent included (Spain 43.4% in 2008, 26.8% in 2025; [[Housing cost overburden rate by tenure status]]). It counts only existing households: young people who cannot leave home are outside it ([[Informe Anual 2025]]).
 
 ## Open
 

@@ -2,7 +2,7 @@
 type: question
 stasis: fact
 sides: ["[[Anti-work]]", "[[Productivist]]"]
-leads_to: ["[[Did capital keep the productivity gains]]"]
+leads_to: ["[[Did capital keep the productivity gains]]", "[[Does returning to the office raise output]]"]
 aliases: ["¿Son inútiles muchos trabajos?"]
 ---
 
@@ -19,3 +19,4 @@ aliases: ["¿Son inútiles muchos trabajos?"]
 ## Open
 
 - Who knows whether a job is useful: the worker, the payer, or neither? → [[Did capital keep the productivity gains]] (does the market pay value?)
+- If presence is not usefulness, why bring people back to the office? → [[Does returning to the office raise output]]

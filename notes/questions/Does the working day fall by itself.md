@@ -2,7 +2,7 @@
 type: question
 stasis: fact
 sides: ["[[Techno-optimist]]", "[[Anti-work]]"]
-leads_to: ["[[Did capital keep the productivity gains]]", "[[Are many jobs useless]]"]
+leads_to: ["[[Did capital keep the productivity gains]]", "[[Are many jobs useless]]", "[[Do people want to work less]]", "[[Does working less cut emissions]]"]
 aliases: ["¿La jornada baja sola?"]
 ---
 
@@ -21,3 +21,5 @@ aliases: ["¿La jornada baja sola?"]
 - Was the time not taken a choice, or does it need a rule?
 - Did wages rise through the market or through workers' power? → [[Did capital keep the productivity gains]]
 - If productivity did not become time, where did the work go? → [[Are many jobs useless]]
+- Do people want fewer hours at all? → [[Do people want to work less]]
+- Would fewer hours help the climate? → [[Does working less cut emissions]]
