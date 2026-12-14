@@ -94,3 +94,33 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Work, Employment and Society | peer-reviewed | academic | Journal of the British Sociological Association |
 | Industrial Relations: A Journal of Economy and Society | peer-reviewed | academic | |
 | Strike! | journalism | radical left | |
+| Academy of Management Proceedings | peer-reviewed | academic | Conference proceedings (abstracts reviewed for the meeting) |
+| Alfabeto | book | none (trade publisher) | |
+| American Economic Review | peer-reviewed | academic | |
+| Annual Review of Economics | peer-reviewed | academic | |
+| Arpa | book | none (trade publisher) | |
+| BambooHR | report | none (HR software vendor) | Sells HR software; its surveys double as marketing |
+| Basic Income Studies | peer-reviewed | academic | Field journal on basic income: its authors and readers skew towards the policy (not documented here) |
+| Communications Earth & Environment | peer-reviewed | academic | |
+| Ecological Economics | peer-reviewed | academic | |
+| Econometrica | peer-reviewed | academic | |
+| Economic Affairs | peer-reviewed | academic | Reportedly published by Wiley for the Institute of Economic Affairs (free-market think tank); not confirmed |
+| Energy Policy | peer-reviewed | academic | |
+| Environment and Planning C | peer-reviewed | academic | |
+| Environmental Research Letters | peer-reviewed | academic | |
+| Gartner | report | none (analyst firm) | Sells research and advice to technology buyers and vendors |
+| Global Environmental Change | peer-reviewed | academic | |
+| ILR Review | peer-reviewed | academic | |
+| Industrial and Corporate Change | peer-reviewed | academic | |
+| Journal of Family Research | peer-reviewed | academic | |
+| MIT NANDA | report | academic | Project NANDA builds agent infrastructure (its own NANDA framework); its report promotes an "Agentic Web" |
+| NBER | report | academic | |
+| National Tax Journal | peer-reviewed | academic | |
+| Renewable and Sustainable Energy Reviews | peer-reviewed | academic | |
+| Resources | peer-reviewed | academic | |
+| SSRN | report | none (preprint server) | Not peer-reviewed; the leaning is the authors' |
+| Social Forces | peer-reviewed | academic | |
+| Sustainability: Science, Practice and Policy | peer-reviewed | academic | |
+| The Lancet Planetary Health | peer-reviewed | academic | |
+| Universitat Autònoma de Barcelona | book | academic | |
+| World Development | peer-reviewed | academic | |

@@ -3,5 +3,63 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "showArrow": true
+  "showArrow": true,
+  "colorGroups": [
+    {
+      "query": "file:\"Anti-work\" OR [worldview:\"Anti-work\"]",
+      "color": {
+        "a": 1,
+        "rgb": 3108767
+      }
+    },
+    {
+      "query": "file:\"Techno-optimist\" OR [worldview:\"Techno-optimist\"]",
+      "color": {
+        "a": 1,
+        "rgb": 13121310
+      }
+    },
+    {
+      "query": "file:\"Entrepreneur\" OR [worldview:\"Entrepreneur\"]",
+      "color": {
+        "a": 1,
+        "rgb": 13802014
+      }
+    },
+    {
+      "query": "file:\"Productivist\" OR [worldview:\"Productivist\"]",
+      "color": {
+        "a": 1,
+        "rgb": 5212732
+      }
+    },
+    {
+      "query": "file:\"Degrowth\" OR [worldview:\"Degrowth\"]",
+      "color": {
+        "a": 1,
+        "rgb": 2068362
+      }
+    },
+    {
+      "query": "file:\"Collapsist\" OR [worldview:\"Collapsist\"]",
+      "color": {
+        "a": 1,
+        "rgb": 8015776
+      }
+    },
+    {
+      "query": "file:\"Entrepreneurial state\" OR [worldview:\"Entrepreneurial state\"]",
+      "color": {
+        "a": 1,
+        "rgb": 9067051
+      }
+    },
+    {
+      "query": "path:notes/questions",
+      "color": {
+        "a": 1,
+        "rgb": 1118481
+      }
+    }
+  ]
 }
