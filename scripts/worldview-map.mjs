@@ -2,15 +2,14 @@
 // Entry by any article: a card with the question, who writes for whom, what is conceded and what stays
 // open; around it, one lane per worldview with its articles ordered by distance (same pair, threads,
 // the rest); open questions lead to the next pair. Zoomed out: the index of questions.
-// Data: article frontmatter (worldview, topic, concession, synthesis) and data/worldview-threads.yml.
-// The author of an article is the reader of its counterpart (same topic). Articles are not modified.
+// Data: the vault. Question notes (notes/questions: sides, leads_to, evidence links) and article
+// frontmatter (worldview, question, author, counterpart, concession; synthesis + question).
 // Usage: node scripts/worldview-map.mjs [out.html]
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import { parse } from 'yaml';
 
 const out = process.argv[2] ?? 'worldview-map.html';
-const threads = parse(readFileSync('data/worldview-threads.yml', 'utf8'));
 
 const front = (path) => {
   const text = readFileSync(path, 'utf8');
@@ -26,6 +25,7 @@ for (const f of readdirSync('notes/worldviews').filter((f) => f.endsWith('.md'))
   views.set(basename(f, '.md'), data.aliases?.[0] ?? basename(f, '.md'));
 }
 
+const linksIn = (text) => [...text.matchAll(/\[\[([^\]|#]+)/g)].map((m) => m[1]);
 const sourcesOf = (body) => [...(body.split('## Fuentes')[1] ?? '').matchAll(/^- \[\[([^\]|]+)\]\]/gm)].map((m) => m[1]);
 const paras = (body) => body.split('## Fuentes')[0].trim().split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
 const lastQuestion = (ps) => {
@@ -39,28 +39,35 @@ for (const f of readdirSync('notes/articles').filter((f) => f.endsWith('.md'))) 
   const { data, body } = front(join('notes/articles', f));
   const title = basename(f, '.md');
   const ps = paras(body);
-  if (data.synthesis) syntheses.push({ id: slug(title), title, topic: data.topic, paras: ps, open: lastQuestion(ps) });
+  if (data.synthesis) syntheses.push({ id: slug(title), title, topic: unlink(data.question ?? ''), paras: ps, open: lastQuestion(ps) });
   else if (data.worldview && data.topic) {
-    articles.push({ id: slug(title), title, topic: data.topic, reader: unlink(data.worldview), move: data.move,
+    articles.push({ id: slug(title), title, topic: unlink(data.question ?? ''), authorLink: data.author ? unlink(data.author) : null, counterLink: data.counterpart ? unlink(data.counterpart) : null, reader: unlink(data.worldview), move: data.move,
       stasis: data.stasis, concession: data.concession, paras: ps, open: lastQuestion(ps), sources: sourcesOf(body) });
   }
 }
 for (const a of articles) {
-  const other = articles.find((b) => b.topic === a.topic && b !== a);
-  a.author = other?.reader ?? null;
+  const other = articles.find((b) => b.title === a.counterLink) ?? articles.find((b) => b.topic === a.topic && b !== a);
+  a.author = a.authorLink ?? other?.reader ?? null;
   a.counterpart = other?.id ?? null;
 }
 
-const topics = Object.entries(threads).map(([key, t]) => ({
-  id: slug(key), key, question: t.question,
-  leads: (t.leads_to ?? []).map((l) => ({ to: slug(l.topic), via: l.via })),
+const sources = new Set(readdirSync('notes/sources').map((f) => basename(f, '.md')));
+const topics = readdirSync('notes/questions').filter((f) => f.endsWith('.md')).map((f) => {
+  const key = basename(f, '.md');
+  const { data: q, body } = front(join('notes/questions', f));
+  const open = body.split('## Open')[1] ?? '';
+  return { key, q, body, open };
+}).map(({ key, q, body, open }) => ({
+  id: slug(key), key, question: q.aliases?.[0] ?? key, stasis: q.stasis,
+  sides: (q.sides ?? []).map(unlink), evidence: linksIn(body.split('## Open')[0]).filter((l) => sources.has(l)),
+  leads: (q.leads_to ?? []).map(unlink).map((to) => ({ to: slug(to), via: (open.split('\n').find((l) => l.includes('[[' + to + ']]')) ?? '').replace(/^- /, '').replace(/→.*$/, '').trim() })),
   articles: articles.filter((a) => a.topic === key).map((a) => a.id),
   synthesis: syntheses.find((s) => s.topic === key)?.id ?? null,
 }));
-for (const a of articles) if (!topics.some((t) => t.key === a.topic)) console.warn(`warning: topic "${a.topic}" of ${a.title} has no entry in data/worldview-threads.yml`);
+for (const a of articles) if (!topics.some((t) => t.key === a.topic)) console.warn(`warning: ${a.title} has no question note (frontmatter question)`);
 
 const data = {
-  views: Object.fromEntries([...new Set(articles.map((a) => a.reader))].map((v) => [v, views.get(v) ?? v])),
+  views: Object.fromEntries([...new Set([...articles.map((a) => a.reader), ...topics.flatMap((t) => t.sides)])].map((v) => [v, views.get(v) ?? v])),
   topics, articles, syntheses,
 };
 
@@ -109,7 +116,7 @@ details p{margin:0 0 12px;max-width:70ch}
 .gwrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:14px;margin-top:18px}
 @media(max-width:800px){.gwrap{grid-template-columns:minmax(0,1fr)}}
 #g{width:100%;height:min(72vh,680px);background:var(--panel);touch-action:none;cursor:grab;display:block}
-#g line{stroke:var(--line);stroke-width:1.4}#g line.reply{stroke:var(--acc);stroke-width:2.4}#g line.thread{stroke:var(--ink);stroke-dasharray:5 4;stroke-width:1.6}
+#g line{stroke:var(--line);stroke-width:1.4}#g line.reply{stroke:var(--acc);stroke-width:2.4}#g line.side{stroke:var(--mute);stroke-width:1}#g line.thread{stroke:var(--ink);stroke-dasharray:5 4;stroke-width:1.6}
 #g text{font:12px "Schibsted Grotesk",sans-serif;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:3px}
 #g circle,#g rect{cursor:pointer;stroke:var(--panel);stroke-width:2}
 #g .dim{opacity:.15}
@@ -168,7 +175,7 @@ const graph=()=>{
  const N=[],E=[],ix={};
  const add=(id,kind,label,extra)=>{if(!ix[id]){ix[id]=N.length;N.push(Object.assign({id,kind,label},extra))}};
  for(const v in D.views)add('v:'+v,'view',D.views[v],{r:22,c:vcol[v]});
- for(const t of D.topics)add('q:'+t.id,'question',t.question,{r:t.articles.length?16:11,pending:!t.articles.length});
+ for(const t of D.topics){add('q:'+t.id,'question',t.question,{r:t.articles.length?16:11,pending:!t.articles.length});for(const v of t.sides)if(D.views[v])E.push(['q:'+t.id,'v:'+v,'side']);for(const s of t.evidence){add('s:'+s,'source',s,{r:6});E.push(['q:'+t.id,'s:'+s,'cites'])}}
  for(const a of D.articles){add('a:'+a.id,'article',a.title,{r:10,c:vcol[a.reader],a});
   E.push(['a:'+a.id,'v:'+a.reader,'for']);if(a.author)E.push(['v:'+a.author,'a:'+a.id,'writes']);
   E.push(['a:'+a.id,'q:'+topicOf(a).id,'on']);
@@ -185,7 +192,7 @@ const startGraph=()=>{
  N.forEach((n,i)=>{const a=i/N.length*Math.PI*2;n.x=W/2+Math.cos(a)*W/4;n.y=H/2+Math.sin(a)*H/4;n.vx=0;n.vy=0});
  const view={k:1,x:0,y:0};const g=document.createElementNS(NS,'g');svg.appendChild(g);
  const mk=(tag,attrs,parent)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);(parent||g).appendChild(e);return e};
- const lines=E.map(e=>mk('line',{class:e.k==='reply'?'reply':e.k==='thread'?'thread':''}));
+ const lines=E.map(e=>mk('line',{class:e.k==='reply'?'reply':e.k==='thread'?'thread':e.k==='side'?'side':''}));
  const fill=n=>n.kind==='question'?(n.pending?'var(--line)':'var(--ink)'):n.kind==='synthesis'?'var(--mute)':n.kind==='source'?'var(--line)':n.c;
  const shapes=N.map(n=>n.kind==='question'?mk('rect',{width:n.r*2,height:n.r*2,fill:fill(n),tabindex:0}):mk('circle',{r:n.r,fill:fill(n),tabindex:0}));
  const labels=N.map(n=>{const t=mk('text',{'text-anchor':'middle'});t.textContent=n.kind==='source'?'':n.label.length>38?n.label.slice(0,36)+'…':n.label;return t});
@@ -194,7 +201,7 @@ const startGraph=()=>{
   E.forEach((e,i)=>{const a=N[e.s],b=N[e.t];lines[i].setAttribute('x1',a.x);lines[i].setAttribute('y1',a.y);lines[i].setAttribute('x2',b.x);lines[i].setAttribute('y2',b.y)});
   N.forEach((n,i)=>{if(n.kind==='question'){shapes[i].setAttribute('x',n.x-n.r);shapes[i].setAttribute('y',n.y-n.r)}else{shapes[i].setAttribute('cx',n.x);shapes[i].setAttribute('cy',n.y)}
    labels[i].setAttribute('x',n.x);labels[i].setAttribute('y',n.y+n.r+13)})};
- const LEN={for:140,writes:170,on:110,reply:120,cites:60,thread:220};
+ const LEN={for:140,writes:170,on:110,reply:120,cites:60,thread:220,side:180};
  let alpha=1,drag=null;
  const tick=()=>{
   for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j];let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy||1;const f=Math.min(9000/d2,8)*alpha;const d=Math.sqrt(d2);dx/=d;dy/=d;a.vx-=dx*f;a.vy-=dy*f;b.vx+=dx*f;b.vy+=dy*f}
@@ -208,7 +215,7 @@ const startGraph=()=>{
   lines.forEach((l,k)=>l.classList.toggle('dim',E[k].s!==i&&E[k].t!==i));
   let h='';
   if(n.kind==='article'){const a=n.a;h='<p class="k">'+esc(topicOf(a).question)+'</p><h3>'+esc(a.title)+'</h3><div class="meta"><span>Para <b>'+V(a.reader)+'</b></span><span>Escribe <b>'+V(a.author)+'</b></span></div><p class="k">Concede</p><p>'+md(a.concession)+'</p><p class="k">Deja abierto</p><p>'+md(a.open)+'</p><p><a href="#a-'+a.id+'">Abrir la ficha y los carriles</a></p>'}
-  else if(n.kind==='question'){const t=T[n.id.slice(2)];h='<p class="k">Pregunta en disputa</p><h3>'+esc(t.question)+'</h3>'+(t.articles.length?'<p><a href="#q-'+t.id+'">Leer el par y la síntesis</a></p>':'<p>Pendiente: sin artículos todavía.</p>')+t.leads.map(l=>'<p>→ '+esc(T[l.to]?.question)+'<br><small>por: '+esc(l.via)+'</small></p>').join('')}
+  else if(n.kind==='question'){const t=T[n.id.slice(2)];h='<p class="k">Pregunta en disputa</p><h3>'+esc(t.question)+'</h3>'+'<p>'+t.sides.map(V).join(' frente a ')+'</p>'+(t.articles.length?'<p><a href="#q-'+t.id+'">Leer el par y la síntesis</a></p>':'<p>Pendiente: sin artículos todavía.</p>')+t.leads.map(l=>'<p>→ '+esc(T[l.to]?.question)+'<br><small>por: '+esc(l.via)+'</small></p>').join('')}
   else if(n.kind==='view'){const v=n.id.slice(2);h='<p class="k">Cosmovisión</p><h3>'+V(v)+'</h3><p class="k">Le escriben</p>'+D.articles.filter(a=>a.reader===v).map(a=>'<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a></p>').join('')+'<p class="k">Escribe</p>'+D.articles.filter(a=>a.author===v).map(a=>'<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a></p>').join('')}
   else if(n.kind==='synthesis'){const s=S[n.id.slice(2)];h='<p class="k">Síntesis</p><h3>'+esc(s.title)+'</h3><p>'+md(s.paras[0])+'</p>'}
   else{h='<p class="k">Dato (fuente)</p><h3>'+esc(n.label)+'</h3><p class="k">Lo usan</p>'+D.articles.filter(a=>a.sources.includes(n.label)).map(a=>'<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a> · para '+V(a.reader)+'</p>').join('')}

@@ -7,6 +7,9 @@ doxa: La tecnología liberará tiempo por sí sola; no hace falta ninguna regla 
 stasis: fact
 move: enthymeme
 concession: En el Reino Unido, más PIB real por persona no se convirtió en proporcionalmente menos horas anuales de trabajo de los hombres.
+question: "[[Does the working day fall by itself]]"
+author: "[[Anti-work]]"
+counterpart: "[[Quién bajó la jornada]]"
 ---
 
 Tu agente hace en minutos lo que antes te llevaba media mañana, y lo montaste tú solo, sin pedir permiso a nadie. En eso tienes razón: cada herramienta deja a una persona hacer más, y la IA también. Lo que no me creo es que esa media mañana se convierta sola en menos horas de trabajo.

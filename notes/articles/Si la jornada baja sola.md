@@ -3,6 +3,7 @@ lang: es
 draft: true
 topic: Working hours
 synthesis: ["[[De quién son las horas que ahorra la herramienta]]", "[[Quién bajó la jornada]]"]
+question: "[[Does the working day fall by itself]]"
 ---
 
 Dos datos, uno de cada lado, de países y épocas distintos.

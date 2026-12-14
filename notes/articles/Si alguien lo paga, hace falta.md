@@ -7,6 +7,9 @@ doxa: "No hay trabajos inútiles: si alguien lo paga, hace falta; decir que tu t
 stasis: fact
 move: elenchus
 concession: "Entre los trabajadores a los que les importa que su trabajo sea útil, verlo inútil a la sociedad va con menos satisfacción, menos orgullo y más intención de cambiar de trabajo: si decirlo es una excusa, la ponen justo quienes más valoran que su trabajo sirva."
+question: "[[Are many jobs useless]]"
+author: "[[Anti-work]]"
+counterpart: "[[Quién dice que su trabajo no sirve]]"
 ---
 
 Quien cobra por estar y no por hacer le cuesta dinero a quien sí hace. En eso tienes razón: pagar presencia sin resultados es un despilfarro, y existe. Lo que no me creo es que todo el que dice que su trabajo no sirve esté buscando una excusa.

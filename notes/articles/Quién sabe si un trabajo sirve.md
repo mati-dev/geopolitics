@@ -3,6 +3,7 @@ lang: es
 draft: true
 topic: Useless jobs
 synthesis: ["[[Quién dice que su trabajo no sirve]]", "[[Si alguien lo paga, hace falta]]"]
+question: "[[Are many jobs useless]]"
 ---
 
 Pocos trabajadores dicen que su trabajo no es útil o que rara vez sienten que lo es: en 2015, menos del 5% de los asalariados de la UE y alrededor del 8% de los trabajadores de 37 países, con otro 17% que duda. Quienes lo dicen quedan por debajo del 20% al 50% que Soffia y sus coautores atribuyen a Graeber; sumando a los que dudan, en su extremo bajo ([[Quién dice que su trabajo no sirve]]).

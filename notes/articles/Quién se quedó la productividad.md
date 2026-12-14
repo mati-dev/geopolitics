@@ -7,6 +7,9 @@ doxa: La ganancia de productividad se la ha quedado el capital, no quien trabaja
 stasis: fact
 move: dissociation
 concession: Medida igual en todos los países y sin la vivienda, la parte de lo que producen las empresas que va al trabajo no ha caído en las grandes economías avanzadas, salvo Estados Unidos y Canadá.
+question: "[[Did capital keep the productivity gains]]"
+author: "[[Entrepreneur]]"
+counterpart: "[[Quién cobra lo que aporta]]"
 ---
 
 Los beneficios crecen y los sueldos se quedan atrás: es lo que denuncias, y en lo de fondo tienes razón: quien tiene el capital negocia desde arriba y quien solo tiene su trabajo, desde abajo. Lo que no me creo es que, en las grandes economías avanzadas, las empresas se hayan quedado una parte mayor de lo que producen.

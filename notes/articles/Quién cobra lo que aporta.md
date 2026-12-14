@@ -7,6 +7,9 @@ doxa: El mercado paga a cada uno lo que aporta; la ganancia de productividad fue
 stasis: fact
 move: enthymeme
 concession: En Estados Unidos, la parte de la renta que va al trabajo cayó durante cuatro décadas, y el estudio de referencia estima que la pérdida de poder de negociación de los trabajadores basta para explicar la caída.
+question: "[[Did capital keep the productivity gains]]"
+author: "[[Anti-work]]"
+counterpart: "[[Quién se quedó la productividad]]"
 ---
 
 Pones tu dinero en una empresa, como fundador o como accionista. Si sale mal, pierdes tú; si sale bien, el beneficio es tuyo. En eso tienes razón: quien arriesga merece la ganancia. Lo que no me creo es que, en Estados Unidos, el mercado haya pagado a cada uno lo que aporta.

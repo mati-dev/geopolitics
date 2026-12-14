@@ -7,6 +7,9 @@ doxa: Muchos trabajos pagados son inútiles, y quienes los hacen lo saben.
 stasis: fact
 move: enthymeme
 concession: "En 2015, menos del 5% de los asalariados europeos y alrededor del 8% de los trabajadores de 37 países decían que su trabajo no es útil; otro 17% de estos últimos dudaba."
+question: "[[Are many jobs useless]]"
+author: "[[Productivist]]"
+counterpart: "[[Si alguien lo paga, hace falta]]"
 ---
 
 Reuniones para preparar reuniones, informes que nadie lee, puestos que existen para vigilar a otros puestos. Graeber les puso nombre en 2013: trabajos de mierda. En eso tienes razón: hay trabajo pagado que sobra. Lo que no me creo es que mucha gente diga eso de su propio trabajo.

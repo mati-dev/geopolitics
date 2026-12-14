@@ -3,6 +3,7 @@ lang: es
 draft: true
 topic: Productivity gains
 synthesis: ["[[Quién se quedó la productividad]]", "[[Quién cobra lo que aporta]]"]
+question: "[[Did capital keep the productivity gains]]"
 ---
 
 Dos datos, uno de cada lado, con medidas distintas.

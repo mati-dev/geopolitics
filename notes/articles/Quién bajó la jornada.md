@@ -7,6 +7,9 @@ doxa: La jornada solo baja cuando se conquista, con huelgas, sindicatos y leyes;
 stasis: fact
 move: enthymeme
 concession: En la industria de Estados Unidos, en la década de 1909 a 1919, cerca de la mitad de la bajada de la jornada vino con la subida de los salarios reales de la guerra, no de las leyes de jornada ni, directamente, de la afiliación sindical.
+question: "[[Does the working day fall by itself]]"
+author: "[[Techno-optimist]]"
+counterpart: "[[De quién son las horas que ahorra la herramienta]]"
 ---
 
 Cada 1 de mayo se recuerda que la jornada de ocho horas se ganó peleando, y en eso tienes razón: los datos lo confirman. En la industria de Estados Unidos, el aumento de la afiliación sindical explica una séptima parte de la bajada de la jornada entre 1909 y 1919. Entre 1938 y 1950, la ley federal de jornada recortó las horas en el comercio que cubría (Dora Costa, 2000). Lo que no me creo es que la jornada solo baje cuando se arranca, y que el crecimiento no tenga nada que ver.
