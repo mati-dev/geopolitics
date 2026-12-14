@@ -25,7 +25,7 @@ A second article format, for a reader who does not share the repo's frame. Short
 - **One article per side**, each making one rhetorical move judged by its critical questions, plus a short synthesis joining the pair.
 - **Worldview notes** in `notes/worldviews/`: values (stable) and doxa by topic. A model, not data.
 - Skills: `/doxa-split`, `/worldview-article`, `/worldview-check`.
-- **Reader map**: `npm run worldviews:map -- <out.html>` builds a navigable page from the articles: enter by any article, see its question, who writes for whom, what it concedes and leaves open, the articles of each worldview by distance, and the open questions that lead to the next pair. Questions and threads live in `data/worldview-threads.yml`; articles are not modified.
+- **Reader map**: `npm run worldviews:map -- <out.html>` builds a navigable page from the articles: a force graph (worldviews, questions, articles, syntheses, sources; drag, zoom, click for the card), and entry by any article, see its question, who writes for whom, what it concedes and leaves open, the articles of each worldview by distance, and the open questions that lead to the next pair. Questions and threads live in `data/worldview-threads.yml`; articles are not modified.
 
 ## Issues
 
