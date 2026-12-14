@@ -26,7 +26,8 @@ A second article format, for a reader who does not share the repo's frame. Short
 - **Worldview notes** in `notes/worldviews/`: values (stable) and doxa by topic. A model, not data.
 - Skills: `/doxa-split`, `/worldview-article`, `/worldview-check`.
 - **Questions** (`notes/questions/`, type `question`): each disputed question links its `sides` (worldviews) and the questions it `leads_to`; articles link back with `question`, `author` and `counterpart`. Obsidian's graph shows it, coloured by worldview (`.obsidian/graph.json`).
-- **Reader map**: `npm run worldviews:map -- <out.html>` builds a navigable page from the vault: a force graph (worldviews, questions, articles, syntheses, sources; drag, zoom, click for the card), and entry by any article with lanes by worldview and threads to the next question.
+- **Findings and mechanisms** (`notes/findings/`, `notes/mechanisms/`): a finding is one result with its `scope`, linked to the questions it bears on, the worldviews that concede it, and the mechanisms it `supports` or counts `against`. A mechanism is a rival causal explanation for a question, with the worldviews that hold it. Articles start from them.
+- **Reader map**: `npm run worldviews:map -- <out.html>` builds a navigable page from the vault: a force graph of the questions linked by their threads (drag, zoom, click for the card: sides, articles, rival mechanisms with their findings), and entry by any article with lanes by worldview and threads to the next question.
 
 ## Issues
 
@@ -43,7 +44,7 @@ Each issue gets one label, by what it turns into. An issue without one hasn't be
 
 - **[Principles](PRINCIPLES.md)**: how we argue. **[Maintainers](CLAUDE.md#maintainers)**: who decides, and how disagreements are recorded.
 - **Notes** in `notes/`, linked with Obsidian `[[wiki links]]`, the edges of the graph. The file name is the title.
-- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept`, `source`, `worldview` and `question`.
+- **Types** are optional, added only when a discussion needs one (see below). Current types: `concept`, `source`, `worldview`, `question`, `finding` and `mechanism`.
 - **Sources** follow the sourcing policy in `CLAUDE.md`. Each publisher's leaning and stake are recorded once in [`PUBLISHERS.md`](PUBLISHERS.md).
 - **[Workbench](workbench/README.md)**: the objections each claim has faced and its dated changes. Not published.
 - **[Council lenses](council/README.md)**: nine traditions to test claims against, each with its counterweight. "The other side" is a method, not a lens, and lives with `/spar`. Not published.

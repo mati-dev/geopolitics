@@ -66,7 +66,16 @@ const topics = readdirSync('notes/questions').filter((f) => f.endsWith('.md')).m
 }));
 for (const a of articles) if (!topics.some((t) => t.key === a.topic)) console.warn(`warning: ${a.title} has no question note (frontmatter question)`);
 
+// Findings (notes/findings) and rival mechanisms (notes/mechanisms): shown on each question's card.
+const typed = (dir) => readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => ({ key: basename(f, '.md'), ...front(join(dir, f)) }));
+const links = (xs) => (xs ?? []).map(unlink);
+const mechanisms = typed('notes/mechanisms').map(({ key, data: m }) => ({ key, title: m.aliases?.[0] ?? key, explains: links(m.explains), held: links(m.held_by) }));
+const findings = typed('notes/findings').map(({ key, data: f }) => ({ key, title: f.aliases?.[0] ?? key,
+  scope: [f.scope?.place, f.scope?.period, f.scope?.population].filter(Boolean).join(' · '),
+  questions: links(f.questions), conceded: links(f.conceded_by), supports: links(f.supports), against: links(f.against), sources: links(f.sources) }));
+
 const data = {
+  findings, mechanisms,
   views: Object.fromEntries([...new Set([...articles.map((a) => a.reader), ...topics.flatMap((t) => t.sides)])].map((v) => [v, views.get(v) ?? v])),
   topics, articles, syntheses,
 };
@@ -114,14 +123,14 @@ details p{margin:0 0 12px;max-width:70ch}
 .pair p,.syn p{margin:0 0 12px;max-width:70ch}
 .syn{margin-top:14px;border-left:6px solid var(--acc)}
 .gbox{position:relative;min-width:0}.gbox svg{display:block;width:100%;touch-action:none}.zc{position:absolute;top:10px;right:10px;display:flex;gap:6px}.zc button{font:600 15px "Schibsted Grotesk",sans-serif;min-width:36px;height:36px;padding:0 10px;background:var(--panel);border:1px solid var(--ink);cursor:pointer}.zc button:hover{background:var(--ink);color:var(--panel)}
-.gwrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:14px;margin-top:18px}
+.gwrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:14px;margin-top:18px}
 @media(max-width:800px){.gwrap{grid-template-columns:minmax(0,1fr)}}
 #g{width:100%;height:min(72vh,680px);background:var(--panel);touch-action:none;cursor:grab;display:block}
 #g line{stroke:var(--line);stroke-width:1.4}#g line.reply{stroke:var(--acc);stroke-width:2.4}#g line.side{stroke:var(--mute);stroke-width:1}#g line.thread{stroke:#777;stroke-width:1.6}
 #g text{font:12px "Schibsted Grotesk",sans-serif;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:3px}
-#g .qn{cursor:pointer}#g .qn.pending{opacity:.45}#g text.via{font-size:11px;fill:var(--mute)}#g text.via{display:none}
+#g .qn{cursor:pointer}.mech{border-left:3px solid var(--line);padding-left:10px;margin:4px 0}.fl{margin:0;padding-left:0;list-style:none;display:grid;gap:6px}.fl small{color:var(--mute)}.mk{display:inline-block;width:1em}#g .qn.pending{opacity:.45}#g text.via{font-size:11px;fill:var(--mute)}#g text.via{display:none}
 #g .dim{opacity:.15}
-.panel{background:var(--panel);padding:18px;display:grid;gap:8px;align-content:start}
+.panel{background:var(--panel);padding:18px;display:grid;gap:8px;align-content:start}#gp{max-height:680px;overflow:auto}
 .panel h3{margin:0;font-size:19px;line-height:1.2}.panel p{margin:0}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:8px}.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -177,6 +186,14 @@ const graph=()=>{
  for(const t of D.topics)for(const l of t.leads)if(ix[l.to]!==undefined)E.push({s:ix[t.id],t:ix[l.to],via:l.via});
  return{N,E};
 };
+const qTitle=k=>D.topics.find(t=>t.key===k)?.question??k;
+const fItem=(f,t,mark)=>'<li>'+(mark?'<b class="mk">'+mark+'</b> ':'')+esc(f.title)+'<br><small>'+esc(f.scope)+(f.conceded.length?' · lo concede '+f.conceded.map(V).join(' y '):'')+(f.questions.length>1?' · también en: '+f.questions.filter(q=>q!==t.key).map(q=>esc(qTitle(q))).join('; '):'')+'</small></li>';
+const rivals=t=>{const ms=D.mechanisms.filter(m=>m.explains.includes(t.key)).sort((a,b)=>b.held.length-a.held.length),fs=D.findings.filter(f=>f.questions.includes(t.key));if(!ms.length&&!fs.length)return'';
+ const used=new Set();
+ const mh=ms.map(m=>{const pro=fs.filter(f=>f.supports.includes(m.key)),con=fs.filter(f=>f.against.includes(m.key));[...pro,...con].forEach(f=>used.add(f.key));
+  return '<div class="mech"><p><b>'+esc(m.title)+'</b><br><small>'+(m.held.length?'la sostiene '+m.held.map(v=>'<b style="color:'+vcol[v]+'">'+V(v)+'</b>').join(' y '):'no la sostiene ninguna cosmovisión todavía')+'</small></p><ul class="fl">'+pro.map(f=>fItem(f,t,'✓')).join('')+con.map(f=>fItem(f,t,'✗')).join('')+(pro.length+con.length?'':'<li><small>Sin hallazgos todavía.</small></li>')+'</ul></div>'}).join('');
+ const rest=fs.filter(f=>!used.has(f.key)&&!f.supports.some(k=>ms.some(m=>m.key===k))&&!f.against.some(k=>ms.some(m=>m.key===k)));
+ return (ms.length?'<p class="k">Explicaciones rivales</p>'+mh:'')+(rest.length?'<p class="k">Otros hallazgos</p><ul class="fl">'+rest.map(f=>fItem(f,t,'')).join('')+'</ul>':'')};
 const graphView=()=>'<h2>Grafo de la conversación</h2><p class="lead">Cada nodo es una pregunta en disputa; cada flecha, la tensión que lleva de una a otra. Las dos mitades del nodo son los dos lados. Nodo pálido: aún sin artículos. Clic para ver la ficha. Arrastra para moverte; rueda, pellizco o los botones para acercar.</p><div class="legend">'+Object.keys(D.views).map(v=>'<span><i style="background:'+vcol[v]+'"></i>'+V(v)+'</span>').join('')+'</div><div class="gwrap"><div class="gbox"><svg id="g" role="img" aria-label="Grafo de preguntas en disputa unidas por sus tensiones"></svg><div class="zc"><button id="zin" aria-label="Acercar">+</button><button id="zout" aria-label="Alejar">−</button><button id="zfit">Encuadrar</button></div></div><div class="panel" id="gp"><p class="lead">Elige una pregunta.</p></div></div>';
 const startGraph=()=>{
  const svg=document.getElementById('g'),panel=document.getElementById('gp'),NS='http://www.w3.org/2000/svg';
@@ -211,9 +228,9 @@ const startGraph=()=>{
   const inc=E.filter(e=>e.t===i),out=E.filter(e=>e.s===i);
   panel.innerHTML='<p class="k">Pregunta en disputa</p><h3>'+esc(t.question)+'</h3><p>'+t.sides.map(v=>'<b style="color:'+vcol[v]+'">'+V(v)+'</b>').join(' frente a ')+'</p>'+
    (t.articles.length?'<p class="k">Artículos</p>'+t.articles.map(id=>{const a=A[id];return '<p><a href="#a-'+a.id+'">'+esc(a.title)+'</a><br><small>'+V(a.author)+' escribe a '+V(a.reader)+'</small></p>'}).join('')+(syn?'<p class="k">Síntesis</p><p><a href="#q-'+t.id+'">'+esc(syn.title)+'</a></p>':''):'<p>Sin artículos todavía.</p>')+
-   (t.evidence.length?'<p class="k">Datos</p><p><small>'+[...new Set(t.evidence)].map(esc).join(' · ')+'</small></p>':'')+
-   (out.length?'<p class="k">Lleva a</p>'+out.map(e=>'<p>→ '+esc(N[e.t].label)+'<br><small>por: '+esc(e.via)+'</small></p>').join(''):'')+
-   (inc.length?'<p class="k">Viene de</p>'+inc.map(e=>'<p>← '+esc(N[e.s].label)+'<br><small>por: '+esc(e.via)+'</small></p>').join(''):'')};
+   rivals(t)+(t.evidence.length?'<p class="k">Fuentes</p><p><small>'+[...new Set(t.evidence)].map(esc).join(' · ')+'</small></p>':'')+
+   (out.length?'<p class="k">Lleva a</p>'+out.map(e=>'<p>→ '+esc(N[e.t].label)+(e.via?'<br><small>por: '+esc(e.via)+'</small>':'')+'</p>').join(''):'')+
+   (inc.length?'<p class="k">Viene de</p>'+inc.map(e=>'<p>← '+esc(N[e.s].label)+(e.via?'<br><small>por: '+esc(e.via)+'</small>':'')+'</p>').join(''):'')};
  const pt=ev=>{const r=svg.getBoundingClientRect();return{x:(ev.clientX-r.left-view.x)/view.k,y:(ev.clientY-r.top-view.y)/view.k}};
  let pan=null,moved=false;
  shapes.forEach((s,i)=>{s.addEventListener('pointerdown',ev=>{ev.stopPropagation();drag=N[i];moved=false;svg.setPointerCapture(ev.pointerId)});
