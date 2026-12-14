@@ -237,7 +237,7 @@ const startGraph=()=>{
 };
 const app=document.getElementById('app'),far=document.getElementById('z-far'),near=document.getElementById('z-near'),gr=document.getElementById('z-graph');
 const route=()=>{
- const h=location.hash.slice(1);
+ const h=cur;
  let html,isFar=false,isGraph=false;
  if(sim){cancelAnimationFrame(sim);sim=null}
  if(h==='grafo'||h===''){html=graphView();isGraph=true}
@@ -249,7 +249,14 @@ const route=()=>{
  if(isGraph)startGraph();
  if(h&&!isGraph)window.scrollTo(0,0);
 };
-addEventListener('hashchange',route);route();
+// In-page router: the artifact viewer's sandboxed frame may not change or report the URL hash,
+// so links are handled here and the hash is only mirrored when the frame allows it.
+let cur=location.hash.slice(1);
+const go=h=>{cur=h;try{history.pushState(null,'','#'+h)}catch(e){}route()};
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a||ev.defaultPrevented||ev.button!==0||ev.metaKey||ev.ctrlKey)return;ev.preventDefault();go(a.getAttribute('href').slice(1))});
+addEventListener('popstate',()=>{cur=location.hash.slice(1);route()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==cur){cur=h;route()}});
+route();
 }
 </script></body></html>`;
 
