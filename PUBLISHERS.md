@@ -91,3 +91,6 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | American Economic Review: Insights | peer-reviewed | academic | |
 | The Journal of Economic History | peer-reviewed | academic | Journal of the Economic History Association |
 | Industrial and Labor Relations Review | peer-reviewed | academic | Journal of the Cornell ILR School |
+| Work, Employment and Society | peer-reviewed | academic | Journal of the British Sociological Association |
+| Industrial Relations: A Journal of Economy and Society | peer-reviewed | academic | |
+| Strike! | journalism | radical left | |
