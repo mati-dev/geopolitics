@@ -5,7 +5,7 @@ held_by: ["[[Anti-work]]", "[[Precarious worker]]"]
 aliases: ["Las horas las fija el empleador"]
 ---
 
-Hours come in packages set by employers and contracts, so workers cannot pick the hours their wage would lead them to choose. It competes with the choice reading of [[Rising wages buy shorter hours]]. It cuts both ways: [[Anti-work]] reads it as full-timers held to too many hours, [[Precarious worker]] as part-timers kept to too few.
+Hours come in packages set by employers and contracts, so workers cannot pick the hours their wage would lead them to choose. It competes with the choice reading of [[Rising wages buy shorter hours]]. Preferred hours depend on the hourly wage, so a mismatch can be about pay as much as time. It cuts both ways: [[Anti-work]] reads it as full-timers held to too many hours, [[Precarious worker]] as part-timers kept to too few.
 
 ## Predicts
 
