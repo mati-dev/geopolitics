@@ -7,7 +7,7 @@ scope:
 sources: ["[[Underemployment in the United States and Europe]]"]
 questions: ["[[Do people want to work less]]", "[[Does the working day fall by itself]]"]
 conceded_by: ["[[Productivist]]"]
-supports: ["[[Employers set the hours]]"]
+mechanisms: ["[[Employers set the hours]]"]
 aliases: ["En Europa, quien trabaja a jornada completa y quiere cambiar quiere sobre todo menos horas"]
 ---
 

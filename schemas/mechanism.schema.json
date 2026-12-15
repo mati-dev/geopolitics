@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Mechanism",
-  "description": "A causal explanation that competes with others for the same question: how context produces the outcome. Findings link to it with `supports` and `against`; the worldviews that rely on it are in `held_by`.",
+  "description": "A causal explanation that competes with others for the same question: how context produces the outcome. Findings link to it with `mechanisms` (a plain link); whether one counts for or against it is read in each worldview's note (## Readings); the worldviews that rely on it are in `held_by`.",
   "type": "object",
   "required": ["type", "explains"],
   "properties": {

@@ -32,3 +32,14 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
   - Soft / Hard: pending (`/doxa-split`).
 - **Housing income**: the income that goes to housing is capital taking the gain by another route.
   - Soft / Hard: pending (`/doxa-split`).
+
+## Readings
+
+How this worldview reads findings against the mechanisms it holds. A model, like the rest of the note.
+
+- [[European couples wanting more work outnumber those wanting less three to one]]: for [[Employers set the hours]]
+- [[European full-timers who want a change mostly want fewer hours]]: for [[Employers set the hours]]
+- [[Less immigration and more unions explain a fifth and a seventh of the fall, 1909–1919]]: for [[Unions and laws cut hours]]
+- [[Most US employees want different hours from those they work]]: for [[Employers set the hours]]
+- [[State hours laws had little effect on US hours, 1909–1919]]: against [[Unions and laws cut hours]]
+- [[The federal hours law cut weekly hours in covered trade, 1938–1950]]: for [[Unions and laws cut hours]]
