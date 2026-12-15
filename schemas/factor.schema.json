@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Factor",
+  "description": "A variable that several mechanisms or findings turn on, across questions and worldviews (e.g. the hourly wage). Mechanisms and findings link to it with `depends_on`, so the reader map can show which questions share it. The note only names and defines it; how it acts is each worldview's reading, in that worldview's note.",
+  "type": "object",
+  "required": ["type"],
+  "properties": {
+    "type": { "const": "factor" },
+    "aliases": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": false
+}

@@ -71,13 +71,15 @@ for (const a of articles) if (!topics.some((t) => t.key === a.topic)) console.wa
 // Findings (notes/findings) and rival mechanisms (notes/mechanisms): shown on each question's card.
 const typed = (dir) => readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => ({ key: basename(f, '.md'), ...front(join(dir, f)) }));
 const links = (xs) => (xs ?? []).map(unlink);
-const mechanisms = typed('notes/mechanisms').map(({ key, data: m }) => ({ key, title: m.aliases?.[0] ?? key, explains: links(m.explains), held: links(m.held_by) }));
+const mechanisms = typed('notes/mechanisms').map(({ key, data: m }) => ({ key, title: m.aliases?.[0] ?? key, explains: links(m.explains), held: links(m.held_by), depends: links(m.depends_on) }));
 const findings = typed('notes/findings').map(({ key, data: f }) => ({ key, title: f.aliases?.[0] ?? key,
   scope: [f.scope?.place, f.scope?.period, f.scope?.population].filter(Boolean).join(' · '),
-  questions: links(f.questions), conceded: links(f.conceded_by), supports: links(f.supports), against: links(f.against), sources: links(f.sources) }));
+  questions: links(f.questions), conceded: links(f.conceded_by), supports: links(f.supports), against: links(f.against), sources: links(f.sources), depends: links(f.depends_on) }));
+// Factors (notes/factors): variables several mechanisms or findings turn on (`depends_on`), shown with the questions that share them.
+const factors = existsSync('notes/factors') ? typed('notes/factors').map(({ key, data: x }) => ({ key, title: x.aliases?.[0] ?? key })) : [];
 
 const data = {
-  findings, mechanisms,
+  findings, mechanisms, factors,
   views: Object.fromEntries([...new Set([...articles.map((a) => a.reader), ...topics.flatMap((t) => t.sides)])].map((v) => [v, views.get(v) ?? v])),
   topics, articles, syntheses,
 };
@@ -190,10 +192,11 @@ const graph=()=>{
 };
 const qTitle=k=>D.topics.find(t=>t.key===k)?.question??k;
 const fItem=(f,t,mark)=>'<li>'+(mark?'<b class="mk">'+mark+'</b> ':'')+esc(f.title)+'<br><small>'+esc(f.scope)+(f.conceded.length?' · lo concede '+f.conceded.map(V).join(' y '):'')+(f.questions.length>1?' · también en: '+f.questions.filter(q=>q!==t.key).map(q=>esc(qTitle(q))).join('; '):'')+'</small></li>';
+const fDeps=(ks,t)=>ks.map(k=>{const x=D.factors.find(x=>x.key===k),qs=[...new Set([...D.mechanisms.filter(m=>m.depends.includes(k)).flatMap(m=>m.explains),...D.findings.filter(f=>f.depends.includes(k)).flatMap(f=>f.questions)])].filter(q=>q!==t.key);return '<br>depende de <b>'+esc(x?.title??k)+'</b>'+(qs.length?' · también en: '+qs.map(q=>esc(qTitle(q))).join('; '):'')}).join('');
 const rivals=t=>{const ms=D.mechanisms.filter(m=>m.explains.includes(t.key)).sort((a,b)=>b.held.length-a.held.length),fs=D.findings.filter(f=>f.questions.includes(t.key));if(!ms.length&&!fs.length)return'';
  const used=new Set();
  const mh=ms.map(m=>{const pro=fs.filter(f=>f.supports.includes(m.key)),con=fs.filter(f=>f.against.includes(m.key));[...pro,...con].forEach(f=>used.add(f.key));
-  return '<div class="mech"><p><b>'+esc(m.title)+'</b><br><small>'+(m.held.length?'la sostiene '+m.held.map(v=>'<b style="color:'+vcol[v]+'">'+V(v)+'</b>').join(' y '):'no la sostiene ninguna cosmovisión todavía')+'</small></p><ul class="fl">'+pro.map(f=>fItem(f,t,'✓')).join('')+con.map(f=>fItem(f,t,'✗')).join('')+(pro.length+con.length?'':'<li><small>Sin hallazgos todavía.</small></li>')+'</ul></div>'}).join('');
+  return '<div class="mech"><p><b>'+esc(m.title)+'</b><br><small>'+(m.held.length?'la sostiene '+m.held.map(v=>'<b style="color:'+vcol[v]+'">'+V(v)+'</b>').join(' y '):'no la sostiene ninguna cosmovisión todavía')+fDeps(m.depends,t)+'</small></p><ul class="fl">'+pro.map(f=>fItem(f,t,'✓')).join('')+con.map(f=>fItem(f,t,'✗')).join('')+(pro.length+con.length?'':'<li><small>Sin hallazgos todavía.</small></li>')+'</ul></div>'}).join('');
  const rest=fs.filter(f=>!used.has(f.key)&&!f.supports.some(k=>ms.some(m=>m.key===k))&&!f.against.some(k=>ms.some(m=>m.key===k)));
  return (ms.length?'<p class="k">Explicaciones rivales</p>'+mh:'')+(rest.length?'<p class="k">Otros hallazgos</p><ul class="fl">'+rest.map(f=>fItem(f,t,'')).join('')+'</ul>':'')};
 const graphView=()=>'<h2>Grafo de la conversación</h2><p class="lead">Cada nodo es una pregunta en disputa; cada flecha, la tensión que lleva de una a otra. Las dos mitades del nodo son los dos lados. Nodo pálido: aún sin artículos. Clic para ver la ficha. Arrastra para moverte; rueda, pellizco o los botones para acercar.</p><div class="legend">'+Object.keys(D.views).map(v=>'<span><i style="background:'+vcol[v]+'"></i>'+V(v)+'</span>').join('')+'</div><div class="gwrap"><div class="gbox"><svg id="g" role="img" aria-label="Grafo de preguntas en disputa unidas por sus tensiones"></svg><div class="zc"><button id="zin" aria-label="Acercar">+</button><button id="zout" aria-label="Alejar">−</button><button id="zfit">Encuadrar</button></div></div><div class="panel" id="gp"><p class="lead">Elige una pregunta.</p></div></div>';
