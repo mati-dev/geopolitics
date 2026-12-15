@@ -22,6 +22,7 @@
     "conceded_by": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Worldviews whose doxa it goes against, so they have to concede it." },
     "supports": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Mechanisms it is evidence for." },
     "against": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Mechanisms it is evidence against." },
+    "depends_on": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Factors the result varies with or measures." },
     "aliases": { "type": "array", "items": { "type": "string" } }
   },
   "additionalProperties": false
