@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Finding",
-  "description": "One empirical result with its scope, taken from its sources. The title states it. It links the questions it bears on, the worldviews it makes concede, and the mechanisms it supports or counts against, so one finding can bridge several questions.",
+  "description": "One empirical result with its scope, taken from its sources. The title states it. It links the questions it bears on, the worldviews it makes concede, and the mechanisms it bears on (plain links; whether it counts for or against one is each worldview's reading), so one finding can bridge several questions.",
   "type": "object",
   "required": ["type", "scope", "sources", "questions"],
   "properties": {
@@ -20,8 +20,7 @@
     "sources": { "$ref": "./_common.schema.json#/$defs/wikilinks" },
     "questions": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Disputed questions it bears on." },
     "conceded_by": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Worldviews whose doxa it goes against, so they have to concede it." },
-    "supports": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Mechanisms it is evidence for." },
-    "against": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Mechanisms it is evidence against." },
+    "mechanisms": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Mechanisms it bears on. A plain link: whether it counts for or against one is each worldview's reading, in its note (## Readings)." },
     "depends_on": { "$ref": "./_common.schema.json#/$defs/wikilinks", "description": "Factors the result varies with or measures." },
     "aliases": { "type": "array", "items": { "type": "string" } }
   },

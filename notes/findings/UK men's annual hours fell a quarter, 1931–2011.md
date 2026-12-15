@@ -7,6 +7,7 @@ scope:
 sources: ["[[The 15-Hour Week]]"]
 questions: ["[[Does the working day fall by itself]]"]
 conceded_by: ["[[Techno-optimist]]"]
+mechanisms: []
 aliases: ["Las horas anuales de los hombres británicos bajaron una cuarta parte (1931–2011)"]
 ---
 

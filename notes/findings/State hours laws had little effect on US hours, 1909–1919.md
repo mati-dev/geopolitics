@@ -7,7 +7,7 @@ scope:
 sources: ["[[Winning the Eight-Hour Day]]"]
 questions: ["[[Does the working day fall by itself]]"]
 conceded_by: ["[[Anti-work]]"]
-against: ["[[Unions and laws cut hours]]"]
+mechanisms: ["[[Unions and laws cut hours]]"]
 aliases: ["Las leyes estatales de horas apenas cambiaron la jornada en EE. UU. (1909–1919)"]
 ---
 
