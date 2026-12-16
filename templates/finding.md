@@ -7,8 +7,8 @@ scope:
 sources: []
 questions: []
 conceded_by: []
-supports: []
-against: []
+mechanisms: []
+depends_on: []
 aliases: []
 ---
 

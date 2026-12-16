@@ -19,3 +19,7 @@ Beliefs this reader takes as self-evident, by topic. Each worldview article targ
 - **<topic>**: 
   - Soft: <grantable without ranking a value lower> (`/doxa-split`)
   - Hard: <the open question>
+
+## Readings
+
+<Optional. How this worldview reads findings against the mechanisms it holds, one per line: "- [[Finding]]: for|against [[Mechanism]]".>

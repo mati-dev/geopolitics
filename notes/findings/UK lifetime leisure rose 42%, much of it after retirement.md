@@ -7,7 +7,7 @@ scope:
 sources: ["[[The 15-Hour Week]]"]
 questions: ["[[Does the working day fall by itself]]"]
 conceded_by: ["[[Anti-work]]"]
-supports: ["[[Leisure taken as retirement]]"]
+mechanisms: ["[[Leisure taken as retirement]]"]
 aliases: ["El ocio de toda la vida subió un 42% en Reino Unido, mucho tras la jubilación"]
 ---
 

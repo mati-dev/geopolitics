@@ -7,8 +7,7 @@ scope:
 sources: ["[[You Can't Always Get the Hours You Want]]"]
 questions: ["[[Does the working day fall by itself]]", "[[Do people want to work less]]"]
 conceded_by: ["[[Techno-optimist]]", "[[Productivist]]"]
-supports: ["[[Employers set the hours]]"]
-against: ["[[Rising wages buy shorter hours]]"]
+mechanisms: ["[[Employers set the hours]]", "[[Rising wages buy shorter hours]]"]
 aliases: ["La mayoría de los empleados de EE. UU. quiere otras horas de las que trabaja"]
 ---
 

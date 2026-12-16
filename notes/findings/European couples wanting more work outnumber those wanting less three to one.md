@@ -7,7 +7,7 @@ scope:
 sources: ["[[Too much or too little work?]]"]
 questions: ["[[Do people want to work less]]"]
 conceded_by: ["[[Anti-work]]"]
-supports: ["[[Employers set the hours]]"]
+mechanisms: ["[[Employers set the hours]]"]
 aliases: ["En Europa, las parejas que quieren más trabajo triplican a las que quieren menos"]
 ---
 
