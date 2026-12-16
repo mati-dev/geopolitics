@@ -22,6 +22,16 @@ An article starts from a question in dispute, not from a worldview. A question q
 
 Then pick the two worldviews that answer it from opposite sides; each gets one article. A question that fails any condition gets no articles.
 
+## Findings and mechanisms
+
+Before planning a pair, read what the vault already holds around the question: its `finding` notes (`notes/findings/`, each with its scope) and its rival `mechanism` notes (`notes/mechanisms/`), and those of the questions it leads to and comes from.
+
+- A concession is a finding the reader's worldview has to concede (`conceded_by`). State it no wider than its `scope`.
+- The hard part usually sits where mechanisms compete: findings support more than one, or none settles it. Say which mechanism each side relies on (`held_by`).
+- A finding shared with a neighbouring question links the pair to that question's articles; use it instead of a new source.
+- A fact the article needs that has no finding note gets one first.
+- A factor (`depends_on`) shared with mechanisms of other questions is a thread between them: check how each side reads it in its worldview note before using it.
+
 ## Stasis
 
 Where the disagreement sits. Frontmatter `stasis`.

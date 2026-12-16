@@ -1,0 +1,26 @@
+---
+type: worldview
+values: [universalism-concern, self-direction-action, hedonism]
+aliases: [Antitrabajo]
+---
+
+Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.md` 5).
+
+## Premises
+
+- Much paid work exists for control.
+- Productivity gains went to capital, not to workers.
+- Life is more than work.
+- Work culture is imposed, not natural.
+
+## Doxa
+
+- **Working hours**: the working day only falls when it is won, by strikes, unions and laws; growth gives no time away.
+  - Soft: in US manufacturing 1909–1919, about half of the fall in hours came with rising wages, not from hours laws or, directly, union growth ([[Winning the Eight-Hour Day]]: US manufacturing 1909–1919, wartime real-wage rise about half of the fall, unions about one-seventh, state hours laws little effect). Reached from the reader's own premise: life is more than work, and workers chose it when they could. Laws also cut hours in other periods ([[Hours of Work and the Fair Labor Standards Act]]), so the soft part is "part", not "most".
+  - Hard: did wages rise through the market or through workers' bargaining power (wartime labour scarcity, unions)? Would hours fall with wages when workers are plentiful?
+- **Productivity gains**: the gains from productivity went to capital, not to workers.
+  - Soft: measured the same way in every country and without housing, the labour share of what firms produce stayed stable or rose in the major advanced economies except the US and Canada ([[Revisiting the Global Decline of the (Non-Housing) Labor Share]]). The fall in the usual series is largely housing rent and the self-employed counted in the corporate sector. Reached from the reader's own criterion: count properly who takes what. Spain is inside the EU aggregate, not alone; on the usual series it fell over 10 points since 1980 ([[The fall of the labour income share in advanced economies]]).
+  - Hard: is the income that goes to housing another way capital takes the gain? And is a stable share a fair share?
+- **Useless jobs**: many paid jobs are useless; the people doing them know it ([[On the Phenomenon of Bullshit Jobs]]).
+  - Soft: few workers say their own job is useless: in 2015, under 5% of EU employees rarely or never feel they do useful work ([[Alienation Is Not 'Bullshit']]), and about 8% across 37 countries disagree that their job is useful to society ([[Socially Useless Jobs]]). Reached from the reader's own criterion: the workers' own word, which Graeber himself appeals to.
+  - Hard: does a worker's own feeling measure whether the job is useful, or does a job feel useful because the worker needs it to?

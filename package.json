@@ -7,7 +7,8 @@
     "validate:schemas": "remark notes --frail --quiet --no-stdout",
     "validate:links": "node scripts/check-links.mjs notes",
     "validate:articles": "node scripts/check-articles.mjs",
-    "validate:publishers": "node scripts/check-publishers.mjs"
+    "validate:publishers": "node scripts/check-publishers.mjs",
+    "worldviews:map": "node scripts/worldview-map.mjs"
   },
   "repository": {
     "type": "git",
