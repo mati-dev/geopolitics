@@ -2,6 +2,7 @@
 type: mechanism
 explains: ["[[Does the working day fall by itself]]"]
 held_by: ["[[Techno-optimist]]"]
+depends_on: ["[[Hourly wage]]"]
 aliases: ["Los salarios altos compran tiempo"]
 ---
 

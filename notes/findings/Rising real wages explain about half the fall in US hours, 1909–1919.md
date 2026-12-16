@@ -7,7 +7,7 @@ scope:
 sources: ["[[Winning the Eight-Hour Day]]"]
 questions: ["[[Does the working day fall by itself]]"]
 conceded_by: ["[[Anti-work]]"]
-supports: ["[[Rising wages buy shorter hours]]"]
+mechanisms: ["[[Rising wages buy shorter hours]]"]
 aliases: ["Los salarios reales explican cerca de la mitad de la bajada de horas en EE. UU. (1909–1919)"]
 ---
 

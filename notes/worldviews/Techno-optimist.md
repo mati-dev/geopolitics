@@ -24,3 +24,11 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
   - Soft / Hard: pending (`/doxa-split`).
 - **Working time and emissions**: cutting hours only cuts output; technology, not less work, cuts emissions.
   - Soft / Hard: pending (`/doxa-split`).
+
+## Readings
+
+How this worldview reads findings against the mechanisms it holds. A model, like the rest of the note.
+
+- [[Most US employees want different hours from those they work]]: against [[Rising wages buy shorter hours]]
+- [[Rising real wages explain about half the fall in US hours, 1909–1919]]: for [[Rising wages buy shorter hours]]
+- [[UK lifetime leisure rose 42%, much of it after retirement]]: for [[Leisure taken as retirement]]

@@ -7,7 +7,7 @@ scope:
 sources: ["[[Winning the Eight-Hour Day]]"]
 questions: ["[[Does the working day fall by itself]]"]
 conceded_by: ["[[Techno-optimist]]"]
-supports: ["[[Unions and laws cut hours]]"]
+mechanisms: ["[[Unions and laws cut hours]]"]
 aliases: ["Menos inmigración y más sindicatos explican una quinta y una séptima parte de la bajada (1909–1919)"]
 ---
 
