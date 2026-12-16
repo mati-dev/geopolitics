@@ -15,6 +15,15 @@ The lens is [[Structural determinism]]: each actor's behavior is determined by i
 
 Prototype readers for worldview articles: [[Worldview]], [[Doxa]], [[Immanent critique]]. Rules in `style/worldview-articles.md`.
 
+- [[Anti-work]]
+- [[Entrepreneur]]
+- [[Productivist]]
+- [[Precarious worker]]
+- [[Degrowth]]
+- [[Collapsist]]
+- [[Entrepreneurial state]]
+- [[Techno-optimist]]
+
 ## Articles
 
 - [[Why we can't talk about politics]] / [[Por qué no podemos hablar de política]]
