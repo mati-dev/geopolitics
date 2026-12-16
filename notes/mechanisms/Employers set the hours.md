@@ -2,6 +2,7 @@
 type: mechanism
 explains: ["[[Does the working day fall by itself]]", "[[Do people want to work less]]"]
 held_by: ["[[Anti-work]]", "[[Precarious worker]]"]
+depends_on: ["[[Hourly wage]]"]
 aliases: ["Las horas las fija el empleador"]
 ---
 

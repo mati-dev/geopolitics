@@ -7,7 +7,7 @@ scope:
 sources: ["[[Hours of Work and the Fair Labor Standards Act]]"]
 questions: ["[[Does the working day fall by itself]]"]
 conceded_by: ["[[Techno-optimist]]"]
-supports: ["[[Unions and laws cut hours]]"]
+mechanisms: ["[[Unions and laws cut hours]]"]
 aliases: ["La ley federal de horas recortó la jornada semanal en el comercio cubierto (1938–1950)"]
 ---
 
