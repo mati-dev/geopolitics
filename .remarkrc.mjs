@@ -10,6 +10,7 @@ const types = {
   question: 'questions',
   finding: 'findings',
   mechanism: 'mechanisms',
+  factor: 'factors',
 };
 
 const schemas = Object.fromEntries(

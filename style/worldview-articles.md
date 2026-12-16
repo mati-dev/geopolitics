@@ -30,6 +30,7 @@ Before planning a pair, read what the vault already holds around the question: i
 - The hard part usually sits where mechanisms compete: findings support more than one, or none settles it. Say which mechanism each side relies on (`held_by`).
 - A finding shared with a neighbouring question links the pair to that question's articles; use it instead of a new source.
 - A fact the article needs that has no finding note gets one first.
+- A factor (`depends_on`) shared with mechanisms of other questions is a thread between them: check how each side reads it in its worldview note before using it.
 
 ## Stasis
 
