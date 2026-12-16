@@ -124,3 +124,7 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | The Lancet Planetary Health | peer-reviewed | academic | |
 | Universitat Autònoma de Barcelona | book | academic | |
 | World Development | peer-reviewed | academic | |
+| The Journal of Legal Studies | peer-reviewed | academic | Edited at the University of Chicago Law School, a centre of the law-and-economics school |
+| Journal of Applied Econometrics | peer-reviewed | academic | |
+| BOE | reference | official | Official gazette of Spain: publishes the law as passed |
+| Journal of Social Policy | peer-reviewed | academic | |
