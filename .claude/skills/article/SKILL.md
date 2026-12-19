@@ -96,6 +96,8 @@ Fix what it reports in the version that departs from the draft.
 
 ## 6. Style review
 
+For an article built from a subset of questions, first check `style/long-articles.md`: list each paragraph with its function (thesis, evidence, objection, answer, transition, closing) and each section with the clause of the thesis it serves. Cut or split what fails; changes to the argument go back to the author.
+
 For each version, read `style/<lang>/tics.md`, `lexicon.md` and `conventions.md`. Check the article against **every** rule in all three, and fix what fails.
 
 For a doubt none of them covers, look it up in `style/<lang>/references.md`. If the answer is worth keeping, propose adding it to the matching file with its source. That addition is a separate change.
