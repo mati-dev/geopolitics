@@ -100,6 +100,14 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Annual Review of Economics | peer-reviewed | academic | |
 | Macroeconomic Dynamics | peer-reviewed | academic | |
 | Economie et Statistique / Economics and Statistics | peer-reviewed | official | Journal of INSEE, the French statistics office |
+| Bureau of Labor Statistics | data | official | US federal statistics agency (Department of Labor) |
+| Economic Policy Institute | report | labour-left | About 12% of 2024 funding from labour unions, 78% from foundations (EPI's own figures) |
+| Funcas | report | centre (to be assessed by maintainers) | Think tank of the Spanish savings banks (Fundación de las Cajas de Ahorros): banking sector |
+| International Productivity Monitor | peer-reviewed | academic | Published by the Centre for the Study of Living Standards (Canada) with The Productivity Institute |
+| Journal of Economic Perspectives | peer-reviewed | academic | Published by the American Economic Association; commissioned survey articles |
+| Norges Bank | report | official | Central bank of Norway; working papers are not peer-reviewed |
+| Review of Economic Dynamics | peer-reviewed | academic | Journal of the Society for Economic Dynamics |
+| Structural Change and Economic Dynamics | peer-reviewed | academic | |
 | Arpa | book | none (trade publisher) | |
 | BambooHR | report | none (HR software vendor) | Sells HR software; its surveys double as marketing |
 | Basic Income Studies | peer-reviewed | academic | Field journal on basic income: its authors and readers skew towards the policy (not documented here) |
