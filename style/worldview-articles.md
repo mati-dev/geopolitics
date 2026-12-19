@@ -17,10 +17,20 @@ It assumes the reader's context: the premises in the worldview note are not expl
 An article starts from a question in dispute, not from a worldview. A question qualifies only if all three hold:
 
 1. **People really argue about it**, in public, in these terms.
-2. **There is evidence that makes each side concede something.** If the data only cut one way, it is a lesson, not a dispute.
+2. **The literature makes each side concede something.** Judged on the state of the evidence (see Evidence first), not on one study found for each side. If the literature cuts one way, it is a lesson, not a dispute.
 3. **Both sides argue it at the same level** (`stasis`, below).
 
 Then pick the two worldviews that answer it from opposite sides; each gets one article. A question that fails any condition gets no articles.
+
+## Evidence first
+
+Gather the evidence for the question before assigning sides, so the pair cannot be built from one convenient finding per side. The question note's `## Evidence` records the state of the literature:
+
+- **Reviews and meta-analyses first**, then the main estimates, each with its scope.
+- **Where it agrees, where it depends on measurement, where it leans.** If most estimates point one way, say so.
+- **Counter-evidence searched** for each estimate and recorded, including "none found".
+
+Concessions are drawn from that record. No fixed number of sources per article: each finding an article rests on comes with its strongest rival estimate, or with the review that places it in its literature. A finding the literature treats as a minority reading is presented as one.
 
 ## Findings and mechanisms
 
@@ -116,10 +126,16 @@ From the maintainers' own articles (`Por qué no podemos hablar de política`, `
 
 Each article has a counterpart: the article for the other side of the same question, at the same `stasis`, with the same force. Without it the PR says the counterpart is pending.
 
-Once both exist, a short synthesis piece joins them (frontmatter `synthesis`: links to both articles). It does not introduce the two camps: it opens straight with what is left standing once both conceded, each finding with its own scope. A punchy opening that merges the two findings or answers a hard part ("La jornada no baja sola…") fails. Not a third argument: it states what each side conceded, in that side's terms, with a link; what the two concessions say together, only if both entail it; and each side's hard part, left open. It may end on the question where the two hard parts meet, listing each side's answer without starting from one side's premise. No new facts, no thesis beyond the concessions. When the concessions have different scopes (one industry, a whole country), say they are two findings and don't merge them under one verb.
+Once both exist, a short synthesis piece joins them (frontmatter `synthesis`: links to both articles). It opens with the balance of the evidence, as the question note records it: what most of the literature finds, where the result depends on how it is measured, and where it leans. If it leans to one side, the synthesis says so; the pair being symmetrical does not make the evidence symmetrical. Then it places each concession in that balance, with its scope and a link, and leaves each side's hard part open. It may end on the question where the two hard parts meet, listing each side's answer without starting from one side's premise.
+
+- Not a third argument: no facts beyond the question note's Evidence, no thesis beyond it.
+- Never a tally of one finding per side ("dos datos, uno de cada lado"), and no narrating the method ("lo concede el X"): the reader gets the evidence, not how the pair was built.
+- A punchy opening that answers a hard part ("La jornada no baja sola…") fails.
+- When findings have different scopes (one industry, a whole country), keep them apart and don't merge them under one verb.
 
 Critical questions:
 
-1. Would each side recognise its concession as stated?
-2. Does the joint statement follow from both concessions, and from nothing else?
-3. Are both hard parts open, with neither side's answer favoured?
+1. Does the stated balance match the question note's Evidence, not just the two articles?
+2. Would each side recognise its concession as stated, and where it sits in the literature?
+3. Does any joint statement follow from the evidence, and from nothing else?
+4. Are both hard parts open, with neither side's answer favoured?
