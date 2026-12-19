@@ -15,4 +15,6 @@ year: 2020
 
 ## Counter-evidence
 
+- [[The Global Decline of the Labor Share]]: on the usual series, a decline in the large majority of countries since the early 1980s. The disagreement is over measurement (housing, self-employment), not data.
+- Corroborated on the correction by [[Labor Shares in Some Advanced Economies]] and, net of depreciation, [[Is Labor's Loss Capital's Gain? Gross versus Net Labor Shares]].
 - [[The fall of the labour income share in advanced economies]]: on the usual (not harmonised) series, Spain's labour share fell more than 10 points since 1980. The two use different definitions; Spain is not reported alone in this paper.

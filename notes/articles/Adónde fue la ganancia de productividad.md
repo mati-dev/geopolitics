@@ -6,16 +6,20 @@ synthesis: ["[[Quién se quedó la productividad]]", "[[Quién cobra lo que apor
 question: "[[Did capital keep the productivity gains]]"
 ---
 
-Dos datos, uno de cada lado, con medidas distintas.
+Con las series habituales, la parte de la renta que va al trabajo cae desde los años ochenta en la mayoría de las economías avanzadas. Cuando se mide a los autónomos igual en todos los países y se deja fuera la vivienda, la caída general desaparece. Queda donde sí la hay, sobre todo en Estados Unidos, con fuerza desde 2000. Los estudios no discuten los datos, sino qué medida responde a la pregunta.
 
-Medida igual en todos los países y sin la vivienda, la parte de lo que producen las empresas que va al trabajo no ha caído en las grandes economías avanzadas, salvo Estados Unidos y Canadá. La caída de las cifras habituales viene de la vivienda y de cómo se cuenta a los autónomos. España solo aparece dentro del agregado europeo ([[Quién se quedó la productividad]]).
+Fuera de Estados Unidos y Canadá, en las empresas y sin la vivienda, la parte del trabajo no ha caído en general; España no se puede leer sola: el signo de su tendencia cambia con la vivienda ([[Quién se quedó la productividad]]). En Estados Unidos cayó, y de las tres explicaciones principales, capital más barato, empresas dominantes con márgenes altos y menos poder de negociación de los trabajadores, solo la primera encaja con que el mercado pague lo que aporta cada uno; la investigación no ha decidido entre ellas ([[Quién cobra lo que aporta]]).
 
-En Estados Unidos, la parte del trabajo cayó durante cuatro décadas, y el estudio de referencia estima que la pérdida de poder de negociación de los trabajadores basta para explicarlo, aunque otros dan más peso a la tecnología ([[Quién cobra lo que aporta]]).
+La evidencia no está empatada. Sobre el hecho, en Estados Unidos apunta a que el trabajo perdió peso; en el resto de las grandes economías, a que en las empresas no lo perdió, siempre que la vivienda quede fuera. Y la parte del trabajo no dice todo: según un documento de trabajo de la OCDE, en la mayoría de sus países el sueldo mediano también se quedó atrás respecto al medio entre 1995 y 2014, un reparto entre trabajadores que ninguno de los dos artículos mide.
 
-Lo que dejan abierto: si lo que se lleva la vivienda es otra forma de que el capital se quede la ganancia, y si el poder de negociación es parte de cómo el mercado paga lo que vale cada uno o lo que aparta el sueldo de lo que vale.
+Lo que queda abierto: si lo que se lleva la vivienda es otra forma de que el capital se quede la ganancia, y si el poder de negociación es parte de cómo el mercado paga lo que vale cada uno o lo que aparta el sueldo de lo que vale.
 
 ## Fuentes
 
+- [[The Elusive Explanation for the Declining Labor Share]]: Gene M. Grossman y Ezra Oberfield, *Annual Review of Economics*, 2022.
+- [[The Global Decline of the Labor Share]]: Loukas Karabarbounis y Brent Neiman, *The Quarterly Journal of Economics*, 2014.
 - [[Revisiting the Global Decline of the (Non-Housing) Labor Share]]: Germán Gutiérrez y Sophie Piton, *American Economic Review: Insights*, 2020.
+- [[Labor Shares in Some Advanced Economies]]: Gilbert Cette, Lorraine Koehl y Thomas Philippon, *Economie et Statistique*, 2019.
 - [[The Declining Worker Power Hypothesis]]: Anna Stansbury y Lawrence H. Summers, *Brookings Papers on Economic Activity*, 2020.
-- [[The fall of the labour income share in advanced economies]]: Ángel Estrada y Eva Valdeolivas, Banco de España, 2012.
+- [[The Fall of the Labor Share and the Rise of Superstar Firms]]: David Autor y otros, *The Quarterly Journal of Economics*, 2020.
+- [[Decoupling of wages from productivity]]: Cyrille Schwellnus, Andreas Kappeler y Pierre-Alain Pionnier, OCDE, 2017.
