@@ -100,14 +100,40 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Annual Review of Economics | peer-reviewed | academic | |
 | Macroeconomic Dynamics | peer-reviewed | academic | |
 | Economie et Statistique / Economics and Statistics | peer-reviewed | official | Journal of INSEE, the French statistics office |
+| AIReF | report | official | Spain's independent fiscal authority; mandate is fiscal sustainability |
+| American Economic Journal: Economic Policy | peer-reviewed | academic | |
+| Autonomy | report | materialist left | Think tank for a shorter working week; stake in positive four-day-week results |
 | Bureau of Labor Statistics | data | official | US federal statistics agency (Department of Labor) |
+| Current Opinion in Environmental Sustainability | peer-reviewed | academic | |
+| DIW Berlin | report | academic | Publicly funded economic research institute; no stake in this result (pilot funding is noted in the source) |
+| Economic Policy | peer-reviewed | academic | |
 | Economic Policy Institute | report | labour-left | About 12% of 2024 funding from labour unions, 78% from foundations (EPI's own figures) |
+| Economics Letters | peer-reviewed | academic | |
+| Environmental Sociology | peer-reviewed | academic | |
+| Eurofound | report | official | EU agency |
+| Explorations in Economic History | peer-reviewed | academic | |
+| Federal Reserve Bank of Minneapolis | report | official | Research department long associated with free-market, real-business-cycle macroeconomics |
 | Funcas | report | centre (to be assessed by maintainers) | Think tank of the Spanish savings banks (Fundación de las Cajas de Ahorros): banking sector |
 | International Productivity Monitor | peer-reviewed | academic | Published by the Centre for the Study of Living Standards (Canada) with The Productivity Institute |
+| Journal of Cleaner Production | peer-reviewed | academic | |
+| Journal of Consumer Policy | peer-reviewed | academic | |
+| Journal of Economic Behavior & Organization | peer-reviewed | academic | |
 | Journal of Economic Perspectives | peer-reviewed | academic | Published by the American Economic Association; commissioned survey articles |
+| Journal of Human Resources | peer-reviewed | academic | |
+| Journal of Labor Economics | peer-reviewed | academic | |
+| Journal of Monetary Economics | peer-reviewed | academic | |
+| Journal of Political Economy | peer-reviewed | academic | |
+| Journal of Political Economy Macroeconomics | peer-reviewed | academic | |
+| Journal of Public Economics | peer-reviewed | academic | |
+| NBER Macroeconomics Annual | peer-reviewed | academic | Conference volume with discussants |
 | Norges Bank | report | official | Central bank of Norway; working papers are not peer-reviewed |
 | Review of Economic Dynamics | peer-reviewed | academic | Journal of the Society for Economic Dynamics |
+| Review of Political Economy | peer-reviewed | academic | |
+| Social Problems | peer-reviewed | academic | |
 | Structural Change and Economic Dynamics | peer-reviewed | academic | |
+| The Economic Journal | peer-reviewed | academic | Royal Economic Society (per RePEc) |
+| World Bank | report | official | Funds and advises targeted cash transfer programmes; favours targeting over universality |
+| World Bank Research Observer | peer-reviewed | academic | Published by OUP for the World Bank, which funds and promotes cash transfer programmes |
 | Arpa | book | none (trade publisher) | |
 | BambooHR | report | none (HR software vendor) | Sells HR software; its surveys double as marketing |
 | Basic Income Studies | peer-reviewed | academic | Field journal on basic income: its authors and readers skew towards the policy (not documented here) |
