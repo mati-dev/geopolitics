@@ -16,7 +16,7 @@ Model, not data: a prototype stated so its holders would accept it (`PRINCIPLES.
 ## Doxa
 
 - **Productivity gains**: the market pays each what they contribute; the gains went to whoever created them.
-  - Soft: in the US, the labour share fell for four decades, and the reference study estimates the loss of workers' bargaining power is large enough to explain the fall ([[The Declining Worker Power Hypothesis]]). Reached from the reader's own premise: if pay follows value, pay should follow productivity. US only: elsewhere the harmonised share did not fall ([[Revisiting the Global Decline of the (Non-Housing) Labor Share]]).
+  - Soft: in the US the labour share fell, sharply after 2000, also on harmonised series ([[The US labour share fell after 2000]]); of the three leading explanations, only cheaper capital ([[The Global Decline of the Labor Share]]) fits the market paying contribution; superstar firms' markups ([[The Fall of the Labor Share and the Rise of Superstar Firms]]) and lost worker power ([[The Declining Worker Power Hypothesis]]) do not, and the review finds no consensus among them ([[The Elusive Explanation for the Declining Labor Share]]). Reached from the reader's own premise: if pay follows value, pay should follow productivity. US only.
   - Hard: is bargaining power part of how the market pays for value (who brings capital and risk negotiates from there), or what pulls pay away from value?
 - **Basic income**: paying people not to work makes them work less.
   - Soft / Hard: pending (`/doxa-split`).
