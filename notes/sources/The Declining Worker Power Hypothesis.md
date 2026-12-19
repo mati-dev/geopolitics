@@ -16,6 +16,7 @@ aliases: ["The Declining Worker Power Hypothesis: An explanation for the recent 
 
 ## Counter-evidence
 
+- [[The Fall of the Labor Share and the Rise of Superstar Firms]]: attributes the US fall mainly to reallocation towards high-markup firms. [[The Elusive Explanation for the Declining Labor Share]]: the explanations together over-explain the fall; none is settled.
 - [[Revisiting the Global Decline of the (Non-Housing) Labor Share]]: measured consistently, the labour share fell only in the US and Canada among major advanced economies, so the finding does not travel as a general one.
 - [[The fall of the labour income share in advanced economies]]: for the G7 plus Spain, technology comes out as the main driver; its union-power proxy is weak, so this does not refute the power reading.
 - Lawrence Summers was US Treasury Secretary (1999–2001); Brookings is centre-left (`PUBLISHERS.md`).

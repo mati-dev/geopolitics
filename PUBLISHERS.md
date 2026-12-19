@@ -98,6 +98,8 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Alfabeto | book | none (trade publisher) | |
 | American Economic Review | peer-reviewed | academic | |
 | Annual Review of Economics | peer-reviewed | academic | |
+| Macroeconomic Dynamics | peer-reviewed | academic | |
+| Economie et Statistique / Economics and Statistics | peer-reviewed | official | Journal of INSEE, the French statistics office |
 | Arpa | book | none (trade publisher) | |
 | BambooHR | report | none (HR software vendor) | Sells HR software; its surveys double as marketing |
 | Basic Income Studies | peer-reviewed | academic | Field journal on basic income: its authors and readers skew towards the policy (not documented here) |
