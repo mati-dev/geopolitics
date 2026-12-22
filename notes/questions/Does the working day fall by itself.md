@@ -2,7 +2,7 @@
 type: question
 stasis: fact
 sides: ["[[Techno-optimist]]", "[[Anti-work]]"]
-leads_to: ["[[Did capital keep the productivity gains]]", "[[Are many jobs useless]]", "[[Do people want to work less]]", "[[Does working less cut emissions]]"]
+leads_to: ["[[Did capital keep the productivity gains]]", "[[Are many jobs useless]]", "[[Do people want to work less]]", "[[Does working less cut emissions]]", "[[How much unpaid overtime is worked in Spain]]"]
 aliases: ["¿La jornada baja sola?"]
 ---
 
@@ -23,3 +23,4 @@ aliases: ["¿La jornada baja sola?"]
 - If productivity did not become time, where did the work go? → [[Are many jobs useless]]
 - Do people want fewer hours at all? → [[Do people want to work less]]
 - Would fewer hours help the climate? → [[Does working less cut emissions]]
+- Do the hours a rule sets become actual hours? In Spain, part of the gap is unpaid overtime → [[How much unpaid overtime is worked in Spain]]
