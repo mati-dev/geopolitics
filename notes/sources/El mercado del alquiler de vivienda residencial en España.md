@@ -16,6 +16,7 @@ Documentos Ocasionales 2432, October 2024.
 - Landlords: individuals who are not large owners hold over 90% of market-rate rented homes (2021); companies about 8% (pp. 30–31).
 - Gross yield on the rented stock about 5.5% a year, 2011–2022; 6.5–7.5% on new contracts since 2015; costs take about 2 points (pp. 34–35). The paper speaks of a high expected return to renting out "en relación con inversiones alternativas" (p. 9).
 - Causes given for rising rents: demand growing faster than supply (population, concentration in cities, buyers pushed to renting by cautious mortgage lending); supply held back by little new building, tourist and seasonal use, and a social stock of about 300,000 homes (pp. 5, 23–32).
+- Spain: tourist rentals about 350,000 in early 2024, about 10% of the rental market; seasonal-rental listings up 55% in a year to mid-2024, to about 13% of rental listings (p. 29).
 
 ## Method
 
