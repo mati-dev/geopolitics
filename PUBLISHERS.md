@@ -143,3 +143,10 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Journal of International Economics | peer-reviewed | academic | |
 | The Journal of Real Estate Finance and Economics | peer-reviewed | academic | |
 | Ciudad y Territorio Estudios Territoriales | peer-reviewed | academic | Published by Spain's housing ministry |
+| El Español | journalism | centre-right | Proposed, not checked |
+| Colegio de Registradores | data | none (professional body) | The registrars' corporation: publishes counts from the registries its members run |
+| Ministerio de Derechos Sociales, Consumo y Agenda 2030 | report | official | Ministry reporting in its own policy area; its line is to limit multi-ownership |
+| Central Bank of Ireland | report | official | Working papers are not peer-reviewed; the views are the authors' |
+| European Central Bank | blog | official | Sets the interest rates whose effect on housing its staff study |
+| The Review of Financial Studies | peer-reviewed | academic | |
+| Journal of Regional Science | peer-reviewed | academic | |
