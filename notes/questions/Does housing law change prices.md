@@ -6,7 +6,7 @@ leads_to: ["[[Do landlords withdraw homes for lack of legal protection]]"]
 aliases: ["¿Cambia la ley el precio de la vivienda?"]
 ---
 
-Pending: no articles yet. From mati-dev (2026-12-27), third part of the doxa in [[Housing in Spain]]. Sides proposed.
+Articles (drafts, written before the worldviews were approved): [[Si da igual cómo se legisle]], [[Lo que cuesta un tope]], synthesis [[Lo que mueve una ley de vivienda]]. From mati-dev (2026-12-27), third part of the doxa in [[Housing in Spain]]. Sides proposed.
 
 ## Sides
 
