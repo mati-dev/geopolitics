@@ -128,3 +128,25 @@ Calibration, not endorsement: the list is open and kept balanced across the spec
 | Journal of Applied Econometrics | peer-reviewed | academic | |
 | BOE | reference | official | Official gazette of Spain: publishes the law as passed |
 | Journal of Social Policy | peer-reviewed | academic | |
+| Ministerio de Vivienda y Agenda Urbana | data | official | Spain's housing ministry (Ministerio de Transportes, Movilidad y Agenda Urbana until 2023): reports on the results of the government's own housing policy |
+| Ministry of Housing, Communities and Local Government | report | official | UK housing ministry: commissions reviews of its own policy area |
+| Federal Reserve Bank of San Francisco | report | official | Working papers are not peer-reviewed; the views are the authors' |
+| arXiv | report | none (preprint server) | Not peer-reviewed; the leaning is the authors' |
+| Fedea | report | centre-right | Proposed, not checked: economic-liberal think tank; its patrons were not looked up |
+| University of Auckland Economic Policy Centre | report | academic | Working papers are not peer-reviewed |
+| Journal of Housing Economics | peer-reviewed | academic | |
+| Regional Science and Urban Economics | peer-reviewed | academic | |
+| Journal of Urban Economics | peer-reviewed | academic | |
+| Housing Policy Debate | peer-reviewed | academic | |
+| Urban Studies | peer-reviewed | academic | |
+| Urban Affairs Review | peer-reviewed | academic | |
+| Journal of International Economics | peer-reviewed | academic | |
+| The Journal of Real Estate Finance and Economics | peer-reviewed | academic | |
+| Ciudad y Territorio Estudios Territoriales | peer-reviewed | academic | Published by Spain's housing ministry |
+| El Español | journalism | centre-right | Proposed, not checked |
+| Colegio de Registradores | data | none (professional body) | The registrars' corporation: publishes counts from the registries its members run |
+| Ministerio de Derechos Sociales, Consumo y Agenda 2030 | report | official | Ministry reporting in its own policy area; its line is to limit multi-ownership |
+| Central Bank of Ireland | report | official | Working papers are not peer-reviewed; the views are the authors' |
+| European Central Bank | blog | official | Sets the interest rates whose effect on housing its staff study |
+| The Review of Financial Studies | peer-reviewed | academic | |
+| Journal of Regional Science | peer-reviewed | academic | |

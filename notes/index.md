@@ -23,6 +23,10 @@ Prototype readers for worldview articles: [[Worldview]], [[Doxa]], [[Immanent cr
 - [[Collapsist]]
 - [[Entrepreneurial state]]
 - [[Techno-optimist]]
+- [[Market fatalist]]
+- [[Tenant unionist]]
+- [[Supply-sider]]
+- [[Small landlord]]
 
 ## Articles
 
