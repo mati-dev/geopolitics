@@ -17,3 +17,5 @@ Chapter 2, "Retos del mercado de la vivienda: problemas de acceso y restriccione
 - Cause given: supply, "cuyo crecimiento se mantiene sistemáticamente por debajo de la demanda".
 
 Banco de España, *Informe Anual 2025* (summary, "Breve"), file dated June 2026. Read in full (summary only, not the full chapter), 2026-12-11. A figure quoted in the press (share of 18-35-year-olds able to buy: 41% in 2007, 22% in 2025) was not found in the summary and is not cited.
+
+Added 2026-12-27 for the housing-supply questions, from the same summary (pp. 16–17) and the chart titles of the full report: "La oferta de vivienda nueva reacciona de manera contenida al auge de los precios". Causes given for low production: "la escasez de suelo edificable" and slow planning, "el déficit de tamaño empresarial y de mano de obra", "la disminución de la productividad" and "la contención de la rentabilidad" in construction and development, whose margins have recovered but stay "en niveles contenidos" against other sectors (chart 2.10). The press reported a shortfall of 750,000 homes for 2021–2025 from the full chapter; the chapter could not be read and the figure is not cited.
